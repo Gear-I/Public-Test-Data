@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<input-manager-state>
+  <key-remapping />
+  <input-devices>
+    <input-device descriptor="vendor:1,product:1">
+      <selected-keyboard-layout layout="com.android.inputdevices/com.android.inputdevices.InputDeviceReceiver/keyboard_layout_english_us" />
+    </input-device>
+    <input-device descriptor="vendor:1575,product:1">
+      <keyed-keyboard-layout key="GLOBAL_OVERRIDE_KEY" layout="com.android.inputdevices/com.android.inputdevices.InputDeviceReceiver/keyboard_layout_english_us" />
+      <selected-keyboard-layout layout="com.android.inputdevices/com.android.inputdevices.InputDeviceReceiver/keyboard_layout_english_us" />
+    </input-device>
+  </input-devices>
+</input-manager-state>

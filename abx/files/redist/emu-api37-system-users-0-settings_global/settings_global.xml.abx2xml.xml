@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<settings version="236">
+  <setting id="166" name="carrier_app_names" value="com.google.android.apps.tycho:Google Fi" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="118" name="adb_wifi_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="44" name="low_battery_sound_timeout" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="79" name="wear_os_version_string" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="36" name="car_undock_sound" value="/product/media/audio/ui/Undock.ogg" package="android" defaultValue="/product/media/audio/ui/Undock.ogg" defaultSysSet="true" />
+  <setting id="66" name="obtain_paired_device_location" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="83" name="system_capabilities" value="99" package="android" defaultValue="99" defaultSysSet="true" />
+  <setting id="109" name="apm_enhancement_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="170" name="Phenotype_boot_count" value="2" package="com.google.android.gms" />
+  <setting id="94" name="ambient_plugged_timeout_min" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="215" name="Phenotype_flags" value="activity_starts_logging_enabled:alarm_manager_constants:alarm_manager_dummy_flags:always_on_display_constants:anomaly_config:anomaly_config_version:anomaly_detection_constants:app_idle_constants:app_standby_enabled:backup_agent_timeout_parameters:battery_stats_constants:battery_tip_constants:binder_calls_stats:ble_scan_balanced_interval_ms:ble_scan_balanced_window_ms:ble_scan_low_power_interval_ms:ble_scan_low_power_window_ms:blocking_helper_dismiss_to_view_ratio:blocking_helper_streak_limit:emergency_call_codes_data:emergency_gesture_power_button_cooldown_period_ms:gnss_satellite_blocklist:hybrid_sysui_battery_warning_flags:job_scheduler_constants:job_scheduler_quota_controller_constants:job_scheduler_time_controller_constants:location_background_throttle_interval_ms:location_ignore_settings_package_whitelist:network_watchlist_enabled:night_display_forced_auto_mode_available:notification_snooze_options:phenotype_test_setting:settings_use_external_provider_api:settings_use_psd_api:smart_replies_in_notifications_flags:sqlite_compatibility_wal_flags:sys_uidcpupower:text_classifier_constants:zram_enabled" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="12" name="window_animation_scale" value="1.0" package="android" defaultValue="1.0" defaultSysSet="true" />
+  <setting id="216" name="_boot_Phenotype_flags" value="" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="186" name="battery_stats_constants" value="track_cpu_times_by_proc_state=false" package="com.google.android.gms" />
+  <setting id="194" name="blocking_helper_streak_limit" package="com.google.android.gms" />
+  <setting id="209" name="settings_use_psd_api" value="1" package="com.google.android.gms" />
+  <setting id="171" name="multi_sim_data_call" value="1" package="com.android.phone" defaultValue="1" defaultSysSet="true" />
+  <setting id="77" name="last_call_forward_action" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="127" name="tether_offload_disabled" value="1" package="com.google.android.googlesdksetup" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="189" name="ble_scan_balanced_interval_ms" value="730" package="com.google.android.gms" />
+  <setting id="167" name="verifier_timeout" value="17000" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="69" name="smart_illuminate_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="11" name="mode_ringer" value="2" package="android" defaultValue="2" defaultSysSet="true" />
+  <setting id="95" name="paired_device_os_type" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="39" name="default_install_location" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="25" name="wifi_display_on" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="47" name="device_name" value="sdk_gphone64_x86_64" package="android" defaultValue="sdk_gphone64_x86_64" defaultSysSet="true" />
+  <setting id="15" name="wifi_networks_available_notification_on" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="192" name="ble_scan_low_power_window_ms" value="140" package="com.google.android.gms" />
+  <setting id="32" name="dock_sounds_enabled_when_accessbility" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="176" name="activity_starts_logging_enabled" value="1" package="com.google.android.gms" />
+  <setting id="145" name="is_location_only_tz_detection" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="16" name="bluetooth_on" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="84" name="wear_platform_mr_number" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="213" name="text_classifier_constants" package="com.google.android.gms" />
+  <setting id="21" name="mobile_data" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="110" name="network_watchlist_last_report_time" value="1795842000000" package="android" defaultValue="1795842000000" defaultSysSet="true" />
+  <setting id="49" name="database_creation_buildid" value="CE2A.260420.051.A3" package="android" defaultValue="CE2A.260420.051.A3" defaultSysSet="true" />
+  <setting id="40" name="emergency_tone" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="155" name="cert_pin_content_url" value="https://www.gstatic.com/android/config_update/08202014-pins.txt" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="56" name="max_sound_trigger_detection_service_ops_per_day" value="1000" package="android" defaultValue="1000" defaultSysSet="true" />
+  <setting id="50" name="add_users_when_locked" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="37" name="dock_audio_media_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="101" name="tethered_config_state" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="181" name="anomaly_config_version" value="11" package="com.google.android.gms" />
+  <setting id="130" name="verifier_verify_adb_installs" value="0" package="com.google.android.googlesdksetup" defaultValue="0" defaultSysSet="true" />
+  <setting id="86" name="ambient_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="103" name="wear_media_sessions_package" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="195" name="emergency_call_codes_data" package="com.google.android.gms" />
+  <setting id="92" name="ambient_force_when_docked" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="67" name="phone_play_store_availability" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="135" name="adb_enabled" value="1" package="root" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="28" name="trusted_sound" value="/product/media/audio/ui/Trusted.ogg" package="android" defaultValue="/product/media/audio/ui/Trusted.ogg" defaultSysSet="true" />
+  <setting id="27" name="unlock_sound" value="/product/media/audio/ui/Unlock.ogg" package="android" defaultValue="/product/media/audio/ui/Unlock.ogg" defaultSysSet="true" />
+  <setting id="81" name="android_wear_version" value="4" package="android" defaultValue="4" defaultSysSet="true" />
+  <setting id="2" name="airplane_mode_radios" value="cell,bluetooth,uwb,wifi,wimax" package="android" defaultValue="cell,bluetooth,uwb,wifi,wimax" defaultSysSet="true" />
+  <setting id="24" name="wifi_max_dhcp_retry_count" value="9" package="android" defaultValue="9" defaultSysSet="true" />
+  <setting id="157" name="carrier_app_whitelist" value="4C36AF4A5BDAD97C1F3D8B283416D244496C2AC5EAFE8226079EF6F676FD1859:com.google.android.apps.tycho" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="113" name="wear_charging_experience_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="5" name="airplane_mode_toggleable_radios" value="bluetooth,wifi" package="android" defaultValue="bluetooth,wifi" defaultSysSet="true" />
+  <setting id="214" name="zram_enabled" value="1" package="com.google.android.gms" />
+  <setting id="96" name="user_hfp_client_setting" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="46" name="heads_up_notifications_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="133" name="low_power" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="200" name="job_scheduler_quota_controller_constants" value="max_job_count_per_rate_limiting_window=10,rate_limiting_window_ms=60000,max_job_count_active=75,max_session_count_active=75" package="com.google.android.gms" />
+  <setting id="199" name="job_scheduler_constants" value="" package="com.google.android.gms" />
+  <setting id="197" name="gnss_satellite_blocklist" value="" package="com.google.android.gms" />
+  <setting id="82" name="android_wear_system_edition" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="153" name="sms_short_codes_metadata_url" value="https://www.gstatic.com/android/config_update/09252026-sms-denylist-metadata.txt" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="60" name="charging_started_sound" value="/product/media/audio/ui/ChargingStarted.ogg" package="android" defaultValue="/product/media/audio/ui/ChargingStarted.ogg" defaultSysSet="true" />
+  <setting id="115" name="zen_mode_ringer_level" value="2" package="android" defaultValue="2" defaultSysSet="true" />
+  <setting id="116" name="user_disabled_hdr_formats" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="42" name="preferred_network_mode" value="33" package="android" defaultValue="33" defaultSysSet="true" />
+  <setting id="51" name="bluetooth_disabled_profiles" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="205" name="night_display_forced_auto_mode_available" value="0" package="com.google.android.gms" />
+  <setting id="164" name="send_action_app_error" value="1" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="107" name="ambient_offwrist_timeout_min" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="198" name="hybrid_sysui_battery_warning_flags" value="" package="com.google.android.gms" />
+  <setting id="34" name="desk_undock_sound" value="/product/media/audio/ui/Undock.ogg" package="android" defaultValue="/product/media/audio/ui/Undock.ogg" defaultSysSet="true" />
+  <setting id="58" name="zen_duration" package="android" />
+  <setting id="64" name="hotword_detection_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="54" name="mobile_data_always_on" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="65" name="smart_replies_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="74" name="wifi_power_save" value="120" package="android" defaultValue="120" defaultSysSet="true" />
+  <setting id="140" name="global_color_palette_version" value="1791779375" package="com.android.systemui" defaultValue="1791779375" defaultSysSet="true" />
+  <setting id="10" name="wifi_sleep_policy" value="2" package="android" defaultValue="2" defaultSysSet="true" />
+  <setting id="31" name="dock_sounds_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="45" name="wifi_scan_always_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="139" name="scene_container_enabled" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" />
+  <setting id="78" name="obtain_mute_when_off_body" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="98" name="burn_in_protection" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="137" name="network_recommendations_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="61" name="enable_non_resizable_multi_window" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="75" name="alt_bypass_wifi_requirement_time_millis" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="179" name="always_on_display_constants" package="com.google.android.gms" />
+  <setting id="138" name="bluetooth_sanitized_exposure_notification_supported" value="1" package="com.google.android.bluetooth" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="102" name="wear_media_controls_package" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="211" name="sqlite_compatibility_wal_flags" value="" package="com.google.android.gms" />
+  <setting id="4" name="satellite_mode_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="88" name="ambient_low_bit_enabled_dev" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="196" name="emergency_gesture_power_button_cooldown_period_ms" value="3000" package="com.google.android.gms" />
+  <setting id="35" name="car_dock_sound" value="/product/media/audio/ui/Dock.ogg" package="android" defaultValue="/product/media/audio/ui/Dock.ogg" defaultSysSet="true" />
+  <setting id="203" name="location_ignore_settings_package_whitelist" value="com.google.android.gms,com.google.android.dialer" package="com.google.android.gms" />
+  <setting id="57" name="sound_trigger_detection_service_op_timeout" value="15000" package="android" defaultValue="15000" defaultSysSet="true" />
+  <setting id="178" name="alarm_manager_dummy_flags" package="com.google.android.gms" />
+  <setting id="29" name="power_sounds_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="129" name="stay_on_while_plugged_in" value="1" package="com.google.android.googlesdksetup" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="202" name="location_background_throttle_interval_ms" value="600000" package="com.google.android.gms" />
+  <setting id="99" name="clockwork_sysui_package" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="48" name="lid_behavior" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="191" name="ble_scan_low_power_interval_ms" value="1400" package="com.google.android.gms" />
+  <setting id="217" name="zen_mode_config_etag" value="-618317256" package="android" defaultValue="-618317256" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="38" name="set_install_location" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="151" name="network_scoring_ui_enabled" value="1" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="112" name="zen_mode" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="182" name="anomaly_detection_constants" package="com.google.android.gms" />
+  <setting id="13" name="transition_animation_scale" value="1.0" package="android" defaultValue="1.0" defaultSysSet="true" />
+  <setting id="206" name="notification_snooze_options" package="com.google.android.gms" />
+  <setting id="3" name="satellite_mode_radios" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="146" name="multi_cb" value="2" package="com.google.android.gms" />
+  <setting id="17" name="cell_on" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="97" name="wear_companion_os_version" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="183" name="app_idle_constants" value="" package="com.google.android.gms" />
+  <setting id="19" name="data_roaming" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="177" name="alarm_manager_constants" value="" package="com.google.android.gms" />
+  <setting id="126" name="sysui_tuner_demo_on" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="136" name="network_recommendations_package" value="com.google.android.gms" package="android" defaultValue="com.google.android.gms" defaultSysSet="true" />
+  <setting id="1" name="theater_mode_on" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="18" name="cdma_cell_broadcast_sms" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="93" name="ambient_low_bit_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="193" name="blocking_helper_dismiss_to_view_ratio" package="com.google.android.gms" />
+  <setting id="90" name="ambient_tilt_to_bright" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="87" name="ambient_tilt_to_wake" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="76" name="setup_skipped" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="0" name="airplane_mode_on" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="108" name="force_desktop_mode_on_external_displays" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="53" name="default_restrict_background_data" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="30" name="low_battery_sound" value="/product/media/audio/ui/LowBattery.ogg" package="android" defaultValue="/product/media/audio/ui/LowBattery.ogg" defaultSysSet="true" />
+  <setting id="207" name="phenotype_test_setting" value="V15AboveDefault" package="com.google.android.gms" />
+  <setting id="204" name="network_watchlist_enabled" value="" package="com.google.android.gms" />
+  <setting id="22" name="netstats_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="85" name="mobile_signal_detector" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="52" name="wifi_wakeup_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="184" name="app_standby_enabled" value="1" package="com.google.android.gms" />
+  <setting id="63" name="gms_checkin_timeout_min" value="6" package="android" defaultValue="6" defaultSysSet="true" />
+  <setting id="114" name="wifi_migration_completed" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="168" name="cert_pin_metadata_url" value="https://www.gstatic.com/android/config_update/08202014-metadata.txt" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="100" name="clockwork_sysui_main_activity" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="43" name="subscription_mode" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="72" name="clockwork_24hr_time" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="161" name="sms_short_codes_content_url" value="https://www.gstatic.com/android/config_update/09252026-sms-denylist.txt" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="6" name="assisted_gps_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="210" name="smart_replies_in_notifications_flags" value="enabled=true,max_squeeze_remeasure_attempts=3,requires_targeting_p=true" package="com.google.android.gms" />
+  <setting id="26" name="lock_sound" value="/product/media/audio/ui/Lock.ogg" package="android" defaultValue="/product/media/audio/ui/Lock.ogg" defaultSysSet="true" />
+  <setting id="80" name="side_button" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="8" name="auto_time_zone" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="128" name="wifi_on" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="59" name="wireless_charging_started_sound" value="/product/media/audio/ui/ChargingStarted.ogg" package="android" defaultValue="/product/media/audio/ui/ChargingStarted.ogg" defaultSysSet="true" />
+  <setting id="150" name="content_capture_service_explicitly_enabled" value="default" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="131" name="device_provisioned" value="1" package="com.google.android.googlesdksetup" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="180" name="anomaly_config" value="" package="com.google.android.gms" />
+  <setting id="70" name="clockwork_auto_time" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="187" name="battery_tip_constants" value="app_restriction_enabled=true" package="com.google.android.gms" />
+  <setting id="208" name="settings_use_external_provider_api" value="1" package="com.google.android.gms" />
+  <setting id="7" name="auto_time" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="73" name="auto_wifi" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="169" name="autofill_compat_mode_allowed_packages" value="com.brave.browser[url_bar]:com.brave.browser_beta[url_bar]:com.brave.browser_nightly[url_bar]:com.microsoft.emmx[url_bar]:com.microsoft.emmx.beta[url_bar]:com.microsoft.emmx.canary[url_bar]:com.microsoft.emmx.dev[url_bar]:com.opera.browser[url_field]:com.opera.browser.beta[url_bar]:com.opera.mini.native[url_bar]:com.opera.mini.native.beta[url_bar]:com.sec.android.app.sbrowser[location_bar_edit_text]:com.sec.android.app.sbrowser.beta[location_bar_edit_text]:org.mozilla.fennec_aurora[url_bar]:org.mozilla.firefox[url_bar]:org.mozilla.firefox_beta[url_bar]" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="124" name="shade_display_awareness" value="status_bar_latest_touch" package="com.android.systemui" defaultValue="status_bar_latest_touch" defaultSysSet="true" />
+  <setting id="106" name="battery_charging_state_enforce_level" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="23" name="usb_mass_storage_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="212" name="sys_uidcpupower" value="" package="com.google.android.gms" />
+  <setting id="105" name="battery_charging_state_update_delay" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="62" name="has_pay_tokens" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="173" name="multi_sim_sms" value="1" package="com.android.phone" defaultValue="1" defaultSysSet="true" />
+  <setting id="172" name="multi_sim_voice_call" value="1" package="com.android.phone" defaultValue="1" defaultSysSet="true" />
+  <setting id="91" name="current_watchface_decomposable" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="41" name="call_auto_retry" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="104" name="wifi_always_requested" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="71" name="clockwork_auto_time_zone" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="147" name="audio_safe_volume_state" value="1" package="android" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="144" name="watch_ranging_supported_by_primary_device" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" />
+  <setting id="125" name="boot_count" value="2" package="android" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="188" name="binder_calls_stats" value="" package="com.google.android.gms" />
+  <setting id="33" name="desk_dock_sound" value="/product/media/audio/ui/Dock.ogg" package="android" defaultValue="/product/media/audio/ui/Dock.ogg" defaultSysSet="true" />
+  <setting id="190" name="ble_scan_balanced_window_ms" value="183" package="com.google.android.gms" />
+  <setting id="89" name="ambient_touch_to_wake" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="201" name="job_scheduler_time_controller_constants" value="" package="com.google.android.gms" />
+  <setting id="68" name="bug_report" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="185" name="backup_agent_timeout_parameters" value="" package="com.google.android.gms" />
+</settings>
+<namespaceHashes />

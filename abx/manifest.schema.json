@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Gear-I/Public-Test-Data/abx/manifest.schema.json",
+  "title": "ABX test corpus manifest",
+  "description": "One entry per ABX (Android Binary XML) file. Paths are relative to the folder holding manifest.json.",
+  "type": "object",
+  "required": ["manifest_version", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "manifest_version": { "const": 1 },
+    "files": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "counts": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+    "entry": {
+      "type": "object",
+      "required": ["id", "redistributable", "file", "source", "header", "scan", "reference"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+        "artifact": { "description": "Path on the device, e.g. /data/system/packages.xml.", "type": "string" },
+        "android_version": { "type": "string" },
+        "redistributable": { "type": "boolean" },
+        "file": {
+          "type": "object", "required": ["path", "sha256", "size"], "additionalProperties": false,
+          "properties": { "path": { "type": "string" }, "sha256": { "$ref": "#/$defs/sha256" }, "size": { "type": "integer" } }
+        },
+        "source": {
+          "type": "object", "required": ["name", "licence"], "additionalProperties": false,
+          "properties": {
+            "name": { "type": "string" }, "url": { "type": "string" }, "licence": { "type": "string" },
+            "terms_url": { "type": "string" }, "image_name": { "type": "string" },
+            "path_in_image": { "type": "string" }, "retrieved": { "type": "string" }
+          }
+        },
+        "header": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "magic_ok": { "description": "file starts with 41 42 58 00 (\"ABX\\0\")", "type": "boolean" },
+            "protocol_version": { "type": ["integer", "null"] }
+          }
+        },
+        "scan": {
+          "description": "Independent token scan (tools/add_to_manifest.py, written from AOSP BinaryXmlSerializer).",
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "magic_ok": { "type": "boolean" },
+            "tokens": { "$ref": "#/$defs/counts" },
+            "attribute_types": { "$ref": "#/$defs/counts" },
+            "text_types": { "$ref": "#/$defs/counts" },
+            "interned_strings": { "type": "integer" },
+            "error": { "type": "string" }
+          }
+        },
+        "reference": {
+          "description": "Text XML written by Android's own abx2xml from this file, and counts read from it.",
+          "type": "object", "required": ["tool", "xml_path", "xml_sha256", "scan_agrees"], "additionalProperties": false,
+          "properties": {
+            "tool": { "type": "string" },
+            "xml_path": { "type": "string" },
+            "xml_sha256": { "$ref": "#/$defs/sha256" },
+            "elements": { "type": "integer" },
+            "attributes": { "type": "integer" },
+            "text_nodes": { "description": "non-blank text nodes", "type": "integer" },
+            "comments": { "type": "integer" },
+            "top_level_elements": { "description": "Android writes some files with more than one", "type": "integer" },
+            "scan_agrees": { "description": "scan START_TAG/ATTRIBUTE counts equal elements/attributes; null if the reference is not plain XML", "type": ["boolean", "null"] },
+            "note": { "type": "string" }
+          }
+        },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

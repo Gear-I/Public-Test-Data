@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<job-info version="1">
+  <job jobid="1" package="com.android.providers.settings" class="com.android.providers.settings.WriteFallbackSettingsFilesJobService" sourcePackageName="com.android.providers.settings" namespace="SettingsProviderJobsNamespace" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" lastSuccessfulRunTime="1795902050540" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints charging="true" />
+    <periodic period="86400000" flex="86400000" deadline="1796074687826" delay="1795988287826" />
+    <extras>
+      <string name="config">/data/system/users/0/settings_config.xml</string>
+      <string name="global">/data/system/users/0/settings_global.xml</string>
+      <string name="secure">/data/system/users/0/settings_secure.xml</string>
+      <string name="system">/data/system/users/0/settings_system.xml</string>
+      <string name="ssaid">/data/system/users/0/settings_ssaid.xml</string>
+    </extras>
+  </job>
+  <job jobid="16964307" package="android" class="com.android.server.appsearch.contactsindexer.ContactsIndexerMaintenanceService" sourcePackageName="android" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" lastSuccessfulRunTime="0" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints idle="true" battery-not-low="true" />
+    <periodic period="2592000000" flex="1296000000" deadline="1798494344833" delay="1797198344833" />
+    <extras>
+      <int name="user_id" value="0" />
+      <int name="indexer_type" value="0" />
+    </extras>
+  </job>
+  <job jobid="0" package="android" class="com.android.server.usage.UsageStatsIdleService" sourcePackageName="android" namespace="usagestats_mapping" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" lastSuccessfulRunTime="0" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints />
+    <one-off deadline="1796074912285" delay="1795988512285" />
+    <extras>
+      <int name="user_id" value="0" />
+    </extras>
+  </job>
+  <job jobid="461234957" package="android" class="com.android.server.appsearch.AppSearchMaintenanceService" sourcePackageName="android" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" lastSuccessfulRunTime="0" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints idle="true" charging="true" battery-not-low="true" />
+    <periodic period="86400000" flex="86400000" deadline="1795988550362" delay="1795902150362" />
+    <extras>
+      <int name="user_id" value="0" />
+    </extras>
+  </job>
+  <job jobid="16942831" package="android" class="com.android.server.appsearch.contactsindexer.ContactsIndexerMaintenanceService" sourcePackageName="android" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" internalFlags="1" lastSuccessfulRunTime="0" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints idle="true" battery-not-low="true" />
+    <one-off />
+    <extras>
+      <int name="user_id" value="0" />
+      <int name="indexer_type" value="1" />
+    </extras>
+  </job>
+  <job jobid="1000" package="com.android.settings" class="com.google.android.settings.dawn.CleanupJobService" sourcePackageName="com.android.settings" sourceUserId="0" uid="1000" bias="0" priority="300" flags="0" internalFlags="1" lastSuccessfulRunTime="0" lastFailedRunTime="0" cumulativeExecutionTime="0">
+    <constraints idle="true" />
+    <one-off />
+    <extras />
+  </job>
+</job-info>

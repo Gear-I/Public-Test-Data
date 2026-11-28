@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<root>
+  <policy-engine-migration migratedToPolicyEngine="true" migratedPostUpgrade="true" securityLogMigrated="true" suspendedPackagesMigrated="true" resetPasswordWithTokenMigrated="true" setApplicationRestrictionsMigrated="true" memoryTaggingMigrated="true" setKeyguardDisabledFeaturesMigrated="true" permissionGrantStateMigrated="true" crossProfileWidgetProviderMigrated="true" />
+</root>

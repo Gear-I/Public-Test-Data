@@ -1,0 +1,1157 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<app-ops v="1">
+  <pkg n="com.android.phone">
+    <uid n="0">
+      <op n="1" />
+      <op n="75" m="0" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.dynsystem">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="android">
+    <uid n="1000">
+      <op n="0">
+        <st n="214748364801" t="1795902466951" />
+      </op>
+      <op n="4">
+        <st n="214748364801" t="1795902294826" />
+      </op>
+      <op n="24">
+        <st n="214748364801" t="1795902136747" d="470014" />
+      </op>
+      <op n="40">
+        <st n="214748364801" t="1795902605463" d="73" />
+      </op>
+      <op n="41">
+        <st n="214748364801" t="1795902074855" d="531906" />
+        <st id="SensorNotificationService" n="214748364801" t="1795902068308" d="538453" />
+        <st id="CountryDetector" n="214748364801" t="1795902255078" d="172142" />
+      </op>
+      <op n="43">
+        <st n="214748364801" t="1795902574288" />
+      </op>
+      <op n="93" />
+      <op n="105">
+        <st n="214748364801" t="1795902561912" />
+        <st id="GnssService" n="214748364801" t="1795902560316" />
+      </op>
+      <op n="111">
+        <st n="214748364801" t="1795902582587" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.providers.settings">
+    <uid n="1000">
+      <op n="93" />
+      <op n="169">
+        <st n="214748364801" t="1795902211774" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.inputdevices">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.server.telecom">
+    <uid n="1000">
+      <op n="6">
+        <st n="214748364801" t="1795902354556" />
+      </op>
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.keychain">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.localtransport">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.DeviceAsWebcam">
+    <uid n="1000">
+      <op n="92">
+        <st n="214748364801" t="1795902512604" />
+      </op>
+      <op n="93" />
+      <op n="169">
+        <st n="214748364801" t="1795902576035" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.emulator.multidisplay">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.settings">
+    <uid n="1000">
+      <op n="93" />
+      <op n="105">
+        <st n="214748364801" t="1795902584401" />
+      </op>
+      <op n="111">
+        <st n="214748364801" t="1795902579016" />
+      </op>
+      <op n="139">
+        <st n="214748364801" t="1795902582534" />
+      </op>
+      <op n="169">
+        <st n="214748364801" t="1795902072680" d="534081" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.location.fused">
+    <uid n="1000">
+      <op n="93" />
+    </uid>
+  </pkg>
+  <pkg n="com.android.providers.telephony">
+    <uid n="1001" />
+  </pkg>
+  <pkg n="com.android.mms.service">
+    <uid n="1001" />
+  </pkg>
+  <pkg n="com.android.ons">
+    <uid n="1001" />
+  </pkg>
+  <pkg n="com.android.stk">
+    <uid n="1001" />
+  </pkg>
+  <pkg n="com.android.phone">
+    <uid n="1001">
+      <op n="40">
+        <st n="214748364801" t="1795902590264" d="32" />
+        <st n="1503238553601" t="1795902503505" d="36" />
+      </op>
+      <op n="41">
+        <st n="214748364801" t="1795902537298" d="4698" />
+      </op>
+      <op n="105">
+        <st n="214748364801" r="1795902604136" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.bluetooth">
+    <uid n="1002">
+      <op n="40">
+        <st n="214748364801" t="1795902224244" d="2" />
+        <st n="1503238553601" t="1795902426234" d="7" />
+      </op>
+      <op n="43">
+        <st n="214748364801" r="1795902497574" />
+      </op>
+      <op n="111">
+        <st n="214748364801" t="1795902498856" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.nfc">
+    <uid n="1027" />
+  </pkg>
+  <pkg n="com.google.android.nfc">
+    <uid n="1027" />
+  </pkg>
+  <pkg n="audioserver">
+    <uid n="1041">
+      <op n="40">
+        <st n="1503238553601" t="1795902469125" d="1531" />
+      </op>
+      <op n="43">
+        <st n="1503238553601" r="1795902560439" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.se">
+    <uid n="1068" />
+  </pkg>
+  <pkg n="com.google.android.networkstack.tethering">
+    <uid n="1073">
+      <op n="105">
+        <st n="214748364801" r="1795902558848" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.cellbroadcastservice">
+    <uid n="1073">
+      <op n="40">
+        <st n="214748364801" t="1795902529843" d="3613" />
+      </op>
+      <op n="105">
+        <st n="214748364801" r="1795902542429" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.networkstack">
+    <uid n="1073">
+      <op n="40">
+        <st n="214748364801" t="1795902507596" d="6912" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.shell">
+    <uid n="2000" />
+  </pkg>
+  <pkg n="com.android.carrierconfig.auto_generated_rro_product__">
+    <uid n="10000" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_10_pro_xl">
+    <uid n="10001" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_8_pro">
+    <uid n="10002" />
+  </pkg>
+  <pkg n="com.google.android.overlay.largescreenconfig">
+    <uid n="10003" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_9_pro_fold">
+    <uid n="10004" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_9_pro">
+    <uid n="10005" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_4_xl">
+    <uid n="10006" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_9_pro_fold">
+    <uid n="10007" />
+  </pkg>
+  <pkg n="com.google.android.networkstack.tethering.emulator">
+    <uid n="10008" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.double">
+    <uid n="10009" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_8">
+    <uid n="10010" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_3">
+    <uid n="10011" />
+  </pkg>
+  <pkg n="com.android.companiondevicemanager.auto_generated_characteristics_rro">
+    <uid n="10012" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_10_pro_fold">
+    <uid n="10013" />
+  </pkg>
+  <pkg n="com.android.settings.auto_generated_rro_product__">
+    <uid n="10014" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_6">
+    <uid n="10015" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_10_pro">
+    <uid n="10016" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_9_pro_xl">
+    <uid n="10017" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.corner">
+    <uid n="10018" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_6_pro">
+    <uid n="10019" />
+  </pkg>
+  <pkg n="com.android.devicediagnostics.auto_generated_rro_product__">
+    <uid n="10020" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_9">
+    <uid n="10021" />
+  </pkg>
+  <pkg n="com.android.theme.font.notoserifsource">
+    <uid n="10022" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_9a">
+    <uid n="10023" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_3">
+    <uid n="10024" />
+  </pkg>
+  <pkg n="com.google.android.uwb.resources.goldfish.overlay">
+    <uid n="10025" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_2_xl">
+    <uid n="10026" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_fold">
+    <uid n="10027" />
+  </pkg>
+  <pkg n="com.android.providers.settings.auto_generated_rro_product__">
+    <uid n="10028" />
+  </pkg>
+  <pkg n="com.google.android.verifier.overlay">
+    <uid n="10029" />
+  </pkg>
+  <pkg n="com.android.role.notes.enabled">
+    <uid n="10030" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_10_pro_xl">
+    <uid n="10031" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_9_pro_xl">
+    <uid n="10032" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_6a">
+    <uid n="10033" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_3a">
+    <uid n="10034" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_9_pro">
+    <uid n="10035" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_7">
+    <uid n="10036" />
+  </pkg>
+  <pkg n="com.android.internal.systemui.navbar.threebutton">
+    <uid n="10037" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_5">
+    <uid n="10038" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.hole">
+    <uid n="10039" />
+  </pkg>
+  <pkg n="com.android.phone.auto_generated_rro_product__">
+    <uid n="10040" />
+  </pkg>
+  <pkg n="com.google.android.overlay.largescreensettingsprovider">
+    <uid n="10041" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_5">
+    <uid n="10042" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_7_pro">
+    <uid n="10043" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_3a_xl">
+    <uid n="10044" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_8a">
+    <uid n="10045" />
+  </pkg>
+  <pkg n="com.android.providers.telephony.auto_generated_rro_product__">
+    <uid n="10046" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_9">
+    <uid n="10047" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_8_pro">
+    <uid n="10048" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.emu01">
+    <uid n="10049" />
+  </pkg>
+  <pkg n="com.android.simappdialog.auto_generated_rro_product__">
+    <uid n="10050" />
+  </pkg>
+  <pkg n="com.android.managedprovisioning.auto_generated_rro_product__">
+    <uid n="10051" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_3_xl">
+    <uid n="10052" />
+  </pkg>
+  <pkg n="com.google.android.overlay.googleconfig">
+    <uid n="10053" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_10">
+    <uid n="10054" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_4">
+    <uid n="10055" />
+  </pkg>
+  <pkg n="com.android.internal.systemui.navbar.twobutton">
+    <uid n="10056" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_6a">
+    <uid n="10057" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_4a">
+    <uid n="10058" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_10a">
+    <uid n="10059" />
+  </pkg>
+  <pkg n="com.android.internal.systemui.navbar.transparent">
+    <uid n="10060" />
+  </pkg>
+  <pkg n="com.android.providers.telephony.auto_generated_characteristics_rro">
+    <uid n="10061" />
+  </pkg>
+  <pkg n="com.android.internal.systemui.navbar.gestural">
+    <uid n="10062" />
+  </pkg>
+  <pkg n="com.google.android.overlay.googlewebview">
+    <uid n="10063" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_4">
+    <uid n="10064" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_10_pro">
+    <uid n="10065" />
+  </pkg>
+  <pkg n="com.android.storagemanager.auto_generated_rro_product__">
+    <uid n="10066" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_10a">
+    <uid n="10067" />
+  </pkg>
+  <pkg n="com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__">
+    <uid n="10068" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_10">
+    <uid n="10069" />
+  </pkg>
+  <pkg n="com.android.bips.auto_generated_rro_product__">
+    <uid n="10070" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_8a">
+    <uid n="10071" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_7a">
+    <uid n="10072" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_4_xl">
+    <uid n="10073" />
+  </pkg>
+  <pkg n="android.auto_generated_rro_product__">
+    <uid n="10074" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_7_pro">
+    <uid n="10075" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.waterfall">
+    <uid n="10076" />
+  </pkg>
+  <pkg n="com.android.traceur.auto_generated_rro_product__">
+    <uid n="10077" />
+  </pkg>
+  <pkg n="com.google.android.overlay.permissioncontroller">
+    <uid n="10078" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_fold">
+    <uid n="10079" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_6_pro">
+    <uid n="10080" />
+  </pkg>
+  <pkg n="com.android.internal.display.cutout.emulation.tall">
+    <uid n="10081" />
+  </pkg>
+  <pkg n="com.android.providers.contacts.auto_generated_rro_product__">
+    <uid n="10082" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_6">
+    <uid n="10083" />
+  </pkg>
+  <pkg n="com.google.android.overlay.pixelconfigcommon">
+    <uid n="10084" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_8">
+    <uid n="10085" />
+  </pkg>
+  <pkg n="android.auto_generated_characteristics_rro">
+    <uid n="10086" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_10_pro_fold">
+    <uid n="10087" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_3a_xl">
+    <uid n="10088" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_3a">
+    <uid n="10089" />
+  </pkg>
+  <pkg n="com.android.internal.ranchu.commonoverlay">
+    <uid n="10090" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_7">
+    <uid n="10091" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_3_xl">
+    <uid n="10092" />
+  </pkg>
+  <pkg n="com.android.systemui.emulation.pixel_4a">
+    <uid n="10093" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_9a">
+    <uid n="10094" />
+  </pkg>
+  <pkg n="com.android.phone.auto_generated_characteristics_rro">
+    <uid n="10095" />
+  </pkg>
+  <pkg n="com.android.internal.emulation.pixel_7a">
+    <uid n="10096" />
+  </pkg>
+  <pkg n="com.android.systemui.auto_generated_rro_product__">
+    <uid n="10097" />
+  </pkg>
+  <pkg n="com.google.android.connectivity.resources.goldfish.overlay">
+    <uid n="10098" />
+  </pkg>
+  <pkg n="com.google.android.marvin.talkbackoverlay">
+    <uid n="10099" />
+  </pkg>
+  <pkg n="com.android.phone.auto_generated_rro_vendor__">
+    <uid n="10100" />
+  </pkg>
+  <pkg n="android.auto_generated_rro_vendor__">
+    <uid n="10101" />
+  </pkg>
+  <pkg n="com.android.systemui.auto_generated_rro_vendor__">
+    <uid n="10102" />
+  </pkg>
+  <pkg n="com.android.carrierconfig.auto_generated_rro_vendor__">
+    <uid n="10103" />
+  </pkg>
+  <pkg n="com.android.managedprovisioning">
+    <uid n="10104" />
+  </pkg>
+  <pkg n="com.android.backupconfirm">
+    <uid n="10105" />
+  </pkg>
+  <pkg n="com.google.android.tag">
+    <uid n="10106" />
+  </pkg>
+  <pkg n="com.android.vpndialogs">
+    <uid n="10107" />
+  </pkg>
+  <pkg n="com.android.cellbroadcastreceiver">
+    <uid n="10108">
+      <op n="57">
+        <st n="1503238553604" r="1795902318643" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.wallpaper.livepicker">
+    <uid n="10109" />
+  </pkg>
+  <pkg n="com.android.providers.calendar">
+    <uid n="10110">
+      <op n="40">
+        <st n="1288490188801" t="1795902359731" d="727" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.calllogbackup">
+    <uid n="10111" />
+  </pkg>
+  <pkg n="com.android.providers.contactkeys">
+    <uid n="10111" />
+  </pkg>
+  <pkg n="com.android.providers.blockednumber">
+    <uid n="10111" />
+  </pkg>
+  <pkg n="com.android.providers.userdictionary">
+    <uid n="10111" />
+  </pkg>
+  <pkg n="com.android.providers.contacts">
+    <uid n="10111">
+      <op n="6">
+        <st n="1503238553601" t="1795902250740" />
+      </op>
+      <op n="7">
+        <st n="1073741824001" t="1795902254077" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.providers.downloads">
+    <uid n="10112" />
+  </pkg>
+  <pkg n="com.android.providers.downloads.ui">
+    <uid n="10112" />
+  </pkg>
+  <pkg n="com.android.mtp">
+    <uid n="10112" />
+  </pkg>
+  <pkg n="com.android.soundpicker">
+    <uid n="10112" />
+  </pkg>
+  <pkg n="com.android.externalstorage">
+    <uid n="10113" />
+  </pkg>
+  <pkg n="com.android.intentresolver">
+    <uid n="10114" />
+  </pkg>
+  <pkg n="com.android.proxyhandler">
+    <uid n="10115" />
+  </pkg>
+  <pkg n="com.android.contactspicker">
+    <uid n="10116" />
+  </pkg>
+  <pkg n="com.android.eyedropper">
+    <uid n="10117" />
+  </pkg>
+  <pkg n="com.android.musicfx">
+    <uid n="10118" />
+  </pkg>
+  <pkg n="com.android.sharedstoragebackup">
+    <uid n="10119" />
+  </pkg>
+  <pkg n="com.google.android.packageinstaller">
+    <uid n="10120" />
+  </pkg>
+  <pkg n="com.android.credentialmanager">
+    <uid n="10121" />
+  </pkg>
+  <pkg n="com.android.devicediagnostics">
+    <uid n="10122" />
+  </pkg>
+  <pkg n="com.android.privatespace">
+    <uid n="10123" />
+  </pkg>
+  <pkg n="com.google.android.documentsui">
+    <uid n="10124" />
+  </pkg>
+  <pkg n="com.android.bips">
+    <uid n="10125" />
+  </pkg>
+  <pkg n="com.google.android.printservice.recommendation">
+    <uid n="10126" />
+  </pkg>
+  <pkg n="com.android.providers.partnerbookmarks">
+    <uid n="10127" />
+  </pkg>
+  <pkg n="com.android.certinstaller">
+    <uid n="10128" />
+  </pkg>
+  <pkg n="com.android.pacprocessor">
+    <uid n="10129" />
+  </pkg>
+  <pkg n="com.android.printspooler">
+    <uid n="10130" />
+  </pkg>
+  <pkg n="com.android.htmlviewer">
+    <uid n="10131" />
+  </pkg>
+  <pkg n="com.android.bluetoothmidiservice">
+    <uid n="10132" />
+  </pkg>
+  <pkg n="com.android.dreams.basic">
+    <uid n="10133" />
+  </pkg>
+  <pkg n="com.android.simappdialog">
+    <uid n="10134" />
+  </pkg>
+  <pkg n="com.android.egg">
+    <uid n="10135" />
+  </pkg>
+  <pkg n="com.google.android.captiveportallogin">
+    <uid n="10136" />
+  </pkg>
+  <pkg n="com.android.appsearch.aiseal.config">
+    <uid n="10137" />
+  </pkg>
+  <pkg n="com.android.companiondevicemanager">
+    <uid n="10138" />
+  </pkg>
+  <pkg n="com.google.android.ext.shared">
+    <uid n="10139" />
+  </pkg>
+  <pkg n="com.android.bookmarkprovider">
+    <uid n="10140" />
+  </pkg>
+  <pkg n="com.android.wallpaperbackup">
+    <uid n="10141" />
+  </pkg>
+  <pkg n="com.android.cameraextensions">
+    <uid n="10142" />
+  </pkg>
+  <pkg n="com.android.traceur">
+    <uid n="10143" />
+  </pkg>
+  <pkg n="com.android.carrierdefaultapp">
+    <uid n="10144" />
+  </pkg>
+  <pkg n="com.google.android.apps.safetyhub">
+    <uid n="10145" />
+  </pkg>
+  <pkg n="com.google.android.apps.bard">
+    <uid n="10146" />
+  </pkg>
+  <pkg n="com.google.android.configupdater">
+    <uid n="10147" />
+  </pkg>
+  <pkg n="com.android.imsserviceentitlement">
+    <uid n="10148">
+      <op n="105">
+        <st n="1288490188801" r="1795902502336" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.apps.restore">
+    <uid n="10149" />
+  </pkg>
+  <pkg n="com.google.android.partnersetup">
+    <uid n="10150" />
+  </pkg>
+  <pkg n="com.google.android.odad">
+    <uid n="10151">
+      <op n="24" m="0" />
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.projection.gearhead">
+    <uid n="10152" />
+  </pkg>
+  <pkg n="com.google.android.apps.messaging">
+    <uid n="10153" />
+  </pkg>
+  <pkg n="com.google.android.gms.supervision">
+    <uid n="10154" />
+  </pkg>
+  <pkg n="com.google.android.settings.intelligence">
+    <uid n="10155" />
+  </pkg>
+  <pkg n="com.google.android.deskclock">
+    <uid n="10156" />
+  </pkg>
+  <pkg n="com.google.android.verifier">
+    <uid n="10157" />
+  </pkg>
+  <pkg n="com.google.android.apps.pulse">
+    <uid n="10158" />
+  </pkg>
+  <pkg n="com.google.android.dialer">
+    <uid n="10159">
+      <op n="4">
+        <st n="1288490188801" t="1795902565126" />
+      </op>
+      <op n="6">
+        <st n="1288490188801" t="1795902563778" />
+      </op>
+      <op n="24" m="0">
+        <st n="1288490188801" t="1795902562950" />
+      </op>
+      <op n="40">
+        <st n="1288490188801" t="1795902561284" d="2447" />
+      </op>
+      <op n="52">
+        <st n="1288490188801" t="1795902563785" />
+      </op>
+      <op n="62">
+        <st n="1288490188808" t="1795902598272" pp="com.google.android.gms" pc="com.google.android.gms.usagereporting" pu="10209" />
+        <st n="1503238553608" t="1795902599490" pp="com.google.android.gms" pc="com.google.android.gms.usagereporting" pu="10209" />
+      </op>
+      <op n="105">
+        <st n="1288490188801" r="1795902599211" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.apps.wellbeing">
+    <uid n="10160">
+      <op n="40">
+        <st n="1073741824001" t="1795902500418" d="1866" />
+        <st n="1503238553601" t="1795902500141" d="277" />
+      </op>
+      <op n="76">
+        <st n="1073741824001" t="1795902366522" d="2823" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.as">
+    <uid n="10161">
+      <op n="0" />
+      <op n="4">
+        <st n="1073741824001" t="1795902510425" />
+      </op>
+      <op n="6">
+        <st n="1073741824001" t="1795902509771" />
+      </op>
+      <op n="14">
+        <st n="1073741824001" t="1795902529814" />
+      </op>
+      <op n="41">
+        <st n="1073741824001" t="1795902534734" d="113" />
+      </op>
+      <op n="43">
+        <st n="1503238553601" r="1795902480342" />
+      </op>
+      <op n="148">
+        <st n="1073741824001" t="1795902499272" />
+      </op>
+      <op n="176">
+        <st n="1073741824001" r="1795902530326" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.googlequicksearchbox">
+    <uid n="10162">
+      <op n="24" m="0" />
+      <op n="40">
+        <st n="1073741824001" t="1795902258079" d="75789" />
+        <st n="1288490188801" t="1795902571637" d="650" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.as.oss">
+    <uid n="10163" />
+  </pkg>
+  <pkg n="com.google.android.gm">
+    <uid n="10164" />
+  </pkg>
+  <pkg n="com.google.android.markup">
+    <uid n="10165" />
+  </pkg>
+  <pkg n="com.google.android.marvin.talkback">
+    <uid n="10166">
+      <op n="73">
+        <st n="1503238553601" t="1795902606361" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.soundpicker">
+    <uid n="10167" />
+  </pkg>
+  <pkg n="com.google.android.apps.accessibility.voiceaccess">
+    <uid n="10168">
+      <op n="73">
+        <st n="1503238553601" t="1795902605987" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.youtube">
+    <uid n="10169" />
+  </pkg>
+  <pkg n="com.google.android.contacts">
+    <uid n="10170">
+      <op n="176" m="0" />
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.calendar">
+    <uid n="10171" />
+  </pkg>
+  <pkg n="com.google.android.webview">
+    <uid n="10172" />
+  </pkg>
+  <pkg n="com.google.android.apps.customization.pixel">
+    <uid n="10173" />
+  </pkg>
+  <pkg n="com.google.android.apps.youtube.music">
+    <uid n="10174" />
+  </pkg>
+  <pkg n="com.google.android.apps.maps">
+    <uid n="10175" />
+  </pkg>
+  <pkg n="com.google.android.modulemetadata">
+    <uid n="10176" />
+  </pkg>
+  <pkg n="com.google.mainline.adservices">
+    <uid n="10177" />
+  </pkg>
+  <pkg n="com.google.android.apps.docs">
+    <uid n="10178" />
+  </pkg>
+  <pkg n="com.google.android.inputmethod.latin">
+    <uid n="10179">
+      <op n="24">
+        <st n="1288490188801" r="1795902149719" />
+      </op>
+      <op n="29">
+        <st n="1288490188801" t="1795902333418" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.trichromelibrary_763221838">
+    <uid n="10180" />
+  </pkg>
+  <pkg n="com.google.android.tts">
+    <uid n="10181">
+      <op n="40">
+        <st n="1073741824001" t="1795902445573" d="25943" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.apps.photos">
+    <uid n="10182">
+      <op n="40">
+        <st n="1288490188801" t="1795902583070" d="618" />
+      </op>
+      <op n="81">
+        <st n="1288490188801" t="1795902534340" />
+      </op>
+      <op n="83">
+        <st n="1288490188801" t="1795902534341" />
+      </op>
+      <op n="85">
+        <st n="1288490188801" t="1795902534325" />
+      </op>
+      <op n="92">
+        <st n="1288490188801" r="1795902534232" />
+      </op>
+      <op n="123">
+        <st n="1288490188801" t="1795902534270" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.mainline.telemetry">
+    <uid n="10183" />
+  </pkg>
+  <pkg n="com.android.chrome">
+    <uid n="10184" />
+  </pkg>
+  <pkg n="com.android.vending">
+    <uid n="10185" />
+  </pkg>
+  <pkg n="com.android.camera2">
+    <uid n="10186" />
+  </pkg>
+  <pkg n="com.google.android.accessibility.switchaccess">
+    <uid n="10187">
+      <op n="73">
+        <st n="1503238553601" t="1795902605779" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.telephony.satellite">
+    <uid n="10188" />
+  </pkg>
+  <pkg n="com.android.systemui">
+    <uid n="10189">
+      <op n="4">
+        <st n="214748364801" t="1795902253640" />
+      </op>
+      <op n="24">
+        <st n="214748364801" t="1795902044885" r="1795902044800" d="561882" />
+      </op>
+      <op n="40">
+        <st n="214748364801" t="1795902502336" d="1172" />
+      </op>
+      <op n="105">
+        <st n="214748364801" r="1795902560910" />
+      </op>
+      <op n="111">
+        <st n="214748364801" t="1795902500412" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.carrierconfig">
+    <uid n="10190" />
+  </pkg>
+  <pkg n="com.google.android.googlesdksetup">
+    <uid n="10191">
+      <op n="71">
+        <st n="429496729601" t="1795902044420" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.wallpapercropper">
+    <uid n="10192" />
+  </pkg>
+  <pkg n="com.android.storagemanager">
+    <uid n="10193" />
+  </pkg>
+  <pkg n="com.google.android.avatarpicker">
+    <uid n="10194" />
+  </pkg>
+  <pkg n="com.android.wallpaper">
+    <uid n="10195" />
+  </pkg>
+  <pkg n="com.android.systemui.plugin.globalactions.wallet">
+    <uid n="10196" />
+  </pkg>
+  <pkg n="com.google.android.gsf">
+    <uid n="10197" />
+  </pkg>
+  <pkg n="com.google.android.apps.nexuslauncher">
+    <uid n="10198">
+      <op n="148">
+        <st n="429496729601" t="1795902189586" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.emulator.radio.config">
+    <uid n="10199" />
+  </pkg>
+  <pkg n="com.google.android.feedback">
+    <uid n="10200" />
+  </pkg>
+  <pkg n="com.google.android.apps.wallpaper">
+    <uid n="10201" />
+  </pkg>
+  <pkg n="com.android.systemui.accessibility.accessibilitymenu">
+    <uid n="10202">
+      <op n="73">
+        <st n="1503238553601" t="1795902605776" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.android.emergency">
+    <uid n="10203" />
+  </pkg>
+  <pkg n="com.google.android.uwb.resources">
+    <uid n="10204" />
+  </pkg>
+  <pkg n="com.google.android.connectivity.resources">
+    <uid n="10205" />
+  </pkg>
+  <pkg n="com.android.compos.payload">
+    <uid n="10206" />
+  </pkg>
+  <pkg n="com.google.android.healthconnect.controller">
+    <uid n="10207" />
+  </pkg>
+  <pkg n="com.google.android.health.connect.backuprestore">
+    <uid n="10208" />
+  </pkg>
+  <pkg n="com.google.android.gms">
+    <uid n="10209">
+      <op n="0" />
+      <op n="1">
+        <st id="network_location_provider" n="1073741824001" t="1795902531837" />
+        <st id="com.google.android.gms.gcm" n="1073741824001" t="1795902536903" />
+      </op>
+      <op n="4">
+        <st id="com.google.android.gms.icing" n="1073741824001" t="1795902535108" />
+      </op>
+      <op n="10">
+        <st id="network_location_provider" n="1073741824001" t="1795902605214" />
+        <st id="com.google.android.gms.gcm" n="1073741824001" t="1795902536904" />
+        <st id="geofencer_provider" n="1073741824001" t="1795902537377" />
+      </op>
+      <op n="40">
+        <st n="1073741824001" t="1795902550953" d="8648" />
+      </op>
+      <op n="43">
+        <st n="1073741824001" r="1795902552601" />
+      </op>
+      <op n="62">
+        <st id="com.google.android.gms.usagereporting" n="1073741824002" t="1795902599490" />
+      </op>
+      <op n="79" />
+      <op n="81">
+        <st n="1073741824001" t="1795902525999" />
+      </op>
+      <op n="82">
+        <st n="1073741824001" r="1795902526044" />
+      </op>
+      <op n="83">
+        <st n="1073741824001" t="1795902526020" />
+      </op>
+      <op n="84">
+        <st n="1073741824001" r="1795902525871" />
+      </op>
+      <op n="85">
+        <st n="1073741824001" t="1795902525975" />
+      </op>
+      <op n="86">
+        <st n="1073741824001" r="1795902525871" />
+      </op>
+      <op n="92">
+        <st n="1073741824001" r="1795902525822" />
+      </op>
+      <op n="105">
+        <st id="com.google.android.gms.checkinbase" n="1073741824001" r="1795902558180" />
+        <st n="1073741824001" r="1795902584381" />
+        <st id="com.google.android.gms.service_entitlement" n="1073741824001" r="1795902575137" />
+        <st id="com.google.android.gms.droidguard" n="1073741824001" r="1795902584377" />
+      </op>
+      <op n="108">
+        <st id="network_location_provider" n="1073741824001" t="1795902605214" />
+        <st id="geofencer_provider" n="1073741824001" t="1795902537377" />
+      </op>
+      <op n="111">
+        <st id="apkappcontext" n="1073741824001" t="1795902511365" />
+        <st id="nearby_fast_pair" n="1073741824001" t="1795902542387" />
+        <st id="nearby_connections" n="1073741824001" t="1795902549025" />
+        <st id="com.google.android.gms.droidguard" n="1073741824001" t="1795902549319" />
+      </op>
+      <op n="113">
+        <st id="fused_location_provider" n="1073741824001" t="1795902499470" d="107297" />
+      </op>
+      <op n="123">
+        <st n="1073741824001" t="1795902525964" />
+      </op>
+      <op n="176" m="0" />
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.adservices.api">
+    <uid n="10210" />
+  </pkg>
+  <pkg n="com.google.android.sdksandbox">
+    <uid n="10211" />
+  </pkg>
+  <pkg n="com.android.virtualization.terminal">
+    <uid n="10212" />
+  </pkg>
+  <pkg n="com.android.microdroid.empty_payload">
+    <uid n="10213" />
+  </pkg>
+  <pkg n="com.android.virtualmachine.res">
+    <uid n="10214" />
+  </pkg>
+  <pkg n="com.google.android.ondevicepersonalization.services">
+    <uid n="10215" />
+  </pkg>
+  <pkg n="com.google.android.federatedcompute">
+    <uid n="10216" />
+  </pkg>
+  <pkg n="com.google.android.wifi.resources">
+    <uid n="10217" />
+  </pkg>
+  <pkg n="com.google.android.hotspot2.osulogin">
+    <uid n="10218" />
+  </pkg>
+  <pkg n="com.google.android.wifi.dialog">
+    <uid n="10219" />
+  </pkg>
+  <pkg n="com.google.android.photopicker">
+    <uid n="10220" />
+  </pkg>
+  <pkg n="com.google.android.providers.media.module">
+    <uid n="10221">
+      <op n="23">
+        <st n="214748364801" r="1795902513508" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.safetycenter.resources">
+    <uid n="10222" />
+  </pkg>
+  <pkg n="com.google.android.permissioncontroller">
+    <uid n="10223" />
+  </pkg>
+  <pkg n="com.google.android.ext.services">
+    <uid n="10224" />
+  </pkg>
+  <pkg n="com.google.android.appsearch.apk">
+    <uid n="10225" />
+  </pkg>
+  <pkg n="com.android.cts.priv.ctsshim">
+    <uid n="10226" />
+  </pkg>
+  <pkg n="com.android.cts.ctsshim">
+    <uid n="10227" />
+  </pkg>
+  <pkg n="com.google.android.webapp.service">
+    <uid n="10228" />
+  </pkg>
+  <pkg n="com.android.devicelockcontroller">
+    <uid n="10229">
+      <op n="24">
+        <st n="1503238553601" r="1795902365290" />
+      </op>
+    </uid>
+  </pkg>
+  <pkg n="com.google.android.rkpdapp">
+    <uid n="10230" />
+  </pkg>
+  <pkg n="com.google.android.telecomresources">
+    <uid n="10231" />
+  </pkg>
+  <pkg n="com.google.android.telecomui">
+    <uid n="10232" />
+  </pkg>
+  <pkg n="com.google.android.cellbroadcastreceiver">
+    <uid n="10233">
+      <op n="105">
+        <st n="1288490188801" r="1795902560632" />
+      </op>
+    </uid>
+  </pkg>
+</app-ops>

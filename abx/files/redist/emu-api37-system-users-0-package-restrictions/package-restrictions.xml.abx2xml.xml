@@ -1,0 +1,826 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<package-restrictions>
+  <pkg name="com.google.android.networkstack.tethering" ceDataInode="344066" deDataInode="57346" first-install-time="1a22411e34e" />
+  <pkg name="com.android.cts.priv.ctsshim" ceDataInode="344069" deDataInode="57349" first-install-time="1a22411e9ee" />
+  <pkg name="com.google.android.youtube" ceDataInode="344072" deDataInode="57352" stopped="true" enabled="1" enabledCaller="com.google.android.partnersetup" first-install-time="1a22411d5b7" />
+  <pkg name="com.android.internal.display.cutout.emulation.corner" ceDataInode="344075" deDataInode="57355" first-install-time="1a22411aa8a" />
+  <pkg name="com.google.android.ext.services" ceDataInode="344078" deDataInode="49164" first-install-time="1a22411e9bb">
+    <disabled-components>
+      <item name="android.ext.services.common.AdServicesFilesCleanupBootCompleteReceiver" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.internal.display.cutout.emulation.double" ceDataInode="344081" deDataInode="57358" first-install-time="1a22411a888" />
+  <pkg name="com.android.providers.telephony" ceDataInode="344084" deDataInode="49167" first-install-time="1a22411c3b0" />
+  <pkg name="com.android.dynsystem" ceDataInode="344087" deDataInode="57361" first-install-time="1a22411c5b5" />
+  <pkg name="com.google.android.googlequicksearchbox" ceDataInode="344090" deDataInode="57364" first-install-time="1a22411d2ea">
+    <enabled-components>
+      <item name="com.google.android.search.core.google.GoogleSearch" />
+      <item name="com.google.android.apps.search.googleapp.saves.savefeature.sharereceiver.SavesShareReceiver" />
+      <item name="com.google.android.apps.search.soundsearch.shortcut.AliasAddShortcutActivity" />
+      <item name="com.google.android.apps.search.widgets.stocks.StocksWidgetReceiver" />
+      <item name="com.google.android.googlequicksearchbox.SearchActivity" />
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="com.google.android.apps.gsa.staticplugins.searchwidget.GoogleSearchWidgetProvider" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.apps.search.assistant.surfaces.voice.ui.interpreter.shortcut.InterpreterAddShortcutActivity" />
+      <item name="com.google.android.apps.search.assistant.verticals.familyshare.FamilyShareActivity" />
+      <item name="com.google.android.apps.search.googleapp.saves.savefeature.sharereceiver.SavesShareReceiverWithImageType" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.cellbroadcastservice" ceDataInode="344093" deDataInode="57367" first-install-time="1a22411ea84" />
+  <pkg name="com.android.providers.calendar" ceDataInode="344096" deDataInode="57370" first-install-time="1a22411bf11" />
+  <pkg name="com.google.android.tzdata6" first-install-time="1a22419dd6a" />
+  <pkg name="com.google.android.ext.shared" ceDataInode="344099" deDataInode="49170" first-install-time="1a22411c7bb" />
+  <pkg name="com.android.virtualmachine.res" ceDataInode="344102" deDataInode="57373" first-install-time="1a22411e89f" />
+  <pkg name="com.google.android.ondevicepersonalization" first-install-time="1a22419dc52" />
+  <pkg name="com.android.wallpapercropper" ceDataInode="344105" deDataInode="57376" first-install-time="1a22411e0b9" />
+  <pkg name="com.google.android.federatedcompute" ceDataInode="344108" deDataInode="57379" first-install-time="1a22411e8c1" />
+  <pkg name="com.android.managedprovisioning.auto_generated_rro_product__" ceDataInode="344111" deDataInode="57382" first-install-time="1a22411affd" />
+  <pkg name="com.android.internal.emulation.pixel_10_pro_fold" ceDataInode="344114" deDataInode="57385" first-install-time="1a22411b679" />
+  <pkg name="com.android.carrierconfig.auto_generated_rro_vendor__" ceDataInode="344117" deDataInode="57388" first-install-time="1a22411bb81" />
+  <pkg name="com.android.hardware.authsecret" first-install-time="1a22419d8ed" />
+  <pkg name="com.android.hardware.power" first-install-time="1a22419d9c0" />
+  <pkg name="com.android.systemui.emulation.pixel_3_xl" ceDataInode="344120" deDataInode="57391" first-install-time="1a22411b8d6" />
+  <pkg name="com.android.systemui.emulation.pixel_4_xl" ceDataInode="344123" deDataInode="57394" first-install-time="1a22411b34c" />
+  <pkg name="com.android.systemui.emulation.pixel_fold" ceDataInode="344126" deDataInode="57397" first-install-time="1a22411b494" />
+  <pkg name="com.android.providers.telephony.auto_generated_characteristics_rro" ceDataInode="344129" deDataInode="57400" first-install-time="1a22411b12c" />
+  <pkg name="com.android.simappdialog.auto_generated_rro_product__" ceDataInode="344132" deDataInode="57403" first-install-time="1a22411afe3" />
+  <pkg name="com.android.externalstorage" ceDataInode="344135" deDataInode="57406" first-install-time="1a22411c053" />
+  <pkg name="com.android.htmlviewer" ceDataInode="344138" deDataInode="57409" first-install-time="1a22411c68e" />
+  <pkg name="com.google.android.telecomui" ceDataInode="344141" deDataInode="49173" enabled="1" enabledCaller="com.android.server.telecom" first-install-time="1a22411ea6d" />
+  <pkg name="com.android.companiondevicemanager" ceDataInode="344144" deDataInode="57412" first-install-time="1a22411c7a5" />
+  <pkg name="com.android.mms.service" ceDataInode="344147" deDataInode="49176" first-install-time="1a22411bee4" />
+  <pkg name="com.android.providers.downloads" ceDataInode="344150" deDataInode="57415" first-install-time="1a22411c034" />
+  <pkg name="com.google.android.media.swcodec" first-install-time="1a22419db1f" />
+  <pkg name="com.google.android.overlay.largescreenconfig" ceDataInode="344153" deDataInode="57418" first-install-time="1a22411a789" />
+  <pkg name="com.google.android.health.connect.backuprestore" ceDataInode="344156" deDataInode="57421" first-install-time="1a22411e3f2" />
+  <pkg name="com.android.systemui.auto_generated_rro_product__" ceDataInode="344159" deDataInode="57424" first-install-time="1a22411ba3b" />
+  <pkg name="com.google.android.apps.messaging" ceDataInode="344162" deDataInode="57427" stopped="true" first-install-time="1a22411ccff" />
+  <pkg name="com.google.android.soundpicker" ceDataInode="344165" deDataInode="57430" first-install-time="1a22411d4e9" />
+  <pkg name="com.google.android.marvin.talkbackoverlay" ceDataInode="344168" deDataInode="57433" first-install-time="1a22411baa5" />
+  <pkg name="com.google.android.verifier" ceDataInode="344171" deDataInode="57436" first-install-time="1a22411cfb3" />
+  <pkg name="com.google.android.os.statsd" first-install-time="1a22419dbf5" />
+  <pkg name="com.google.android.widevine.nonupdatable" first-install-time="1a22419ddb8" />
+  <pkg name="com.google.android.configupdater" ceDataInode="344174" deDataInode="57439" first-install-time="1a22411cb23" />
+  <pkg name="com.android.internal.emulation.pixel_3a_xl" ceDataInode="344177" deDataInode="57442" first-install-time="1a22411af27" />
+  <pkg name="com.android.internal.emulation.pixel_6_pro" ceDataInode="344180" deDataInode="57445" first-install-time="1a22411b4d6" />
+  <pkg name="com.android.internal.emulation.pixel_7_pro" ceDataInode="344183" deDataInode="57448" first-install-time="1a22411af0f" />
+  <pkg name="com.android.internal.emulation.pixel_8_pro" ceDataInode="344186" deDataInode="57451" first-install-time="1a22411af96" />
+  <pkg name="com.android.internal.emulation.pixel_9_pro" ceDataInode="344189" deDataInode="57454" first-install-time="1a22411a7df" />
+  <pkg name="com.google.android.providers.media.module" ceDataInode="344192" deDataInode="57457" first-install-time="1a22411e956">
+    <enabled-components>
+      <item name="com.android.providers.media.photopicker.PhotoPickerSettingsActivity" />
+      <item name="com.android.providers.media.photopicker.PhotoPickerGetContentActivity" />
+      <item name="com.android.providers.media.photopicker.PhotoPickerUserSelectActivity" />
+      <item name="com.android.providers.media.photopicker.PhotoPickerActivity" />
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.android.contactspicker" ceDataInode="344195" deDataInode="57460" first-install-time="1a22411c414" />
+  <pkg name="com.android.systemui.emulation.pixel_10_pro" ceDataInode="344198" deDataInode="57463" first-install-time="1a22411a9d6" />
+  <pkg name="com.android.internal.emulation.pixel_10" ceDataInode="344201" deDataInode="57466" first-install-time="1a22411b041" />
+  <pkg name="com.android.internal.emulation.pixel_3a" ceDataInode="344204" deDataInode="57469" first-install-time="1a22411adb4" />
+  <pkg name="com.android.internal.emulation.pixel_4a" ceDataInode="344207" deDataInode="57472" first-install-time="1a22411b0ad" />
+  <pkg name="com.android.internal.emulation.pixel_6a" ceDataInode="344210" deDataInode="57475" first-install-time="1a22411ad8a" />
+  <pkg name="com.android.internal.emulation.pixel_7a" ceDataInode="344213" deDataInode="57478" first-install-time="1a22411ba05" />
+  <pkg name="com.android.internal.emulation.pixel_8a" ceDataInode="344216" deDataInode="57481" first-install-time="1a22411af3c" />
+  <pkg name="com.android.internal.emulation.pixel_9a" ceDataInode="344219" deDataInode="57484" first-install-time="1a22411b98a" />
+  <pkg name="com.google.android.overlay.googlewebview" ceDataInode="344222" deDataInode="57487" first-install-time="1a22411b175" />
+  <pkg name="com.android.hardware.threadnetwork" first-install-time="1a22419d9fb" />
+  <pkg name="com.google.android.apps.safetyhub" ceDataInode="344225" deDataInode="57490" stopped="true" first-install-time="1a22411ca1a" />
+  <pkg name="com.android.eyedropper" ceDataInode="344228" deDataInode="57493" first-install-time="1a22411c429" />
+  <pkg name="com.android.systemui.plugin.globalactions.wallet" ceDataInode="344231" deDataInode="57496" first-install-time="1a22411e1bd" />
+  <pkg name="com.android.providers.downloads.ui" ceDataInode="344234" deDataInode="57499" first-install-time="1a22411c595" />
+  <pkg name="com.google.android.hotspot2.osulogin" ceDataInode="344237" deDataInode="57502" first-install-time="1a22411e908" />
+  <pkg name="com.android.vending" ceDataInode="344240" deDataInode="57505" enabled="1" enabledCaller="com.google.android.partnersetup" first-install-time="1a22411dd33" />
+  <pkg name="com.android.pacprocessor" ceDataInode="344243" deDataInode="57508" first-install-time="1a22411c65d" />
+  <pkg name="com.android.simappdialog" ceDataInode="344246" deDataInode="57511" first-install-time="1a22411c6e6" />
+  <pkg name="com.google.android.adservices.api" ceDataInode="344249" deDataInode="57514" first-install-time="1a22411e822" />
+  <pkg name="com.android.internal.display.cutout.emulation.hole" ceDataInode="344252" deDataInode="57517" first-install-time="1a22411ae9d" />
+  <pkg name="com.android.internal.display.cutout.emulation.tall" ceDataInode="344255" deDataInode="57520" first-install-time="1a22411b501" />
+  <pkg name="com.android.certinstaller" ceDataInode="344258" deDataInode="57523" first-install-time="1a22411c623" />
+  <pkg name="com.android.carrierconfig" ceDataInode="344261" deDataInode="57526" first-install-time="1a22411dff7" />
+  <pkg name="com.google.android.marvin.talkback" ceDataInode="344264" deDataInode="57529" first-install-time="1a22411d48e">
+    <disabled-components>
+      <item name="com.google.android.accessibility.accessibilitymenu.AccessibilityMenuService" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.apps.accessibility.voiceaccess" ceDataInode="344267" deDataInode="57532" first-install-time="1a22411d51d" />
+  <pkg name="com.android.internal.systemui.navbar.threebutton" ceDataInode="344270" deDataInode="57535" first-install-time="1a22411ae57" />
+  <pkg name="com.google.android.extservices" first-install-time="1a22419d7a5" />
+  <pkg name="android" ceDataInode="344273" deDataInode="49179" first-install-time="1a22411bbc3" />
+  <pkg name="com.android.hardware.rebootescrow" first-install-time="1a22419d937" />
+  <pkg name="com.android.camera2" ceDataInode="344276" deDataInode="57538" first-install-time="1a22411dd55">
+    <enabled-components>
+      <item name="com.android.camera.CameraLauncher" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.android.internal.ranchu.commonoverlay" ceDataInode="344279" deDataInode="57541" first-install-time="1a22411b77f" />
+  <pkg name="com.android.systemui.emulation.pixel_10a" ceDataInode="344282" deDataInode="57544" first-install-time="1a22411b0e8" />
+  <pkg name="com.android.appsearch.aiseal.config" ceDataInode="344285" deDataInode="57547" first-install-time="1a22411c78c" />
+  <pkg name="com.google.android.sdksandbox" first-install-time="1a22411e842" />
+  <pkg name="com.android.egg" ceDataInode="344288" deDataInode="57550" first-install-time="1a22411c716" />
+  <pkg name="com.android.mtp" ceDataInode="344291" deDataInode="57553" first-install-time="1a22411c0e2" />
+  <pkg name="com.android.nfc" ceDataInode="344294" deDataInode="57556" enabled="2" enabledCaller="com.android.nfc" first-install-time="1a22411eaae" />
+  <pkg name="com.android.ons" ceDataInode="344297" deDataInode="49182" first-install-time="1a22411be84" />
+  <pkg name="com.android.stk" ceDataInode="344300" deDataInode="57559" first-install-time="1a22411c7e3">
+    <enabled-components>
+      <item name="com.android.stk.StkMain" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.android.backupconfirm" ceDataInode="344303" deDataInode="57562" first-install-time="1a22411bd31" />
+  <pkg name="com.android.systemui.auto_generated_rro_vendor__" ceDataInode="344306" deDataInode="57565" first-install-time="1a22411bb3d" />
+  <pkg name="com.google.android.deskclock" ceDataInode="344309" deDataInode="57568" stopped="true" first-install-time="1a22411cea9" />
+  <pkg name="com.android.internal.systemui.navbar.twobutton" ceDataInode="344312" deDataInode="57571" first-install-time="1a22411b07a" />
+  <pkg name="com.google.android.as" ceDataInode="344315" deDataInode="57574" first-install-time="1a22411d26d">
+    <enabled-components>
+      <item name="com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService" />
+      <item name="com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS" />
+      <item name="com.google.intelligence.sense.ambientmusic.history.AddShortcutActivity" />
+      <item name="com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity" />
+      <item name="com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService" />
+      <item name="com.google.intelligence.sense.ambientmusic.AmbientMusicNotificationsSettingsActivity" />
+      <item name="com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService" />
+      <item name="com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService" />
+      <item name="com.google.intelligence.sense.ambientmusic.AmbientMusicSettingsActivity" />
+      <item name="com.google.intelligence.sense.ambientmusic.AmbientMusicSetupWizardActivity" />
+      <item name="com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver" />
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.apps.miphone.aiai.adaptiveaudio.settings.ui.AdaptiveAudioSettingsActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.bt" first-install-time="1a22419d64c" />
+  <pkg name="com.google.android.gm" ceDataInode="344318" deDataInode="57577" stopped="true" first-install-time="1a22411d404" />
+  <pkg name="com.google.android.verifier.overlay" ceDataInode="344321" deDataInode="57580" first-install-time="1a22411acef" />
+  <pkg name="com.android.compos.payload" ceDataInode="344324" deDataInode="57583" first-install-time="1a22411e3a0" />
+  <pkg name="com.google.android.healthfitness" first-install-time="1a22419da22" />
+  <pkg name="com.google.android.gmssystem" first-install-time="1a22419ddd5" />
+  <pkg name="com.android.systemui.accessibility.accessibilitymenu" ceDataInode="344327" deDataInode="57586" first-install-time="1a22411e2f0" />
+  <pkg name="com.google.android.permissioncontroller" ceDataInode="344330" deDataInode="49185" first-install-time="1a22411e9a1">
+    <disabled-components>
+      <item name="com.android.permissioncontroller.role.ui.SpecialAppAccessListActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.systemui.emulation.pixel_3" ceDataInode="344333" deDataInode="57589" first-install-time="1a22411a8ea" />
+  <pkg name="com.android.systemui.emulation.pixel_4" ceDataInode="344336" deDataInode="57592" first-install-time="1a22411b19f" />
+  <pkg name="com.android.systemui.emulation.pixel_5" ceDataInode="344339" deDataInode="57595" first-install-time="1a22411aef6" />
+  <pkg name="com.android.systemui.emulation.pixel_6" ceDataInode="344342" deDataInode="57598" first-install-time="1a22411b55f" />
+  <pkg name="com.android.systemui.emulation.pixel_7" ceDataInode="344345" deDataInode="57601" first-install-time="1a22411ae24" />
+  <pkg name="com.android.systemui.emulation.pixel_8" ceDataInode="344348" deDataInode="57604" first-install-time="1a22411a8c6" />
+  <pkg name="com.android.systemui.emulation.pixel_9" ceDataInode="344351" deDataInode="57607" first-install-time="1a22411af7d" />
+  <pkg name="com.android.emulator.radio.config" ceDataInode="344354" deDataInode="57610" first-install-time="1a22411e26f" />
+  <pkg name="com.google.android.bluetooth" ceDataInode="344357" deDataInode="57613" first-install-time="1a22411e8d6">
+    <enabled-components>
+      <item name="com.android.bluetooth.opp.BluetoothOppBtEnableActivity" />
+      <item name="com.android.bluetooth.opp.BluetoothOppTransferHistory" />
+      <item name="com.android.bluetooth.opp.BluetoothOppProvider" />
+      <item name="com.android.bluetooth.opp.BluetoothOppBtEnablingActivity" />
+      <item name="com.android.bluetooth.opp.BluetoothOppReceiver" />
+      <item name="com.android.bluetooth.map.MmsFileProvider" />
+      <item name="com.android.bluetooth.opp.BluetoothOppIncomingFileConfirmActivity" />
+      <item name="com.android.bluetooth.opp.BluetoothOppTransferActivity" />
+      <item name="com.android.bluetooth.pbap.BluetoothPbapActivity" />
+      <item name="com.android.bluetooth.telephony.BluetoothInCallService" />
+      <item name="com.android.bluetooth.opp.BluetoothOppLauncherActivity" />
+      <item name="com.android.bluetooth.opp.BluetoothOppBtErrorActivity" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.android.providers.settings" ceDataInode="344360" deDataInode="49188" first-install-time="1a22411c088" />
+  <pkg name="com.android.sharedstoragebackup" ceDataInode="344363" deDataInode="57616" first-install-time="1a22411c460" />
+  <pkg name="com.android.internal.emulation.pixel_10_pro_xl" ceDataInode="344366" deDataInode="57619" first-install-time="1a22411a744" />
+  <pkg name="com.google.android.ipsec" first-install-time="1a22419da51" />
+  <pkg name="com.google.android.media" first-install-time="1a22419da61" />
+  <pkg name="com.android.printspooler" ceDataInode="344369" deDataInode="57622" first-install-time="1a22411c671" />
+  <pkg name="com.google.android.connectivity.resources.goldfish.overlay" ceDataInode="344372" deDataInode="57625" first-install-time="1a22411ba5d" />
+  <pkg name="com.android.virtualization.terminal" ceDataInode="344375" deDataInode="57628" stopped="true" first-install-time="1a22411e871" />
+  <pkg name="com.android.internal.emulation.pixel_10a" ceDataInode="344378" deDataInode="57631" first-install-time="1a22411b223" />
+  <pkg name="com.android.dreams.basic" ceDataInode="344381" deDataInode="57634" first-install-time="1a22411c6cb" />
+  <pkg name="com.google.android.networkstack.tethering.emulator" ceDataInode="344384" deDataInode="57637" first-install-time="1a22411a85d" />
+  <pkg name="com.android.providers.settings.auto_generated_rro_product__" ceDataInode="344387" deDataInode="57640" first-install-time="1a22411accd" />
+  <pkg name="com.google.android.as.oss" ceDataInode="344390" deDataInode="57643" first-install-time="1a22411d3cc">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.se" ceDataInode="344393" deDataInode="57646" first-install-time="1a22411c63d" />
+  <pkg name="com.android.inputdevices" ceDataInode="344396" deDataInode="49191" first-install-time="1a22411c2ce" />
+  <pkg name="com.android.traceur.auto_generated_rro_product__" ceDataInode="344399" deDataInode="57649" first-install-time="1a22411b43b" />
+  <pkg name="com.google.android.apps.wellbeing" ceDataInode="344402" deDataInode="57652" first-install-time="1a22411d1fd">
+    <enabled-components>
+      <item name="com.google.android.apps.wellbeing.focusmode.ui.FocusModeSettingsActivity" />
+      <item name="com.google.android.apps.wellbeing.winddown.ui.WindDownAutomaticZenRuleEntryActivity" />
+      <item name="com.google.android.apps.wellbeing.widget.screentime.PinScreenTimeWidgetGatewayActivity" />
+      <item name="com.google.android.apps.wellbeing.widget.screentime.ScreenTimeWidgetProviderReceiver_Receiver" />
+      <item name="com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService" />
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService" />
+      <item name="com.google.android.apps.wellbeing.powerstate.impl.PowerStateNestDockSignalsReceiver_Receiver" />
+      <item name="com.google.android.apps.wellbeing.winddown.ui.WindDownDarkThemeSettings" />
+      <item name="com.google.android.apps.wellbeing.autodnd.ui.AutoDndGesturesSettingsActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.internal.emulation.pixel_9_pro_fold" ceDataInode="344405" deDataInode="57655" first-install-time="1a22411a7af" />
+  <pkg name="com.google.android.dialer" ceDataInode="344408" deDataInode="49194" first-install-time="1a22411d171">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.uprobestats" first-install-time="1a22419dd25" />
+  <pkg name="com.android.bips" ceDataInode="344411" deDataInode="57658" first-install-time="1a22411c5dd" />
+  <pkg name="com.android.i18n" first-install-time="1a22419da12" />
+  <pkg name="com.android.virt" first-install-time="1a22419dde0" />
+  <pkg name="com.android.hardware.contexthub" first-install-time="1a22419d876" />
+  <pkg name="com.android.internal.emulation.pixel_3" ceDataInode="344414" deDataInode="57661" first-install-time="1a22411aba1" />
+  <pkg name="com.android.internal.emulation.pixel_4" ceDataInode="344417" deDataInode="57664" first-install-time="1a22411b05b" />
+  <pkg name="com.android.internal.emulation.pixel_5" ceDataInode="344420" deDataInode="57667" first-install-time="1a22411ae76" />
+  <pkg name="com.android.internal.emulation.pixel_6" ceDataInode="344423" deDataInode="57670" first-install-time="1a22411a9b9" />
+  <pkg name="com.android.internal.emulation.pixel_7" ceDataInode="344426" deDataInode="57673" first-install-time="1a22411b7f9" />
+  <pkg name="com.android.internal.emulation.pixel_8" ceDataInode="344429" deDataInode="57676" first-install-time="1a22411b5ee" />
+  <pkg name="com.android.internal.emulation.pixel_9" ceDataInode="344432" deDataInode="57679" first-install-time="1a22411ab24" />
+  <pkg name="com.google.android.captiveportallogin" ceDataInode="344435" deDataInode="57682" first-install-time="1a22411c775" />
+  <pkg name="com.android.privatespace" inst="false" stopped="true" first-install-time="1a22411c518" uninstall-reason="1" />
+  <pkg name="android.auto_generated_characteristics_rro" ceDataInode="344438" deDataInode="57685" first-install-time="1a22411b647" />
+  <pkg name="com.google.android.appsearch.apk" ceDataInode="344441" deDataInode="57688" first-install-time="1a22411e9d9" />
+  <pkg name="com.google.android.nfcservices" first-install-time="1a22419da96" />
+  <pkg name="com.android.musicfx" ceDataInode="344444" deDataInode="57691" first-install-time="1a22411c441" />
+  <pkg name="com.android.hardware.dumpstate" first-install-time="1a22419d99b" />
+  <pkg name="com.google.android.apps.bard" ceDataInode="344447" deDataInode="57694" stopped="true" enabled="1" enabledCaller="com.google.android.partnersetup" first-install-time="1a22411cad3" />
+  <pkg name="com.google.android.apps.docs" ceDataInode="344450" deDataInode="57697" stopped="true" first-install-time="1a22411d9dc" />
+  <pkg name="com.google.android.apps.maps" ceDataInode="344453" deDataInode="57700" stopped="true" enabled="1" enabledCaller="com.google.android.partnersetup" first-install-time="1a22411d8a5" />
+  <pkg name="com.google.android.modulemetadata" ceDataInode="344456" deDataInode="57703" first-install-time="1a22411d982" />
+  <pkg name="com.android.internal.display.cutout.emulation.emu01" ceDataInode="344459" deDataInode="57706" first-install-time="1a22411afbb" />
+  <pkg name="com.google.android.avatarpicker" ceDataInode="344462" deDataInode="57709" first-install-time="1a22411e10c" />
+  <pkg name="com.google.android.appsearch" first-install-time="1a22419d485" />
+  <pkg name="com.google.android.markup" ceDataInode="344465" deDataInode="57712" first-install-time="1a22411d455" />
+  <pkg name="com.android.cellbroadcastreceiver" ceDataInode="344468" deDataInode="57715" first-install-time="1a22411be35" />
+  <pkg name="com.google.android.configinfrastructure" first-install-time="1a22419d69d" />
+  <pkg name="com.google.android.webview" ceDataInode="344471" deDataInode="57718" enabledCaller="android" first-install-time="1a22411d7ab" />
+  <pkg name="com.android.devicelock" first-install-time="1a22419d8b6" />
+  <pkg name="com.google.android.networkstack" ceDataInode="344474" deDataInode="49197" first-install-time="1a22411c1a8" />
+  <pkg name="com.google.android.rkpdapp" ceDataInode="344477" deDataInode="57721" first-install-time="1a22411ea43">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.contacts" ceDataInode="344480" deDataInode="57724" stopped="true" first-install-time="1a22411d6bf" />
+  <pkg name="com.android.server.telecom" ceDataInode="344483" deDataInode="49200" first-install-time="1a22411bde5" />
+  <pkg name="com.android.keychain" ceDataInode="344486" deDataInode="57727" first-install-time="1a22411c6b1" />
+  <pkg name="com.android.phone.auto_generated_characteristics_rro" ceDataInode="344489" deDataInode="57730" first-install-time="1a22411b9cf" />
+  <pkg name="com.google.android.overlay.googleconfig" ceDataInode="344492" deDataInode="57733" first-install-time="1a22411b027" />
+  <pkg name="com.google.android.cellbroadcast" first-install-time="1a22419d60c" />
+  <pkg name="com.android.apex.cts.shim" first-install-time="1a22419d5c6" />
+  <pkg name="com.android.chrome" ceDataInode="344495" deDataInode="57736" enabledCaller="android" first-install-time="1a22411dc8d" />
+  <pkg name="com.android.compos" first-install-time="1a22419d6c6" />
+  <pkg name="com.android.hardware.gatekeeper" first-install-time="1a22419d917" />
+  <pkg name="com.google.android.resolv" first-install-time="1a22419dc80" />
+  <pkg name="com.android.bips.auto_generated_rro_product__" ceDataInode="344498" deDataInode="57739" first-install-time="1a22411b296" />
+  <pkg name="com.google.android.sdkext" first-install-time="1a22419ddc7" />
+  <pkg name="com.google.android.packageinstaller" ceDataInode="344501" deDataInode="57742" first-install-time="1a22411c4a1" />
+  <pkg name="com.google.android.apps.customization.pixel" ceDataInode="344504" deDataInode="57745" first-install-time="1a22411d7cb" />
+  <pkg name="com.google.android.art" first-install-time="1a22419d7e0" />
+  <pkg name="com.google.android.gms" ceDataInode="344507" deDataInode="57748" first-install-time="1a22411e650">
+    <enabled-components>
+      <item name="com.google.android.gms.family.v2.create.FamilyCreationActivity" />
+      <item name="com.google.android.gms.nearby.sharing.ReceiveSurfaceService" />
+      <item name="com.google.android.gms.pay.deeplink.AliasSaveValuablesDeepLinkActivity" />
+      <item name="com.google.android.gms.auth.account.mdm.GcmReceiverService" />
+      <item name="com.google.android.gms.matchstick.net.MessagingService" />
+      <item name="com.google.android.gms.autofill.ui.AutofillActivity" />
+      <item name="com.google.android.gms.googlehelp.webview.GoogleHelpRenderingApiWebViewActivity" />
+      <item name="com.google.android.gms.accountsettings.ui.SettingsLoaderActivity" />
+      <item name="com.google.android.gms.app.search.GmsSearchIndexablesProvider" />
+      <item name="com.google.android.gms.auth.managed.ui.PhoneskyDpcInstallActivity" />
+      <item name="com.google.android.gms.nearby.sharing.DirectShareService" />
+      <item name="com.google.android.gms.magictether.host.TetherListenerService" />
+      <item name="com.google.android.gms.threadnetwork.credentials.ui.ShareCredentialsActivity" />
+      <item name="com.google.android.gms.matchstick.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.auth.account.visibility.RequestAccountsAccessActivity" />
+      <item name="com.google.android.gms.growth.featuredrops.activity.FeatureDropsActivity" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationSettingsCollapsingChimeraActivity" />
+      <item name="com.google.android.gms.tapandpay.hce.service.TpHceService" />
+      <item name="com.google.android.gms.family.v2.invites.SendInvitationsActivity" />
+      <item name="com.google.android.gms.auth.authzen.transaction.secondscreen.SecondScreenGetTokenActivity" />
+      <item name="com.google.android.gms.languageprofile.GcmTaskService" />
+      <item name="com.google.android.gms.backup.component.BackupSettingsCollapsingActivity" />
+      <item name="com.google.android.gms.nearby.sharing.SharingSliceProvider" />
+      <item name="com.google.android.gms.auth.authzen.cryptauth.DialerSecretCodeReceiver" />
+      <item name="com.google.android.gms.autofill.ui.AutofillDialogActivity" />
+      <item name="com.google.android.gms.autofill.ui.AutofillSettingsPrivacyHubActivity" />
+      <item name="com.google.android.gms.nearby.sharing.NotificationActionActivity" />
+      <item name="com.google.android.gms.backup.component.D2dSourceService" />
+      <item name="com.google.android.gms.dck.entrypoint.EntryPointDckActivity" />
+      <item name="com.google.android.gms.findmydevice.spot.locationreporting.taptoid.TapToIdHalfSheetActivity" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationOnDemandConsentActivity" />
+      <item name="com.google.android.gms.auth.uiflows.addaccount.UncertifiedNotificationActivity" />
+      <item name="com.google.android.gms.autofill.ui.AutofillTransparentActivity" />
+      <item name="com.google.android.gms.auth.api.phone.ui.BrowserConsentActivity" />
+      <item name="com.google.android.gms.family.v2.tos.TosActivity" />
+      <item name="com.google.android.gms.auth.proximity.phonehub.PhoneHubNotificationListenerService" />
+      <item name="com.google.android.gms.auth.authzen.AuthzenDeeplinkHandlerActivity" />
+      <item name="com.google.android.gms.advancedprotection.ui.AdvancedProtectionDialogActivity" />
+      <item name="com.google.android.gms.advancedprotection.ui.AdvancedProtectionSettingsActivity" />
+      <item name="com.google.android.gms.backup.component.NoBackupNotificationService" />
+      <item name="com.google.android.gms.googlehelp.webview.GoogleHelpSupportWebViewActivity" />
+      <item name="com.google.android.gms.analytics.service.AnalyticsService" />
+      <item name="com.google.android.gms.backup.mms.MmsBackupService" />
+      <item name="com.google.android.gms.family.webview.FamilyWebViewActivity" />
+      <item name="com.google.android.gms.time.platformfeedback.PlatformFeedbackLaunchActivity" />
+      <item name="com.google.android.gms.auth.proximity.BlePeripheralService" />
+      <item name="com.google.android.gms.constellation.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.accountsettings.content.SettingsSearchContentProvider" />
+      <item name="com.google.android.gms.nearby.sharing.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.matchstick.ui.LighterEntryPointActivity" />
+      <item name="com.google.android.gms.backup.component.D2dSourceActivity" />
+      <item name="com.google.android.gms.magictether.logging.DailyMetricsLoggerService" />
+      <item name="com.google.android.gms.appset.service.AppSetIdProviderService" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationDebugActivity" />
+      <item name="com.google.android.gms.pay.deeplink.AliasViewValuablesDetailsDeepLinkActivity" />
+      <item name="com.google.android.gms.magictether.host.ProvisioningFailedDialogActivity" />
+      <item name="com.google.android.gms.backup.component.BackupSettingsActivity" />
+      <item name="com.google.android.gms.auth.api.phone.ui.AutofillConsentActivity" />
+      <item name="com.google.android.gms.fonts.update.UpdateSchedulerService" />
+      <item name="com.google.android.gms.autofill.service.AutofillService" />
+      <item name="com.google.android.gms.autofill.ui.AutofillSettingsActivity" />
+      <item name="com.google.android.gms.auth.proximity.multidevice.SettingsContentProvider" />
+      <item name="com.google.android.gms.fonts.provider.FontsProvider" />
+      <item name="com.google.android.gms.auth.account.accounttransfer.AccountTransferReceiver" />
+      <item name="com.google.android.gms.constellation.ui.ApiConsentActivity" />
+      <item name="com.google.android.gms.languageprofile.GcmReceiverService" />
+      <item name="com.google.android.gms.magictether.wifisync.WifiSyncService" />
+      <item name="com.google.android.gms.nearby.sharing.main.MainActivity" />
+      <item name="com.google.android.gms.fido.u2f.U2fService" />
+      <item name="com.google.android.gms.matchstick.ui.EntryActivity" />
+      <item name="com.google.android.gms.autofill.ui.AutofillManagePasswordsActivity" />
+      <item name="com.google.android.gms.matchstick.contacts.reachability.ReachabilityService" />
+      <item name="com.google.android.gms.constellation.ui.deeplink.DeepLinkEntryPointActivity" />
+      <item name="com.google.android.gms.kids.settings.KidsSettingsActivityAliasSuw" />
+      <item name="com.google.android.gms.nearby.mediums.nearfieldcommunication.NfcAdvertisingService" />
+      <item name="com.google.android.gms.telephonyalerts.ui.CellBroadcastMapActivity" />
+      <item name="com.google.android.gms.family.v2.manage.FamilyManagementActivity" />
+      <item name="com.google.android.gms.googlehelp.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.backup.component.SetBackupAccountFlowActivity" />
+      <item name="com.google.android.gms.accountsettings.service.PurgeScreenDataService" />
+      <item name="com.google.android.gms.growth.notifications.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.fido.authenticator.service.cablev2.GcmReceiverService" />
+      <item name="com.google.android.gms.backup.mms.MmsRestoreService" />
+      <item name="com.google.android.gms.common.appdoctor.AppDoctorProvider" />
+      <item name="com.google.android.gms.accountsettings.ui.SurveyActivity" />
+      <item name="com.google.android.gms.matchstick.task.ScheduledTaskService" />
+      <item name="com.google.android.gms.auth.uiflows.addaccount.DmSetScreenlockActivity" />
+      <item name="com.google.android.gms.findmydevice.spot.suw.SetupWizardActivity" />
+      <item name="com.google.android.gms.autofill.ui.settings.AutofillModernSettingsActivity" />
+      <item name="com.google.android.gms.analytics.AnalyticsTaskService" />
+      <item name="com.google.android.gms.fido.authenticator.service.AuthenticatorService" />
+      <item name="com.google.android.gms.adsidentity.settings.AdsIdentitySettingsActivity" />
+      <item name="com.google.android.gms.matchstick.call.CallEntryActivity" />
+      <item name="com.google.android.gms.auth.managed.ui.EmmActivity" />
+      <item name="com.google.android.gms.dck.main.DckActivity" />
+      <item name="com.google.android.gms.drive.deprecation.UpgradeDialogActivity" />
+      <item name="com.google.android.gms.fido.authenticator.ui.AuthenticatorActivity" />
+      <item name="com.google.android.gms.googleone.smui.SmuiActivity" />
+      <item name="com.google.android.gms.backup.component.GmsBackupSchedulerService" />
+      <item name="com.google.android.gms.growth.surveys.activity.GmsSurveyActivity" />
+      <item name="com.google.android.gms.accountsettings.ui.SearchEntryPointActivity" />
+      <item name="com.google.android.gms.nearby.sharing.SharingTileService" />
+      <item name="com.google.android.gms.constellation.checker.RefreshGcmTaskService" />
+      <item name="com.google.android.gms.credential.manager.PasswordManagerActivity" />
+      <item name="com.google.android.gms.auth.setup.devicesignals.LockScreenReceiver" />
+      <item name="com.google.android.gms.auth.proximity.multidevice.SettingsMaterialNextActivity" />
+      <item name="com.google.android.gms.audit.upload.AuditGcmTaskService" />
+      <item name="com.google.android.gms.magictether.host.FirstTimeSetupDialogActivity" />
+      <item name="com.google.android.gms.nearby.sharing.SharingSyncService" />
+      <item name="com.google.android.gms.nearby.sharing.RemoteCopyShareSheetActivity" />
+      <item name="com.google.android.gms.growth.featuredrops.activity.FeatureDropsProofingActivity" />
+      <item name="com.google.android.gms.accountsettings.mg.ui.main.MainActivity" />
+      <item name="com.google.android.gms.backup.component.MmsBackupSchedulerService" />
+      <item name="com.google.android.gms.accountsettings.ui.ZeroPartyEntryPointActivity" />
+      <item name="com.google.android.gms.chromesync.sync.GcmBroadcastReceiver" />
+      <item name="com.google.android.gms.locationsharingreporter.service.reporting.periodic.PeriodicReporterMonitoringService" />
+      <item name="com.google.android.gms.gass.GassService" />
+      <item name="com.google.android.gms.fido.fido2.ui.hybrid.NfcEmulationService" />
+      <item name="com.google.android.gms.nearby.sharing.main.SettingsMainActivity" />
+      <item name="com.google.android.gms.fido.u2f.ui.AuthenticateActivity" />
+      <item name="com.google.android.gms.ocr.SecuredCreditCardOcrActivity" />
+      <item name="com.google.android.gms.auth.account.data.WorkAccountStoreReceiver" />
+      <item name="com.google.android.gms.auth.uiflows.addaccount.FinishSessionActivity" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationOnDemandConsentV2Activity" />
+      <item name="com.google.android.gms.fido.fido2.ui.Fido2FullScreenActivity" />
+      <item name="com.google.android.gms.dck.service.DckNfcApduService" />
+      <item name="com.google.android.gms.growth.notifications.NotificationActionActivity" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationWebSettingsActivity" />
+      <item name="com.google.android.gms.nearby.sharing.receive.ReceiveActivity" />
+      <item name="com.google.android.gms.adid.service.AdIdProviderService" />
+      <item name="com.google.android.gms.accountsettings.ui.SafetyCenterActivityControlsActivity" />
+      <item name="com.google.android.gms.auth.api.accounttransfer.PurgeAccountTransferDataService" />
+      <item name="com.google.android.gms.auth.proximity.phonehub.PhoneHubService" />
+      <item name="com.google.android.gms.wallet.service.WalletGcmTaskService" />
+      <item name="com.google.android.gms.googlehelp.gcm.InvalidateGcmTokenGcmTaskService" />
+      <item name="com.google.android.gms.auth.api.phone.ui.AutofillSettingsActivity" />
+      <item name="com.google.android.gms.backup.component.D2dMigrateHelperService" />
+      <item name="com.google.android.gms.backup.component.D2dTransportService" />
+      <item name="com.google.android.gms.growth.ui.GrowthDebugActivity" />
+      <item name="com.google.android.gms.locationsharing.service.LocationSharingSettingInjectorService" />
+      <item name="com.google.android.gms.family.v2.manage.DeleteMemberActivity" />
+      <item name="com.google.android.gms.auth.uiflows.consent.BrowserConsentActivity" />
+      <item name="com.google.android.gms.app.settings.SettingsSubPageActivity" />
+      <item name="com.google.android.gms.auth.uiflows.removeaccount.GetAccountRemovalAllowedActivity" />
+      <item name="com.google.android.gms.auth.uiflows.factoryreset.PreFactoryResetActivity" />
+      <item name="com.google.android.gms.nearby.sharing.ReceiveUsingSamsungQrCodeMainActivity" />
+      <item name="com.google.android.gms.constellation.ui.ConstellationSettingsActivity" />
+      <item name="com.google.android.gms.ipa.base.IpaGcmTaskService" />
+      <item name="com.google.android.gms.growth.ui.webview.GrowthWebViewActivity" />
+      <item name="com.google.android.gms.googlehelp.helpactivities.OpenHelpRtcActivity" />
+      <item name="com.google.android.gms.nearby.sharing.suw2.SetupWizardActivity" />
+      <item name="com.google.android.gms.auth.proximity.multidevice.SettingsActivity" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.gms.trustagent.activeunlock.primary.ui.activity.ActiveUnlockLegacySettingsEntryPoint" />
+      <item name="com.google.android.gms.crisisalerts.settings.CrisisAlertsPlatformSettingsActivity" />
+      <item name="com.google.android.gms.dck.service.SeNotificationReceiver" />
+      <item name="com.google.android.gms.backup.component.BackupOptInActivity" />
+      <item name="com.google.android.gms.backup.component.HealthConnectSettingsActivity" />
+      <item name="com.google.android.gms.crisisalerts.settings.CrisisAlertsSettingInjectorService" />
+      <item name="com.google.android.gms.auth.managed.ui.SetNewPasswordActivity" />
+      <item name="com.google.android.gms.dck.service.SeAppletNotificationReceiver" />
+      <item name="com.google.android.gms.backup.headstart.HeadStartActivity" />
+      <item name="com.google.android.gms.dck.DckRkeTileService" />
+      <item name="com.google.android.gms.tapandpay.globalactions.QuickAccessWalletService" />
+      <item name="com.google.android.gms.update.OtaSuggestionActivity" />
+      <item name="com.google.android.gms.update.UucNotificationReceiverService" />
+      <item name="com.google.android.gms.nearby.sharing.main.MainActivityAliasSamsungMyFiles" />
+      <item name="com.google.android.gms.crisisalerts.GcmReceiverService" />
+      <item name="com.google.android.gms.matchstick.ui.LighterMessageIntentActivity" />
+      <item name="com.google.android.gms.identitycredentials.ui.CredentialChooserActivity" />
+      <item name="com.google.android.gms.dck.service.DckWearableListenerService" />
+      <item name="com.google.android.gms.dck.service.DckOffHostApduService" />
+      <item name="com.google.android.gms.adsidentity.settings.AdsIdentityIaSettingsActivity" />
+      <item name="com.google.android.gms.auth.trustagent.ActiveUnlockTrustAgent" />
+      <item name="com.google.android.gms.backup.component.BackupOrRestoreSettingsActivity" />
+      <item name="com.google.android.gms.remotegestures.api.GestureMessageListenerService" />
+      <item name="com.google.android.gms.auth.account.authenticator.WorkAccountAuthenticatorService" />
+      <item name="com.google.android.gms.family.hub.MainActivity" />
+      <item name="com.google.android.gms.gestureexchange.service.TapToShareService" />
+      <item name="com.google.android.gms.tapandpay.globalactions.WalletQuickAccessWalletService" />
+      <item name="com.google.android.gms.gestureexchange.contacts.ContactExchangeActivity" />
+      <item name="com.google.android.gms.nearby.sharing.migration.TransparentTrampolineActivity" />
+      <item name="com.google.android.gms.gestureexchange.service.GestureExchangeService" />
+      <item name="com.google.android.gms.gestureexchange.service.HostApduService" />
+      <item name="com.google.android.gms.dck.service.DckPersistentService" />
+      <item name="com.google.android.gms.trustagent.activeunlock.primary.ui.activity.ActiveUnlockGoogleSettingsEntryPoint" />
+      <item name="com.google.android.gms.auth.managed.ui.SettingsSecurityDeviceOwnerActivity" />
+      <item name="com.google.android.gms.gestureexchange.ui.GestureExchangeActivity" />
+      <item name="com.google.android.gms.accountsettings.ui.PrivacyHubActivityControlsActivity" />
+      <item name="com.google.android.gms.dck.service.UserAuthMonitorService" />
+      <item name="com.google.android.gms.intrusiondetection.ui.IntrusionDetectionSettingsActivity" />
+      <item name="com.google.android.gms.gestureexchange.service.HostNdefApduService" />
+      <item name="com.google.android.gms.trustagent.activeunlock.primary.ui.activity.ActiveUnlockSettingsActivity" />
+      <item name="com.google.android.gms.nearby.connection.service.settings.SettingsCollapsingToolbarActivity" />
+      <item name="com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity" />
+      <item name="com.google.android.gms.nearby.sharing.main.MainActivityAliasSamsungGallery" />
+      <item name="com.google.android.gms.auth.managed.ui.SetupWorkProfileActivity" />
+      <item name="com.google.android.gms.trustagent.activeunlock.primary.ui.activity.ActiveUnlockSettingsActivityAapm" />
+      <item name="com.google.android.gms.ocr.GiftCardOcrActivity" />
+      <item name="com.google.android.gms.auth.managed.admin.DeviceAdminReceiver" />
+      <item name="com.google.android.gms.dck.notifications.GcmReceiverService" />
+      <item name="com.google.android.gms.common.stats.net.contentprovider.NetworkUsageContentProvider" />
+      <item name="com.google.android.gms.trustagent.activeunlock.primary.ui.activity.ActiveUnlockSettingsEntryPoint" />
+      <item name="com.google.android.gms.crisisalerts.settings.CrisisAlertsSettingsV31Activity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.gsf" ceDataInode="344510" deDataInode="57751" first-install-time="1a22411e1df" />
+  <pkg name="com.google.android.nfc" ceDataInode="344513" deDataInode="57754" enabled="2" enabledCaller="com.google.android.nfc" first-install-time="1a22411eacb" />
+  <pkg name="com.google.android.tag" ceDataInode="344516" deDataInode="57757" first-install-time="1a22411bd64" />
+  <pkg name="com.google.android.tts" ceDataInode="344519" deDataInode="57760" first-install-time="1a22411db3b">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.uwb" first-install-time="1a22419dd89" />
+  <pkg name="com.google.android.overlay.permissioncontroller" ceDataInode="344522" deDataInode="57763" first-install-time="1a22411b474" />
+  <pkg name="com.google.android.googlesdksetup" ceDataInode="344525" deDataInode="57766" first-install-time="1a22411e060">
+    <disabled-components>
+      <item name="com.google.android.googlesdksetup.DefaultActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.calllogbackup" ceDataInode="344528" deDataInode="57769" first-install-time="1a22411bf61" />
+  <pkg name="com.google.android.partnersetup" ceDataInode="344531" deDataInode="57772" first-install-time="1a22411cc41">
+    <disabled-components>
+      <item name="com.google.android.partnersetup.PhoneStateReceiver" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.cameraextensions" ceDataInode="344534" deDataInode="57775" first-install-time="1a22411c91e" />
+  <pkg name="com.android.localtransport" ceDataInode="344537" deDataInode="57778" first-install-time="1a22411c334" />
+  <pkg name="com.google.android.apps.nexuslauncher" ceDataInode="344540" deDataInode="57781" first-install-time="1a22411e21c" />
+  <pkg name="com.android.carrierdefaultapp" ceDataInode="344543" deDataInode="57784" first-install-time="1a22411c9c5">
+    <disabled-components>
+      <item name="com.android.carrierdefaultapp.URLHandlerActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.webapp" first-install-time="1a22419dd97" />
+  <pkg name="com.android.credentialmanager" ceDataInode="344546" deDataInode="57787" first-install-time="1a22411c4c8" />
+  <pkg name="com.android.theme.font.notoserifsource" ceDataInode="344549" deDataInode="57790" first-install-time="1a22411ab5c" />
+  <pkg name="com.android.hardware.biometrics.fingerprint.virtual" first-install-time="1a22419d820" />
+  <pkg name="com.google.android.runtime" first-install-time="1a22419dcae" />
+  <pkg name="com.android.DeviceAsWebcam" ceDataInode="344552" deDataInode="49203" first-install-time="1a22411c3e8" />
+  <pkg name="com.android.proxyhandler" ceDataInode="344555" deDataInode="49206" first-install-time="1a22411c401" />
+  <pkg name="com.google.android.safetycenter.resources" ceDataInode="344558" deDataInode="49209" first-install-time="1a22411e983" />
+  <pkg name="com.android.hardware.cas" first-install-time="1a22419d8d1" />
+  <pkg name="com.android.hardware.uwb" first-install-time="1a22419d9ea" />
+  <pkg name="com.android.internal.display.cutout.emulation.waterfall" ceDataInode="344561" deDataInode="57793" first-install-time="1a22411b414" />
+  <pkg name="com.android.intentresolver" ceDataInode="344564" deDataInode="49212" first-install-time="1a22411c10a" />
+  <pkg name="com.android.internal.systemui.navbar.transparent" ceDataInode="344567" deDataInode="57796" first-install-time="1a22411b113" />
+  <pkg name="com.android.providers.contactkeys" ceDataInode="344570" deDataInode="57799" first-install-time="1a22411c54a" />
+  <pkg name="com.google.android.adservices" first-install-time="1a22419d57f" />
+  <pkg name="com.google.android.connectivity.resources" ceDataInode="344573" deDataInode="49215" first-install-time="1a22411e378" />
+  <pkg name="com.android.providers.contacts.auto_generated_rro_product__" ceDataInode="344576" deDataInode="57802" first-install-time="1a22411b52d" />
+  <pkg name="com.google.android.feedback" ceDataInode="344579" deDataInode="57805" first-install-time="1a22411e2b5" />
+  <pkg name="com.google.android.printservice.recommendation" ceDataInode="344582" deDataInode="57808" first-install-time="1a22411c5f3" />
+  <pkg name="com.google.android.apps.photos" ceDataInode="344585" deDataInode="57811" first-install-time="1a22411db82">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.calendar" ceDataInode="344588" deDataInode="57814" stopped="true" first-install-time="1a22411d72d" />
+  <pkg name="com.android.managedprovisioning" ceDataInode="344591" deDataInode="57817" first-install-time="1a22411bc83" />
+  <pkg name="com.android.soundpicker" ceDataInode="344594" deDataInode="57820" first-install-time="1a22411c530" />
+  <pkg name="com.google.android.documentsui" ceDataInode="344597" deDataInode="49218" first-install-time="1a22411c577" />
+  <pkg name="com.android.systemui.emulation.pixel_3a_xl" ceDataInode="344600" deDataInode="57823" first-install-time="1a22411b6e5" />
+  <pkg name="com.google.android.crashrecovery" first-install-time="1a22419d767" />
+  <pkg name="com.android.systemui.emulation.pixel_6_pro" ceDataInode="344603" deDataInode="57826" first-install-time="1a22411aac8" />
+  <pkg name="com.android.systemui.emulation.pixel_7_pro" ceDataInode="344606" deDataInode="57829" first-install-time="1a22411b3ec" />
+  <pkg name="com.android.systemui.emulation.pixel_8_pro" ceDataInode="344609" deDataInode="57832" first-install-time="1a22411a759" />
+  <pkg name="com.android.systemui.emulation.pixel_9_pro" ceDataInode="344612" deDataInode="57835" first-install-time="1a22411addc" />
+  <pkg name="com.google.android.accessibility.switchaccess" ceDataInode="344615" deDataInode="57838" first-install-time="1a22411dd8e" />
+  <pkg name="com.google.mainline.telemetry" ceDataInode="344618" deDataInode="57841" first-install-time="1a22411dbef" />
+  <pkg name="com.google.android.scheduling" first-install-time="1a22419dcdc" />
+  <pkg name="com.android.carrierconfig.auto_generated_rro_product__" ceDataInode="344621" deDataInode="57844" first-install-time="1a22411a705" />
+  <pkg name="com.android.emulator.multidisplay" ceDataInode="352261" deDataInode="57847" first-install-time="1a22411e19a" />
+  <pkg name="com.android.hardware.thermal" first-install-time="1a22419d9d4" />
+  <pkg name="com.android.devicediagnostics.auto_generated_rro_product__" ceDataInode="352264" deDataInode="57850" first-install-time="1a22411ab08" />
+  <pkg name="com.android.devicediagnostics" ceDataInode="352267" deDataInode="57853" first-install-time="1a22411c4e3" />
+  <pkg name="com.google.android.overlay.largescreensettingsprovider" ceDataInode="352270" deDataInode="57856" first-install-time="1a22411aed9" />
+  <pkg name="com.google.android.mediaprovider" first-install-time="1a22419dc6b" />
+  <pkg name="com.android.providers.partnerbookmarks" ceDataInode="352273" deDataInode="57859" first-install-time="1a22411c610" />
+  <pkg name="com.android.role.notes.enabled" ceDataInode="352276" deDataInode="57862" first-install-time="1a22411ad25" />
+  <pkg name="com.android.wallpaper.livepicker" ceDataInode="352279" deDataInode="57865" first-install-time="1a22411bec6" />
+  <pkg name="com.google.android.permission" first-install-time="1a22419dcc6" />
+  <pkg name="com.android.providers.telephony.auto_generated_rro_product__" ceDataInode="352282" deDataInode="57868" first-install-time="1a22411af6a" />
+  <pkg name="com.android.phone.auto_generated_rro_vendor__" ceDataInode="352285" deDataInode="57871" first-install-time="1a22411bad9" />
+  <pkg name="com.google.mainline.adservices" ceDataInode="352288" deDataInode="57874" first-install-time="1a22411d9ad" />
+  <pkg name="com.android.imsserviceentitlement" ceDataInode="352291" deDataInode="57877" first-install-time="1a22411cba5" />
+  <pkg name="com.google.android.profiling" first-install-time="1a22419dc9d" />
+  <pkg name="com.google.android.telecomresources" ceDataInode="352294" deDataInode="49221" first-install-time="1a22411ea57" />
+  <pkg name="com.android.internal.emulation.pixel_9_pro_xl" ceDataInode="352297" deDataInode="57880" first-install-time="1a22411ad5e" />
+  <pkg name="com.google.android.healthconnect.controller" ceDataInode="352300" deDataInode="65545" first-install-time="1a22411e3c5">
+    <disabled-components>
+      <item name="com.android.healthconnect.controller.LegacySettingsEntryPoint" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.gms.supervision" ceDataInode="352303" deDataInode="65548" enabled="2" enabledCaller="com.google.android.gms" first-install-time="1a22411ce08" />
+  <pkg name="com.android.internal.emulation.pixel_2_xl" ceDataInode="352306" deDataInode="65551" first-install-time="1a22411ac75" />
+  <pkg name="com.android.internal.emulation.pixel_3_xl" ceDataInode="352309" deDataInode="65554" first-install-time="1a22411b00f" />
+  <pkg name="com.android.internal.emulation.pixel_4_xl" ceDataInode="352312" deDataInode="65557" first-install-time="1a22411a813" />
+  <pkg name="com.google.android.webapp.service" ceDataInode="352315" deDataInode="65560" first-install-time="1a22411ea19" />
+  <pkg name="com.android.internal.emulation.pixel_fold" ceDataInode="352318" deDataInode="65563" first-install-time="1a22411aca3" />
+  <pkg name="com.android.systemui.emulation.pixel_10_pro_fold" ceDataInode="352321" deDataInode="65566" first-install-time="1a22411a96e" />
+  <pkg name="com.android.storagemanager" ceDataInode="352324" deDataInode="65569" first-install-time="1a22411e0f3" />
+  <pkg name="com.android.bookmarkprovider" ceDataInode="352327" deDataInode="65572" first-install-time="1a22411c81c" />
+  <pkg name="com.google.android.overlay.pixelconfigcommon" ceDataInode="352330" deDataInode="65575" first-install-time="1a22411b5a2" />
+  <pkg name="com.android.settings" ceDataInode="352333" deDataInode="49224" first-install-time="1a22411e136">
+    <enabled-components>
+      <item name="com.android.settings.privatespace.PrivateSpaceAuthenticationActivity" />
+      <item name="com.google.android.settings.dawn.OnboardingSettingsActivity" />
+      <item name="com.android.settings.WebViewImplementation" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.android.settings.homepage.DeepLinkHomepageActivity" />
+      <item name="com.android.settings.network.telephony.satellite.quicksettings.SatelliteTileService" />
+      <item name="com.android.settings.search.SearchStateReceiver" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__" ceDataInode="352336" deDataInode="65578" first-install-time="1a22411b24b" />
+  <pkg name="com.android.systemui.emulation.pixel_10" ceDataInode="352339" deDataInode="65581" first-install-time="1a22411b27e" />
+  <pkg name="com.android.systemui.emulation.pixel_3a" ceDataInode="352342" deDataInode="65584" first-install-time="1a22411b730" />
+  <pkg name="com.android.systemui.emulation.pixel_4a" ceDataInode="352345" deDataInode="65587" first-install-time="1a22411b935" />
+  <pkg name="com.android.systemui.emulation.pixel_6a" ceDataInode="352348" deDataInode="65590" first-install-time="1a22411b091" />
+  <pkg name="com.android.systemui.emulation.pixel_7a" ceDataInode="352351" deDataInode="65593" first-install-time="1a22411b310" />
+  <pkg name="com.android.systemui.emulation.pixel_8a" ceDataInode="352354" deDataInode="65596" first-install-time="1a22411b2d2" />
+  <pkg name="com.android.systemui.emulation.pixel_9a" ceDataInode="352357" deDataInode="65599" first-install-time="1a22411ab7a" />
+  <pkg name="com.google.android.settings.intelligence" ceDataInode="352360" deDataInode="65602" first-install-time="1a22411ce80">
+    <enabled-components>
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.BatterySettingsContentProvider" />
+      <item name="com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryWidgetPromoActivity" />
+      <item name="com.google.android.settings.intelligence.modules.batterywidget.impl.promo.BatteryWidgetPromoReceiver" />
+      <item name="com.google.android.settings.intelligence.modules.routines.impl.configuration.RoutinesSettingsActivity" />
+      <item name="com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryAppWidgetProvider" />
+      <item name="com.google.android.settings.intelligence.modules.transit.impl.TransitSettingsActivity" />
+      <item name="com.google.android.settings.intelligence.modules.routines.impl.edit.RoutineEditActivity" />
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="com.google.android.settings.intelligence.modules.routines.impl.wifi.choose.ChooseWifiActivity" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.health.BHSettingsActivity" />
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.pulsar.PulsarActivity" />
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.usage.PeriodicJobReceiver" />
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.usage.BootBroadcastReceiver" />
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.chargingoptimization.ChargingOptimizationActivityInject" />
+      <item name="com.google.android.settings.intelligence.modules.battery.impl.chargingoptimization.ChargingOptimizationActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.projection.gearhead" ceDataInode="352363" deDataInode="65605" first-install-time="1a22411ccc5" />
+  <pkg name="com.google.android.apps.pulse" ceDataInode="352366" deDataInode="65608" first-install-time="1a22411d109">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.uwb.resources" ceDataInode="352369" deDataInode="49227" enabled="1" enabledCaller="android" first-install-time="1a22411e327" />
+  <pkg name="com.android.cts.ctsshim" ceDataInode="352372" deDataInode="65611" first-install-time="1a22411ea04" />
+  <pkg name="com.google.android.wifi.resources" ceDataInode="352375" deDataInode="49230" first-install-time="1a22411e8f0" />
+  <pkg name="com.google.android.neuralnetworks" first-install-time="1a22419da73" />
+  <pkg name="com.google.android.tethering" first-install-time="1a22419dd4e" />
+  <pkg name="com.google.android.wifi.dialog" ceDataInode="352378" deDataInode="65614" first-install-time="1a22411e921" />
+  <pkg name="com.google.android.telephony.satellite" ceDataInode="352381" deDataInode="65617" first-install-time="1a22411df30" />
+  <pkg name="com.android.wallpaper" ceDataInode="352384" deDataInode="65620" first-install-time="1a22411e180" />
+  <pkg name="com.android.microdroid.empty_payload" ceDataInode="352387" deDataInode="65623" first-install-time="1a22411e892" />
+  <pkg name="com.android.vpndialogs" ceDataInode="352390" deDataInode="65626" first-install-time="1a22411bd96" />
+  <pkg name="com.google.android.apps.wallpaper" ceDataInode="352393" deDataInode="65629" first-install-time="1a22411e2cb" />
+  <pkg name="com.google.android.adbd" first-install-time="1a22419d51e" />
+  <pkg name="com.google.android.odad" ceDataInode="352396" deDataInode="65632" first-install-time="1a22411cc8c" />
+  <pkg name="com.google.android.rkpd" first-install-time="1a22419dcec" />
+  <pkg name="com.google.android.wifi" first-install-time="1a22419dda9" />
+  <pkg name="com.google.android.telephonycore" first-install-time="1a22419dd02" />
+  <pkg name="com.android.phone" ceDataInode="352399" deDataInode="49233" first-install-time="1a22411c479" />
+  <pkg name="com.android.npumanager" first-install-time="1a22419db8b" />
+  <pkg name="com.google.android.conscrypt" first-install-time="1a22419d709" />
+  <pkg name="com.android.shell" ceDataInode="352402" deDataInode="49236" first-install-time="1a22411bcd4" />
+  <pkg name="com.android.wallpaperbackup" ceDataInode="352405" deDataInode="65635" first-install-time="1a22411c89c" />
+  <pkg name="com.android.providers.blockednumber" ceDataInode="352408" deDataInode="65638" first-install-time="1a22411c06b" />
+  <pkg name="com.android.systemui.emulation.pixel_10_pro_xl" ceDataInode="352411" deDataInode="65641" first-install-time="1a22411ad4c" />
+  <pkg name="com.android.hardware.vibrator" first-install-time="1a22419da35" />
+  <pkg name="com.android.settings.auto_generated_rro_product__" ceDataInode="352414" deDataInode="65644" first-install-time="1a22411a986" />
+  <pkg name="com.android.providers.userdictionary" ceDataInode="352417" deDataInode="65647" first-install-time="1a22411c4fd" />
+  <pkg name="com.android.systemui.emulation.pixel_9_pro_xl" ceDataInode="352420" deDataInode="65650" first-install-time="1a22411aa49" />
+  <pkg name="com.android.emergency" ceDataInode="352423" deDataInode="65653" first-install-time="1a22411e306" />
+  <pkg name="com.android.companiondevicemanager.auto_generated_characteristics_rro" ceDataInode="352426" deDataInode="65656" first-install-time="1a22411a91e" />
+  <pkg name="com.android.internal.systemui.navbar.gestural" ceDataInode="352429" deDataInode="65659" first-install-time="1a22411b155" />
+  <pkg name="com.android.location.fused" ceDataInode="352432" deDataInode="49239" first-install-time="1a22411bfde" />
+  <pkg name="com.android.systemui" ceDataInode="352435" deDataInode="49242" first-install-time="1a22411dfaf">
+    <enabled-components>
+      <item name="com.android.systemui.dreams.DreamOverlayService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.systemui.minmode.MinModeProvider" />
+      <item name="com.android.systemui.dreams.homecontrols.HomeControlsDreamService" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.google.android.ondevicepersonalization.services" ceDataInode="352438" deDataInode="65662" first-install-time="1a22411e8ad" />
+  <pkg name="com.google.android.apps.youtube.music" ceDataInode="352441" deDataInode="65665" stopped="true" first-install-time="1a22411d7fc" />
+  <pkg name="com.android.bluetoothmidiservice" ceDataInode="352444" deDataInode="65668" first-install-time="1a22411c69f" />
+  <pkg name="com.google.android.uwb.resources.goldfish.overlay" ceDataInode="352447" deDataInode="65671" first-install-time="1a22411ac22" />
+  <pkg name="com.android.traceur" ceDataInode="352450" deDataInode="65674" first-install-time="1a22411c983" />
+  <pkg name="com.android.storagemanager.auto_generated_rro_product__" ceDataInode="352453" deDataInode="65677" first-install-time="1a22411b1f0" />
+  <pkg name="com.google.android.cellbroadcastreceiver" ceDataInode="352456" deDataInode="65680" first-install-time="1a22411ea9b">
+    <disabled-components>
+      <item name="com.android.cellbroadcastreceiver.CellBroadcastListLauncherActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.phone.auto_generated_rro_product__" ceDataInode="352459" deDataInode="65683" first-install-time="1a22411aeba" />
+  <pkg name="com.android.systemui.emulation.pixel_9_pro_fold" ceDataInode="352462" deDataInode="65686" first-install-time="1a22411a838" />
+  <pkg name="android.auto_generated_rro_product__" ceDataInode="352465" deDataInode="65689" first-install-time="1a22411b387" />
+  <pkg name="com.android.providers.contacts" ceDataInode="352468" deDataInode="65692" first-install-time="1a22411c128" />
+  <pkg name="com.android.devicelockcontroller" ceDataInode="352471" deDataInode="65695" enabled="2" enabledCaller="android" first-install-time="1a22411ea30">
+    <enabled-components>
+      <item name="com.android.devicelockcontroller.receivers.FinalizationBootCompletedReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+    </disabled-components>
+  </pkg>
+  <pkg name="com.android.internal.emulation.pixel_10_pro" ceDataInode="352474" deDataInode="65698" first-install-time="1a22411b1cd" />
+  <pkg name="com.google.android.photopicker" ceDataInode="352477" deDataInode="65701" first-install-time="1a22411e937">
+    <enabled-components>
+      <item name="com.android.photopicker.PhotopickerUserSelectActivity" />
+      <item name="com.android.photopicker.MainActivity" />
+      <item name="com.android.photopicker.PhotopickerGetContentActivity" />
+    </enabled-components>
+  </pkg>
+  <pkg name="com.google.android.trichromelibrary_763221838" ceDataInode="352480" deDataInode="65704" enabledCaller="android" first-install-time="1a22411dae0" />
+  <pkg name="com.google.android.inputmethod.latin" ceDataInode="352483" deDataInode="49245" first-install-time="1a22411da52">
+    <enabled-components>
+      <item name="androidx.work.impl.background.systemalarm.RescheduleReceiver" />
+      <item name="androidx.work.impl.background.systemjob.SystemJobService" />
+    </enabled-components>
+    <disabled-components>
+      <item name="com.google.android.libraries.inputmethod.launcher.LauncherActivity" />
+    </disabled-components>
+  </pkg>
+  <pkg name="android.auto_generated_rro_vendor__" ceDataInode="352486" deDataInode="65707" first-install-time="1a22411bb1c" />
+  <pkg name="com.google.android.apps.restore" ceDataInode="352489" deDataInode="65710" first-install-time="1a22411cc08" />
+  <preferred-activities>
+    <item name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" match="200000" always="true" set="1">
+      <set name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" />
+      <filter>
+        <action name="android.intent.action.SENDTO" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="smsto" />
+      </filter>
+    </item>
+    <item name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" match="200000" always="true" set="1">
+      <set name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" />
+      <filter>
+        <action name="android.intent.action.SENDTO" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="mms" />
+      </filter>
+    </item>
+    <item name="com.google.android.apps.photos/.home.HomeActivity" match="100000" always="true" set="1">
+      <set name="com.google.android.apps.photos/.home.HomeActivity" />
+      <filter>
+        <action name="android.intent.action.MAIN" />
+        <cat name="android.intent.category.APP_GALLERY" />
+        <cat name="android.intent.category.DEFAULT" />
+      </filter>
+    </item>
+    <item name="com.google.android.apps.nexuslauncher/.NexusLauncherActivity" match="100000" always="true" set="2">
+      <set name="com.google.android.apps.nexuslauncher/.NexusLauncherActivity" />
+      <set name="com.android.settings/.FallbackHome" />
+      <filter>
+        <action name="android.intent.action.MAIN" />
+        <cat name="android.intent.category.HOME" />
+        <cat name="android.intent.category.DEFAULT" />
+      </filter>
+    </item>
+    <item name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" match="200000" always="true" set="1">
+      <set name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" />
+      <filter>
+        <action name="android.intent.action.SENDTO" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="mmsto" />
+      </filter>
+    </item>
+    <item name="com.google.android.gm/.ComposeActivityGmailExternal" match="200000" always="true" set="1">
+      <set name="com.google.android.gm/.ComposeActivityGmailExternal" />
+      <filter>
+        <action name="android.intent.action.SENDTO" />
+        <cat name="android.intent.category.BROWSABLE" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="mailto" />
+      </filter>
+    </item>
+    <item name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" match="100000" always="true" set="1">
+      <set name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" />
+      <filter>
+        <action name="android.intent.action.DIAL" />
+        <cat name="android.intent.category.DEFAULT" />
+      </filter>
+    </item>
+    <item name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" match="200000" always="true" set="1">
+      <set name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" />
+      <filter>
+        <action name="android.intent.action.DIAL" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="tel" />
+      </filter>
+    </item>
+    <item name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" match="200000" always="true" set="1">
+      <set name="com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity" />
+      <filter>
+        <action name="android.intent.action.SENDTO" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="sms" />
+      </filter>
+    </item>
+    <item name="com.google.android.gm/.ComposeActivityGmailExternal" match="200000" always="true" set="1">
+      <set name="com.google.android.gm/.ComposeActivityGmailExternal" />
+      <filter>
+        <action name="android.intent.action.VIEW" />
+        <cat name="android.intent.category.BROWSABLE" />
+        <cat name="android.intent.category.DEFAULT" />
+        <scheme name="mailto" />
+      </filter>
+    </item>
+  </preferred-activities>
+  <persistent-preferred-activities />
+  <crossProfile-intent-filters />
+  <default-apps />
+</package-restrictions>

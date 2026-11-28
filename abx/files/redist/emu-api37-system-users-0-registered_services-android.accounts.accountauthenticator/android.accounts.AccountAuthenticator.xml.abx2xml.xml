@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<services>
+  <service uid="10164" type="com.google.android.gm.pop3" />
+  <service uid="10209" type="com.google" />
+  <service uid="10164" type="com.google.android.gm.exchange" />
+  <service uid="10164" type="com.google.android.gm.legacyimap" />
+</services>

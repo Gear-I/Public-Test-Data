@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<supervision_data version="2" previous_version="0" upgraded="true">
+  <supervision_user_data user_id="0" supervision_enabled="false" supervision_app_package="" supervision_lockscreen_enabled="false" supervision_escrow_token_required="false" />
+</supervision_data>

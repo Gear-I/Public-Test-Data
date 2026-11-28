@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<metadata id="9223372036854775807" version="2">
+  <timeframe start="1795901462650" monotonic="91797" duration="1057353" />
+  <section type="accumulated-battery-usage-stats" />
+</metadata>
+<section type="accumulated-battery-usage-stats">
+  <battery_usage_stats includes_proc_state_data="true" includes_screen_state_data="true" includes_power_state_data="true" start_timestamp="1795901462650" end_timestamp="1795902573586" duration="532557" battery_capacity="1000.0" discharge_pct="0" discharge_lower="0.0" discharge_upper="0.0" discharge_duration="0" battery_remaining="-1" charge_remaining="-1">
+    <aggregate scope="0" power="0.0">
+      <power_components>
+        <component id="9" power="0.075914" />
+        <component id="18" duration="1057353" />
+        <component id="9" screen_state="1" power_state="1" power="0.075914" />
+        <component id="18" screen_state="1" power_state="1" duration="1057096" />
+        <component id="18" screen_state="1" power_state="2" duration="257" />
+      </power_components>
+    </aggregate>
+    <aggregate scope="1" power="0.075913">
+      <power_components>
+        <component id="9" power="0.075913" />
+        <component id="9" screen_state="1" power_state="1" power="0.075913" />
+      </power_components>
+    </aggregate>
+    <uid uid="10209">
+      <power_components>
+        <component id="9" power="0.075913" />
+        <component id="18" duration="507791" />
+        <component id="9" screen_state="1" power_state="1" power="0.075913" />
+        <component id="9" process_state="2" screen_state="1" power_state="1" power="0.020937" />
+        <component id="9" process_state="3" screen_state="1" power_state="1" power="0.006244" />
+        <component id="9" process_state="4" screen_state="1" power_state="1" power="0.048732" />
+        <component id="18" screen_state="1" power_state="1" duration="507791" />
+        <component id="18" process_state="2" screen_state="1" power_state="1" duration="122271" />
+        <component id="18" process_state="3" screen_state="1" power_state="1" duration="43791" />
+        <component id="18" process_state="4" screen_state="1" power_state="1" duration="341729" />
+      </power_components>
+    </uid>
+  </battery_usage_stats>
+</section>

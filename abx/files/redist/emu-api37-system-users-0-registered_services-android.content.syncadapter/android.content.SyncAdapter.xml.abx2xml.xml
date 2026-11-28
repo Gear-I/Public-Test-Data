@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<services>
+  <service uid="10209" authority="com.google.android.gms.people" accountType="com.google" />
+  <service uid="10164" authority="com.google.android.gm.email.provider" accountType="com.google.android.gm.pop3" />
+  <service uid="10164" authority="com.google.android.gm.email.provider" accountType="com.google.android.gm.legacyimap" />
+  <service uid="10171" authority="com.google.android.calendar.tasks" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.subscribedfeeds" accountType="com.google" />
+  <service uid="10178" authority="com.google.android.apps.docs" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.reminders" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.fitness" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.chromesync" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.games.background" accountType="com.google" />
+  <service uid="10209" authority="subscribedfeeds" accountType="com.google" />
+  <service uid="10171" authority="com.google.android.calendar" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.location.reporting" accountType="com.google" />
+  <service uid="10209" authority="com.google.android.gms.games" accountType="com.google" />
+  <service uid="10171" authority="com.android.calendar" accountType="com.google" />
+  <service uid="10164" authority="gmail-ls" accountType="com.google" />
+</services>

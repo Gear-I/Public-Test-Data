@@ -1,0 +1,2597 @@
+{
+  "$schema": "./manifest.schema.json",
+  "manifest_version": 1,
+  "files": [
+    {
+      "id": "abx2xml-go-packages",
+      "redistributable": false,
+      "artifact": "C:/Program Files/Git/data/system/packages.xml",
+      "android_version": "13 (API 33), custom eng build",
+      "notes": "packages.xml from a real device or build (fingerprint eng.aleast.20260403.113748): 173 system and Google packages, no user apps. Origin not documented, so local-only.",
+      "file": {
+        "path": "files/local/abx2xml-go-packages/packages.xml",
+        "sha256": "14858c56a6f11e0a7968ecc8052419e787a753b2bde108bb818d22ce8c9d8bd1",
+        "size": 226582
+      },
+      "source": {
+        "name": "0xXA/abx2xml-go testdata",
+        "url": "https://github.com/0xXA/abx2xml-go/tree/8c4c6591507a7c7e2945bb4d53253877bbad473f/testdata",
+        "licence": "Apache-2.0 (repository licence); file provenance not documented",
+        "terms_url": "https://github.com/0xXA/abx2xml-go/blob/8c4c6591507a7c7e2945bb4d53253877bbad473f/LICENSE",
+        "image_name": "0xXA/abx2xml-go@8c4c6591507a7c7e2945bb4d53253877bbad473f",
+        "path_in_image": "testdata/packages.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 7531,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2575,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2575
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 174,
+          "BYTES_BASE64": 28,
+          "BYTES_HEX": 32,
+          "FLOAT": 180,
+          "INT": 2786,
+          "LONG": 440,
+          "LONG_HEX": 360,
+          "STRING": 3531
+        },
+        "interned_strings": 66
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/local/abx2xml-go-packages/packages.xml.abx2xml.xml",
+        "xml_sha256": "5652ffa0eb204d4f30441323a53217c45a168e6ba6e6058cacd5027d7046d88f",
+        "elements": 2575,
+        "attributes": 7531,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "type:boolean_true",
+        "type:bytes_base64",
+        "type:bytes_hex",
+        "type:float",
+        "type:int",
+        "type:long",
+        "type:long_hex",
+        "type:string"
+      ]
+    },
+    {
+      "id": "android-abx-aosp_verify",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-aosp_verify/aosp_verify.abx",
+        "sha256": "16b5565d64b2bdb81d8bf08ec2d55c44bdb5519a5a3bff6eac800c2b564a7a51",
+        "size": 240
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/aosp_verify.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 11,
+          "CDSECT": 1,
+          "COMMENT": 1,
+          "DOCDECL": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "ENTITY_REF": 1,
+          "IGNORABLE_WHITESPACE": 1,
+          "PROCESSING_INSTRUCTION": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2,
+          "TEXT": 2
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1,
+          "BOOLEAN_TRUE": 1,
+          "BYTES_BASE64": 1,
+          "BYTES_HEX": 1,
+          "DOUBLE": 1,
+          "FLOAT": 1,
+          "INT": 1,
+          "INT_HEX": 1,
+          "LONG": 1,
+          "LONG_HEX": 1,
+          "STRING": 1
+        },
+        "text_types": {
+          "CDSECT:STRING": 1,
+          "COMMENT:STRING": 1,
+          "DOCDECL:STRING": 1,
+          "ENTITY_REF:STRING": 1,
+          "IGNORABLE_WHITESPACE:STRING": 1,
+          "PROCESSING_INSTRUCTION:STRING": 1,
+          "TEXT:STRING": 2
+        },
+        "interned_strings": 12
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-aosp_verify/aosp_verify.abx.abx2xml.xml",
+        "xml_sha256": "7595af6e4bd98ba087f7febb6c5a245535a8e031cd6a43c56e557e49f972df9a",
+        "scan_agrees": null,
+        "note": "reference XML not readable by a plain XML parser: not well-formed (invalid token): line 2, column 226"
+      },
+      "tags": [
+        "has-comments",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:bytes_base64",
+        "type:bytes_hex",
+        "type:double",
+        "type:float",
+        "type:int",
+        "type:int_hex",
+        "type:long",
+        "type:long_hex",
+        "type:string"
+      ]
+    },
+    {
+      "id": "android-abx-booleans",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-booleans/booleans.abx",
+        "sha256": "c60f1e08f7d1b44fe1fd4c31908be80cd0a7e90a8ce9fc102893ca3647cd6743",
+        "size": 77
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/booleans.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 4,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1,
+          "BOOLEAN_TRUE": 1,
+          "DOUBLE": 1,
+          "INT": 1
+        },
+        "interned_strings": 5
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-booleans/booleans.abx.abx2xml.xml",
+        "xml_sha256": "1c663c515f78381f75287232b1ad1db197af68923c84ffbc5f5b80ef2d871d58",
+        "elements": 1,
+        "attributes": 4,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:double",
+        "type:int"
+      ]
+    },
+    {
+      "id": "android-abx-nested_permissions",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-nested_permissions/nested_permissions.abx",
+        "sha256": "8f3cbd1905e9dad5c867b14c6cba7213707ce71b1be2ec1e66aa7babcaf0ff91",
+        "size": 124
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/nested_permissions.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 3,
+          "END_DOCUMENT": 1,
+          "END_TAG": 4,
+          "START_DOCUMENT": 1,
+          "START_TAG": 4,
+          "TEXT": 1
+        },
+        "attribute_types": {
+          "STRING": 3
+        },
+        "text_types": {
+          "TEXT:STRING": 1
+        },
+        "interned_strings": 4
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-nested_permissions/nested_permissions.abx.abx2xml.xml",
+        "xml_sha256": "acf5b7410ac67a45356793abeba715798ebffa2b0c32abdc1a3ae4fde2c5eac7",
+        "elements": 4,
+        "attributes": 3,
+        "text_nodes": 1,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "android-abx-repeated_strings",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-repeated_strings/repeated_strings.abx",
+        "sha256": "18f2dfd3599267895795aa538f6f3773921ad35c559a6ae038ba00652d7aa441",
+        "size": 278
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/repeated_strings.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 21,
+          "END_DOCUMENT": 1,
+          "END_TAG": 8,
+          "START_DOCUMENT": 1,
+          "START_TAG": 8
+        },
+        "attribute_types": {
+          "INT": 7,
+          "STRING_INTERNED": 14
+        },
+        "interned_strings": 14
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-repeated_strings/repeated_strings.abx.abx2xml.xml",
+        "xml_sha256": "f8a0493198f83e8ed7d7e2e31165329eb9ea87bd1b81d70d92d24a8adffb0d99",
+        "elements": 8,
+        "attributes": 21,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:int",
+        "type:string_interned"
+      ]
+    },
+    {
+      "id": "android-abx-simple_pkg",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-simple_pkg/simple_pkg.abx",
+        "sha256": "59749a13bd3504c8bf35e1da7d65f9bc8e1df9a6ff9f3348d57f00c877407bbe",
+        "size": 74
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/simple_pkg.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 3,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "INT": 2,
+          "STRING": 1
+        },
+        "interned_strings": 4
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-simple_pkg/simple_pkg.abx.abx2xml.xml",
+        "xml_sha256": "8145d4c8afa5a637a7d7a2a8840a5474d4bcb1fa97d001e28e2e9fc4b0fe0722",
+        "elements": 1,
+        "attributes": 3,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "android-abx-special_chars",
+      "redistributable": true,
+      "notes": "Hand-made test vector from the android-abx project (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/android-abx-special_chars/special_chars.abx",
+        "sha256": "541f91e07b3e7f92ab5f274c3e75d76749961d74691699ef7f22eaed0b1a6f22",
+        "size": 127
+      },
+      "source": {
+        "name": "pngouin/android-abx test fixtures",
+        "url": "https://github.com/pngouin/android-abx/tree/104304fffeaf68bcb20705363fd3887457445f2c/tests/fixtures",
+        "licence": "MIT",
+        "terms_url": "https://github.com/pngouin/android-abx/blob/104304fffeaf68bcb20705363fd3887457445f2c/LICENSE",
+        "image_name": "pngouin/android-abx@104304fffeaf68bcb20705363fd3887457445f2c",
+        "path_in_image": "tests/fixtures/special_chars.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "ENTITY_REF": 5,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1,
+          "TEXT": 6
+        },
+        "attribute_types": {
+          "STRING": 1
+        },
+        "text_types": {
+          "ENTITY_REF:STRING": 5,
+          "TEXT:STRING": 6
+        },
+        "interned_strings": 2
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/android-abx-special_chars/special_chars.abx.abx2xml.xml",
+        "xml_sha256": "608a42ca71470108a23604760b1d91e60b06cc851d92d053e3edaa737eb38e23",
+        "elements": 1,
+        "attributes": 1,
+        "text_nodes": 1,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "ccl-abx-test-basic",
+      "redistributable": true,
+      "notes": "Test file from CCL's ccl_abx (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/ccl-abx-test-basic/test-basic.xml.abx",
+        "sha256": "fbcc2b7da77bf3a6c27a3a64f2f625a8d9181d8159cb77ee65092afadc9c5eb4",
+        "size": 486
+      },
+      "source": {
+        "name": "cclgroupltd/android-bits ccl_abx TEST FILES",
+        "url": "https://github.com/cclgroupltd/android-bits/tree/50910571ca81ad3db87ce1dcda9033a79b37ab72/ccl_abx",
+        "licence": "MIT",
+        "terms_url": "https://github.com/cclgroupltd/android-bits/blob/50910571ca81ad3db87ce1dcda9033a79b37ab72/LICENSE",
+        "image_name": "cclgroupltd/android-bits@50910571ca81ad3db87ce1dcda9033a79b37ab72",
+        "path_in_image": "ccl_abx/TEST FILES/test-basic.xml.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 4,
+          "END_DOCUMENT": 1,
+          "END_TAG": 10,
+          "START_DOCUMENT": 1,
+          "START_TAG": 10,
+          "TEXT": 16
+        },
+        "attribute_types": {
+          "STRING": 4
+        },
+        "text_types": {
+          "TEXT:STRING": 16
+        },
+        "interned_strings": 14
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/ccl-abx-test-basic/test-basic.xml.abx.abx2xml.xml",
+        "xml_sha256": "70086405ef6c9064cd25111390884d281543336d4acbee75cc314444c8869981",
+        "elements": 10,
+        "attributes": 4,
+        "text_nodes": 4,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "ccl-abx-test-interned-strings",
+      "redistributable": true,
+      "notes": "Test file from CCL's ccl_abx (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/ccl-abx-test-interned-strings/test_interned_strings.xml.abx",
+        "sha256": "7d6b23ec3339aa171cd6910f8194c4f5166b820add35e37195ddc74b80839d9f",
+        "size": 814
+      },
+      "source": {
+        "name": "cclgroupltd/android-bits ccl_abx TEST FILES",
+        "url": "https://github.com/cclgroupltd/android-bits/tree/50910571ca81ad3db87ce1dcda9033a79b37ab72/ccl_abx",
+        "licence": "MIT",
+        "terms_url": "https://github.com/cclgroupltd/android-bits/blob/50910571ca81ad3db87ce1dcda9033a79b37ab72/LICENSE",
+        "image_name": "cclgroupltd/android-bits@50910571ca81ad3db87ce1dcda9033a79b37ab72",
+        "path_in_image": "ccl_abx/TEST FILES/test_interned_strings.xml.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 8,
+          "END_DOCUMENT": 1,
+          "END_TAG": 9,
+          "START_DOCUMENT": 1,
+          "START_TAG": 9,
+          "TEXT": 17
+        },
+        "attribute_types": {
+          "STRING": 8
+        },
+        "text_types": {
+          "TEXT:STRING": 17
+        },
+        "interned_strings": 3
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/ccl-abx-test-interned-strings/test_interned_strings.xml.abx.abx2xml.xml",
+        "xml_sha256": "0261bbb27aac4b65e672a51a4db79f0e1673be4f3660a9dc8867a6e61ab45e7b",
+        "elements": 9,
+        "attributes": 8,
+        "text_nodes": 8,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "ccl-abx-test-typed-attribute",
+      "redistributable": true,
+      "notes": "Test file from CCL's ccl_abx (MIT, see LICENSE in this folder).",
+      "file": {
+        "path": "files/redist/ccl-abx-test-typed-attribute/test-typed-attribute.xml.abx",
+        "sha256": "acf2e7f5ba7695897d158a7710d53562768109982da490cbd7ce8e1cddc72a4a",
+        "size": 757
+      },
+      "source": {
+        "name": "cclgroupltd/android-bits ccl_abx TEST FILES",
+        "url": "https://github.com/cclgroupltd/android-bits/tree/50910571ca81ad3db87ce1dcda9033a79b37ab72/ccl_abx",
+        "licence": "MIT",
+        "terms_url": "https://github.com/cclgroupltd/android-bits/blob/50910571ca81ad3db87ce1dcda9033a79b37ab72/LICENSE",
+        "image_name": "cclgroupltd/android-bits@50910571ca81ad3db87ce1dcda9033a79b37ab72",
+        "path_in_image": "ccl_abx/TEST FILES/test-typed-attribute.xml.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 12,
+          "END_DOCUMENT": 1,
+          "END_TAG": 13,
+          "START_DOCUMENT": 1,
+          "START_TAG": 13,
+          "TEXT": 25
+        },
+        "attribute_types": {
+          "BYTES_BASE64": 1,
+          "BYTES_HEX": 1,
+          "DOUBLE": 2,
+          "FLOAT": 2,
+          "INT": 1,
+          "INT_HEX": 1,
+          "LONG": 1,
+          "LONG_HEX": 1,
+          "STRING": 2
+        },
+        "text_types": {
+          "TEXT:STRING": 25
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 emulator)",
+        "xml_path": "files/redist/ccl-abx-test-typed-attribute/test-typed-attribute.xml.abx.abx2xml.xml",
+        "xml_sha256": "920750658020d56ddd90e91e94e3dd3a6a6cbe7459c78fd243f45e9d6eb0ec3c",
+        "elements": 13,
+        "attributes": 12,
+        "text_nodes": 12,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "synthetic",
+        "type:bytes_base64",
+        "type:bytes_hex",
+        "type:double",
+        "type:float",
+        "type:int",
+        "type:int_hex",
+        "type:long",
+        "type:long_hex",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-misc-apexdata-com.android.permission-access.abx",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/misc/apexdata/com.android.permission/access.abx",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-misc-apexdata-com.android.permission-access.abx/access.abx",
+        "sha256": "ee660bb938439754887b3c9f4bf212d7460dc81dbf7d893757dd308737e480db",
+        "size": 142021
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/misc/apexdata/com.android.permission/access.abx",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 6920,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1733,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1733
+        },
+        "attribute_types": {
+          "INT": 1730,
+          "INT_HEX": 1730,
+          "STRING_INTERNED": 3460
+        },
+        "interned_strings": 1848
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-misc-apexdata-com.android.permission-access.abx/access.abx.abx2xml.xml",
+        "xml_sha256": "883d685c064d454c8e8c317ad72ff49838c19c70ada372626ee5dfbeb8cfe314",
+        "elements": 1733,
+        "attributes": 6920,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int",
+        "type:int_hex",
+        "type:string_interned"
+      ]
+    },
+    {
+      "id": "emu-api37-system-appops_accesses",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/appops_accesses.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-appops_accesses/appops_accesses.xml",
+        "sha256": "8aa8979fc0f2bb9c35bb5cadd1fd0311da9314d5975bf8dc307ff85aba3138fe",
+        "size": 21492
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/appops_accesses.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 925,
+          "END_DOCUMENT": 1,
+          "END_TAG": 755,
+          "START_DOCUMENT": 1,
+          "START_TAG": 755
+        },
+        "attribute_types": {
+          "INT": 387,
+          "LONG": 247,
+          "STRING": 291
+        },
+        "interned_strings": 15
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-appops_accesses/appops_accesses.xml.abx2xml.xml",
+        "xml_sha256": "7e58234da4494230a2ab369131bedd6b66325a931cde8e1192bfd46c18adc356",
+        "elements": 755,
+        "attributes": 925,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-device_owner_2",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/device_owner_2.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-device_owner_2/device_owner_2.xml",
+        "sha256": "ae73be85369a2f4195cdde78790b5e392750ea85c764ca35d3d04171b20740f8",
+        "size": 366
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/device_owner_2.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 10,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 10
+        },
+        "interned_strings": 12
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-device_owner_2/device_owner_2.xml.abx2xml.xml",
+        "xml_sha256": "e3ffdf8d0301b647048b0c10e1934167a5643f9fdb35865e3ee4817cf117ae3a",
+        "elements": 2,
+        "attributes": 10,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_true"
+      ]
+    },
+    {
+      "id": "emu-api37-system-device_policies",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/device_policies.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-device_policies/device_policies.xml",
+        "sha256": "18e5a1e9ee6ee6bd60921f63017a14668572aa737ea44fe4664f2781e57e9b01",
+        "size": 81
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/device_policies.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 2,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 1,
+          "INT": 1
+        },
+        "interned_strings": 4
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-device_policies/device_policies.xml.abx2xml.xml",
+        "xml_sha256": "31323124648e449c2e60ff756e3e2e30fd0cba420f72f4a3909da196d5185394",
+        "elements": 2,
+        "attributes": 2,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_true",
+        "type:int"
+      ]
+    },
+    {
+      "id": "emu-api37-system-device_policy_backups-device_policy_state.36.2.supervision-support",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/device_policy_backups/device_policy_state.36.2.supervision-support.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-device_policy_backups-device_policy_state.36.2.supervision-support/device_policy_state.36.2.supervision-support.xml",
+        "sha256": "8ccc2bdf75ddc8c26900e7f745165aecea7e9732dff1d3e9dbd07ce931fedeb2",
+        "size": 48
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/device_policy_backups/device_policy_state.36.2.supervision-support.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "INT": 1
+        },
+        "interned_strings": 2
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-device_policy_backups-device_policy_state.36.2.supervision-support/device_policy_state.36.2.supervision-support.xml.abx2xml.xml",
+        "xml_sha256": "344fb56999017eedef334e164204595007ea56e631dcc4b68ac9322f81688f25",
+        "elements": 1,
+        "attributes": 1,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int"
+      ]
+    },
+    {
+      "id": "emu-api37-system-device_policy_state",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/device_policy_state.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-device_policy_state/device_policy_state.xml",
+        "sha256": "3521ddf155ef0ae18a1f980ad8a185cb75b7c28395910763f4f6bb25ccf40fcf",
+        "size": 272
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/device_policy_state.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 4,
+          "END_DOCUMENT": 1,
+          "END_TAG": 7,
+          "START_DOCUMENT": 1,
+          "START_TAG": 7
+        },
+        "attribute_types": {
+          "INT": 2,
+          "STRING": 2
+        },
+        "interned_strings": 8
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-device_policy_state/device_policy_state.xml.abx2xml.xml",
+        "xml_sha256": "4f2233ed9d9261d154f4601404466855b4bfdd4d51303e25747b06219515e057",
+        "elements": 7,
+        "attributes": 4,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 3,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-display-manager-state",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/display-manager-state.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-display-manager-state/display-manager-state.xml",
+        "sha256": "65c0b67ebc6b1e4517da989d29b5a72d5cb81f0b45b57128c8b3716120d0204c",
+        "size": 271
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/display-manager-state.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "END_DOCUMENT": 1,
+          "END_TAG": 8,
+          "START_DOCUMENT": 1,
+          "START_TAG": 8,
+          "TEXT": 3
+        },
+        "attribute_types": {},
+        "text_types": {
+          "TEXT:STRING": 3
+        },
+        "interned_strings": 8
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-display-manager-state/display-manager-state.xml.abx2xml.xml",
+        "xml_sha256": "18d4ab90a01268a3d667d20e2b8e61a5de3315e8d6a32252d595a16ca168c221",
+        "elements": 8,
+        "attributes": 0,
+        "text_nodes": 3,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic"
+      ]
+    },
+    {
+      "id": "emu-api37-system-input-manager-state",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/input-manager-state.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-input-manager-state/input-manager-state.xml",
+        "sha256": "6231115588fd45a6680f70fdbddac93c2ca68b88ec0950c3355949610d0bbbac",
+        "size": 569
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/input-manager-state.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 6,
+          "END_DOCUMENT": 1,
+          "END_TAG": 8,
+          "START_DOCUMENT": 1,
+          "START_TAG": 8
+        },
+        "attribute_types": {
+          "STRING": 6
+        },
+        "interned_strings": 9
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-input-manager-state/input-manager-state.xml.abx2xml.xml",
+        "xml_sha256": "36cc1a13f49c37f7051facbef32ec9e77d94fb531c8a2063d58b2de321ccd7a6",
+        "elements": 8,
+        "attributes": 6,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-install_sessions",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/install_sessions.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-install_sessions/install_sessions.xml",
+        "sha256": "cc720c613e063051d2a368b90f7d31f1efd56c5f3cdc5cd1ce9e28aeb1d105bf",
+        "size": 115
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/install_sessions.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 2,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "INT": 2
+        },
+        "interned_strings": 4
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-install_sessions/install_sessions.xml.abx2xml.xml",
+        "xml_sha256": "a6d3835ca6955ea4d777b03a3ab0dd3789c67c3107ab7903d3f0abf4031deb3e",
+        "elements": 2,
+        "attributes": 2,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:int"
+      ]
+    },
+    {
+      "id": "emu-api37-system-job-jobs_1000",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/job/jobs_1000.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-job-jobs_1000/jobs_1000.xml",
+        "sha256": "23b93384ef08c0d0a5320de3b76eb6f1afabc4e52e78af0bfc422ec69f1ebd01",
+        "size": 2369
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/job/jobs_1000.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 117,
+          "END_DOCUMENT": 1,
+          "END_TAG": 36,
+          "START_DOCUMENT": 1,
+          "START_TAG": 36,
+          "TEXT": 5
+        },
+        "attribute_types": {
+          "INT": 6,
+          "LONG": 6,
+          "STRING": 105
+        },
+        "text_types": {
+          "TEXT:STRING": 5
+        },
+        "interned_strings": 32
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-job-jobs_1000/jobs_1000.xml.abx2xml.xml",
+        "xml_sha256": "c8bd2176d7a26e5d21c1322c5494a7effd35cb796603c7e4aa7f251f35786ff0",
+        "elements": 36,
+        "attributes": 117,
+        "text_nodes": 5,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-monotonic_clock",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/monotonic_clock.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-monotonic_clock/monotonic_clock.xml",
+        "sha256": "61612fdf2b5077df8ac4177592a49a982235db98678db73175e5b073ea9757d3",
+        "size": 50
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/monotonic_clock.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "LONG": 1
+        },
+        "interned_strings": 2
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-monotonic_clock/monotonic_clock.xml.abx2xml.xml",
+        "xml_sha256": "cd1c5e0c75d7c61b8753f8018d979e1bca19c735e7b2ad470437ed20270c2455",
+        "elements": 1,
+        "attributes": 1,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:long"
+      ]
+    },
+    {
+      "id": "emu-api37-system-netpolicy",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/netpolicy.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-netpolicy/netpolicy.xml",
+        "sha256": "bcb86c8912026225e6e047aff7ac42e2dee5cb8d6df99165c1ae4f1d4465efcb",
+        "size": 529
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/netpolicy.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 22,
+          "END_DOCUMENT": 1,
+          "END_TAG": 7,
+          "START_DOCUMENT": 1,
+          "START_TAG": 7
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1,
+          "BOOLEAN_TRUE": 2,
+          "INT": 12,
+          "LONG": 4,
+          "STRING": 3
+        },
+        "interned_strings": 20
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-netpolicy/netpolicy.xml.abx2xml.xml",
+        "xml_sha256": "3fb2e6db03fbdcc4f158bc118a3bdd9eb5470fbffdf408d655b1c2bd7525b20b",
+        "elements": 7,
+        "attributes": 22,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-notification_policy",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/notification_policy.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-notification_policy/notification_policy.xml",
+        "sha256": "e02444b596aa63e6d04d2a951e16edb4fdbf5d04f1b638309495c3ea6ee11fd7",
+        "size": 38691
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/notification_policy.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 3156,
+          "END_DOCUMENT": 1,
+          "END_TAG": 389,
+          "START_DOCUMENT": 1,
+          "START_TAG": 389
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1064,
+          "BOOLEAN_TRUE": 397,
+          "INT": 1081,
+          "LONG": 3,
+          "STRING": 611
+        },
+        "interned_strings": 96
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-notification_policy/notification_policy.xml.abx2xml.xml",
+        "xml_sha256": "4fda7915106a493eb27dd816da438378c8c430acd1a4460449e66fd8908699a2",
+        "elements": 389,
+        "attributes": 3156,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-overlays",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/overlays.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-overlays/overlays.xml",
+        "sha256": "49029f4da30da0c4aab19ee6f407a053127c60f431af91f883aa388728727603",
+        "size": 20366
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/overlays.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 985,
+          "END_DOCUMENT": 1,
+          "END_TAG": 108,
+          "START_DOCUMENT": 1,
+          "START_TAG": 108
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 244,
+          "BOOLEAN_TRUE": 77,
+          "INT": 322,
+          "STRING": 342
+        },
+        "interned_strings": 15
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-overlays/overlays.xml.abx2xml.xml",
+        "xml_sha256": "385077e137792699033dc5d890429ca4ab17c2b891b8ec262b4d1f8b29d9995f",
+        "elements": 108,
+        "attributes": 985,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-packages",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/packages.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-packages/packages.xml",
+        "sha256": "d70919189e25d6aec6ceb46bba10932f879d80e9b367469a7cc9e5418531ed56",
+        "size": 438617
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/packages.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 14165,
+          "END_DOCUMENT": 1,
+          "END_TAG": 4586,
+          "START_DOCUMENT": 1,
+          "START_TAG": 4586
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 476,
+          "BOOLEAN_TRUE": 295,
+          "BYTES_BASE64": 67,
+          "BYTES_HEX": 70,
+          "FLOAT": 268,
+          "INT": 5302,
+          "LONG": 731,
+          "LONG_HEX": 804,
+          "STRING": 6152
+        },
+        "interned_strings": 68
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-packages/packages.xml.abx2xml.xml",
+        "xml_sha256": "e0285ae9fee0e62cdfdcef0fad1051c170542756ac01d925560b35b5ca5e527e",
+        "elements": 4586,
+        "attributes": 14165,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:bytes_base64",
+        "type:bytes_hex",
+        "type:float",
+        "type:int",
+        "type:long",
+        "type:long_hex",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-power-stats-9223372036854775807.pss",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/power-stats/9223372036854775807.pss",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-power-stats-9223372036854775807.pss/9223372036854775807.pss",
+        "sha256": "b4f7e1580922028fd52d582d1bdb4d08adcae4ad92c954b7b167eb24a6a36b41",
+        "size": 1407
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/power-stats/9223372036854775807.pss",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 89,
+          "END_DOCUMENT": 1,
+          "END_TAG": 28,
+          "START_DOCUMENT": 1,
+          "START_TAG": 28
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 3,
+          "DOUBLE": 14,
+          "INT": 52,
+          "LONG": 18,
+          "STRING": 2
+        },
+        "interned_strings": 31
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-power-stats-9223372036854775807.pss/9223372036854775807.pss.abx2xml.xml",
+        "xml_sha256": "9c7926375b08114dc7ddf5676ec4bee44e6232d72096505dfacdf4b82eb9020f",
+        "elements": 28,
+        "attributes": 89,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:double",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-sensor_privacy",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/sensor_privacy.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-sensor_privacy/sensor_privacy.xml",
+        "sha256": "7cf1f46ece61d9275694778a2d4f600fb21203971c01d8d5533a9625d4067df5",
+        "size": 44
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/sensor_privacy.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1
+        },
+        "interned_strings": 2
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-sensor_privacy/sensor_privacy.xml.abx2xml.xml",
+        "xml_sha256": "49b6e2c5b06c57b51d879d8e496f5737955c3afbc2fa86022ba8d9f3a94d52ea",
+        "elements": 1,
+        "attributes": 1,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false"
+      ]
+    },
+    {
+      "id": "emu-api37-system-sensor_privacy_impl",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/sensor_privacy_impl.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-sensor_privacy_impl/sensor_privacy_impl.xml",
+        "sha256": "5ab58a6c04dcd1137c802f2d3151f00106de89ec731e6138cb8aec22068c6efa",
+        "size": 72
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/sensor_privacy_impl.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 2,
+          "END_DOCUMENT": 1,
+          "END_TAG": 1,
+          "START_DOCUMENT": 1,
+          "START_TAG": 1
+        },
+        "attribute_types": {
+          "INT": 2
+        },
+        "interned_strings": 3
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-sensor_privacy_impl/sensor_privacy_impl.xml.abx2xml.xml",
+        "xml_sha256": "79e74674c7adddee910156022bc7b94047b39497026c501cc38efaf2df14cb4c",
+        "elements": 1,
+        "attributes": 2,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int"
+      ]
+    },
+    {
+      "id": "emu-api37-system-shortcut_service",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/shortcut_service.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-shortcut_service/shortcut_service.xml",
+        "sha256": "5af85efbbb6689b4dcac2e46cd13b8aaf7e8e18781ef3644f05a49ffe7aede49",
+        "size": 66
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/shortcut_service.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "STRING": 1
+        },
+        "interned_strings": 3
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-shortcut_service/shortcut_service.xml.abx2xml.xml",
+        "xml_sha256": "82991f4200ee1a71f05c816aca1cb295c98ed524fc4c76060f36155aedaae6c7",
+        "elements": 2,
+        "attributes": 1,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-supervision_settings",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/supervision_settings.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-supervision_settings/supervision_settings.xml",
+        "sha256": "ba8b18a48114dfe161216bbf565b62b83f5bd738885481c91eb78f3214fd2641",
+        "size": 256
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/supervision_settings.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 8,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 3,
+          "BOOLEAN_TRUE": 1,
+          "INT": 3,
+          "STRING": 1
+        },
+        "interned_strings": 10
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-supervision_settings/supervision_settings.xml.abx2xml.xml",
+        "xml_sha256": "b804aa1f1d49f76f9854dde21bc5233bede6d81144171b477638b90095296dfc",
+        "elements": 2,
+        "attributes": 8,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0/0.xml",
+        "sha256": "c8caa31773cfa2f09436986c90dd2026f346885fe93767a05eccd5285828ecbd",
+        "size": 588
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 14,
+          "END_DOCUMENT": 1,
+          "END_TAG": 8,
+          "START_DOCUMENT": 1,
+          "START_TAG": 8,
+          "TEXT": 1
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 5,
+          "INT": 4,
+          "LONG": 3,
+          "STRING": 2
+        },
+        "text_types": {
+          "TEXT:STRING": 1
+        },
+        "interned_strings": 21
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0/0.xml.abx2xml.xml",
+        "xml_sha256": "e1c0b7b6450820d0a598cd9d2291378b9354492cc3047cd92ad5333f7a0dcb3a",
+        "elements": 8,
+        "attributes": 14,
+        "text_nodes": 1,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-package-restrictions",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/package-restrictions.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-package-restrictions/package-restrictions.xml",
+        "sha256": "f824b080a1c6c2cc458cab37226f30522af2b3671d158abda4cc9e50f60188a6",
+        "size": 51901
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/package-restrictions.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1596,
+          "END_DOCUMENT": 1,
+          "END_TAG": 737,
+          "START_DOCUMENT": 1,
+          "START_TAG": 737
+        },
+        "attribute_types": {
+          "BOOLEAN_FALSE": 1,
+          "BOOLEAN_TRUE": 23,
+          "INT": 21,
+          "INT_HEX": 10,
+          "LONG": 526,
+          "LONG_HEX": 318,
+          "STRING": 697
+        },
+        "interned_strings": 25
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-package-restrictions/package-restrictions.xml.abx2xml.xml",
+        "xml_sha256": "ddac5917ceb402a80f9f8bd17411774e8c29495ef697b5e150c95f7718c4bfeb",
+        "elements": 737,
+        "attributes": 1596,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_false",
+        "type:boolean_true",
+        "type:int",
+        "type:int_hex",
+        "type:long",
+        "type:long_hex",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-registered_services-android.accounts.accountauthenticator",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/registered_services/android.accounts.AccountAuthenticator.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-registered_services-android.accounts.accountauthenticator/android.accounts.AccountAuthenticator.xml",
+        "sha256": "0639a29990adeb2fcdd41dd843899707a631b448b5c490914c7bf16b2bb5bf28",
+        "size": 212
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/registered_services/android.accounts.AccountAuthenticator.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 8,
+          "END_DOCUMENT": 1,
+          "END_TAG": 5,
+          "START_DOCUMENT": 1,
+          "START_TAG": 5
+        },
+        "attribute_types": {
+          "INT": 4,
+          "STRING": 4
+        },
+        "interned_strings": 4
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-registered_services-android.accounts.accountauthenticator/android.accounts.AccountAuthenticator.xml.abx2xml.xml",
+        "xml_sha256": "13477d1d57e11042802e2c0bafea8b76438a4f2428adcd578ce0c65d12101c4a",
+        "elements": 5,
+        "attributes": 8,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-registered_services-android.content.syncadapter",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/registered_services/android.content.SyncAdapter.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-registered_services-android.content.syncadapter/android.content.SyncAdapter.xml",
+        "sha256": "45b8997ce426651e34dc99d9fa79e8591cfd51c146822ebd17ca724f754f6d03",
+        "size": 1095
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/registered_services/android.content.SyncAdapter.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 48,
+          "END_DOCUMENT": 1,
+          "END_TAG": 17,
+          "START_DOCUMENT": 1,
+          "START_TAG": 17
+        },
+        "attribute_types": {
+          "INT": 16,
+          "STRING": 32
+        },
+        "interned_strings": 5
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-registered_services-android.content.syncadapter/android.content.SyncAdapter.xml.abx2xml.xml",
+        "xml_sha256": "388b207deb8eeb54bd60df1f3afdf3a061a15190bf4db398fb2b7fee2df86c22",
+        "elements": 17,
+        "attributes": 48,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_global",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_global.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_global/settings_global.xml",
+        "sha256": "7426b14811e8d81133e2b4535497caf42ada069f853968969a101d8632102962",
+        "size": 17763
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_global.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1038,
+          "END_DOCUMENT": 1,
+          "END_TAG": 191,
+          "START_DOCUMENT": 1,
+          "START_TAG": 191
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 156,
+          "INT": 1,
+          "LONG": 189,
+          "STRING": 692
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_global/settings_global.xml.abx2xml.xml",
+        "xml_sha256": "368dc1b673d4d064c0a27f9a58d7e2244932cc89aade5991003b0b9e0032f5c2",
+        "elements": 191,
+        "attributes": 1038,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_global-fallback",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_global.xml.fallback",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_global-fallback/settings_global.xml.fallback",
+        "sha256": "046d2061f59224898391bb5a0d39c8740835fab880721d514cb7b8cc74e53209",
+        "size": 9983
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_global.xml.fallback",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 748,
+          "END_DOCUMENT": 1,
+          "END_TAG": 126,
+          "START_DOCUMENT": 1,
+          "START_TAG": 126
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 129,
+          "INT": 1,
+          "LONG": 124,
+          "STRING": 494
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_global-fallback/settings_global.xml.fallback.abx2xml.xml",
+        "xml_sha256": "f8378692e4e03cbefde327d9576e425fb8f4aafe46b19af89eb3f776e5b069b7",
+        "elements": 126,
+        "attributes": 748,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_secure",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_secure.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_secure/settings_secure.xml",
+        "sha256": "b6ca8d736b78bf27f7b7bedd0ba3c0ea8074a2a60964b1152855d24c664cbff1",
+        "size": 17141
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_secure.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 752,
+          "END_DOCUMENT": 1,
+          "END_TAG": 132,
+          "START_DOCUMENT": 1,
+          "START_TAG": 132
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 136,
+          "INT": 1,
+          "LONG": 130,
+          "STRING": 485
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_secure/settings_secure.xml.abx2xml.xml",
+        "xml_sha256": "73e273e9ae4dd65ffbb83991d2df072bfa2c6990447d8853b3e7d251f56f4c2c",
+        "elements": 132,
+        "attributes": 752,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_secure-fallback",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_secure.xml.fallback",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_secure-fallback/settings_secure.xml.fallback",
+        "sha256": "128715b4fc6d7972e0efc73bc61a6e3033d9bfc389c549126fb4af86ad522aac",
+        "size": 7645
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_secure.xml.fallback",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 466,
+          "END_DOCUMENT": 1,
+          "END_TAG": 80,
+          "START_DOCUMENT": 1,
+          "START_TAG": 80
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 79,
+          "INT": 1,
+          "LONG": 78,
+          "STRING": 308
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_secure-fallback/settings_secure.xml.fallback.abx2xml.xml",
+        "xml_sha256": "8315571f8fe115f601d7f3322cd59a824a42424c229b18f8fbdbb2b8e5b9224c",
+        "elements": 80,
+        "attributes": 466,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_system",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_system.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_system/settings_system.xml",
+        "sha256": "18ce68eb975b546c2ff10d230e4c6ad1a0d04c41d246ad1d72006e06e290c217",
+        "size": 2985
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_system.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 213,
+          "END_DOCUMENT": 1,
+          "END_TAG": 39,
+          "START_DOCUMENT": 1,
+          "START_TAG": 39
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 33,
+          "INT": 1,
+          "LONG": 37,
+          "STRING": 142
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_system/settings_system.xml.abx2xml.xml",
+        "xml_sha256": "28e28b98e62247f557d531295f03f1b665a8b37c74b121c41cf22ce532e33576",
+        "elements": 39,
+        "attributes": 213,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-settings_system-fallback",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/settings_system.xml.fallback",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-settings_system-fallback/settings_system.xml.fallback",
+        "sha256": "3c16cf344c58fff0dbba0dad381b33bfbcb9f2f6d4450acedf76d01ea98d8c44",
+        "size": 2266
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/settings_system.xml.fallback",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 188,
+          "END_DOCUMENT": 1,
+          "END_TAG": 33,
+          "START_DOCUMENT": 1,
+          "START_TAG": 33
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 32,
+          "INT": 1,
+          "LONG": 31,
+          "STRING": 124
+        },
+        "interned_strings": 11
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-settings_system-fallback/settings_system.xml.fallback.abx2xml.xml",
+        "xml_sha256": "af45981c9624ab887472dcd1abef5b0dba83fb04c1fbc451c3e3b713b9227b52",
+        "elements": 33,
+        "attributes": 188,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 2,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:boolean_true",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-0-wallpaper_info",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/0/wallpaper_info.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-0-wallpaper_info/wallpaper_info.xml",
+        "sha256": "6095d232eded893038bf129f1d40317533f11cf516237638480a8510c1829da5",
+        "size": 7742
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/0/wallpaper_info.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 286,
+          "END_DOCUMENT": 1,
+          "END_TAG": 4,
+          "START_DOCUMENT": 1,
+          "START_TAG": 4
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 1,
+          "FLOAT": 3,
+          "INT": 279,
+          "STRING": 3
+        },
+        "interned_strings": 288
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-0-wallpaper_info/wallpaper_info.xml.abx2xml.xml",
+        "xml_sha256": "fa5970084500d58f57f7321afc97f41f31202335cb74207315ad7c4a4c49ea93",
+        "elements": 4,
+        "attributes": 286,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_true",
+        "type:float",
+        "type:int",
+        "type:string"
+      ]
+    },
+    {
+      "id": "emu-api37-system-users-userlist",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/users/userlist.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-users-userlist/userlist.xml",
+        "sha256": "73edc2f3712581c2910c7f2ed483fe50878bc2fa1a6768fa24c4878e9740fd0e",
+        "size": 113
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/users/userlist.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 4,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "INT": 4
+        },
+        "interned_strings": 6
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-users-userlist/userlist.xml.abx2xml.xml",
+        "xml_sha256": "3519faf45115a96763b9e23f06d0ea58b1ecc37cdd803265d8f403dc99b484c8",
+        "elements": 2,
+        "attributes": 4,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:int"
+      ]
+    },
+    {
+      "id": "emu-api37-system-voice_interaction_manager_settings",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/voice_interaction_manager_settings.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-voice_interaction_manager_settings/voice_interaction_manager_settings.xml",
+        "sha256": "e09fdc09ff51afa785e8f59e2cc05dfa1f9c2e8c7ba44f5195e03dcf88d347aa",
+        "size": 95
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/voice_interaction_manager_settings.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1,
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2
+        },
+        "attribute_types": {
+          "BOOLEAN_TRUE": 1
+        },
+        "interned_strings": 3
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-voice_interaction_manager_settings/voice_interaction_manager_settings.xml.abx2xml.xml",
+        "xml_sha256": "b2c9ab4275e240457a08ee39c6967e9eec8f233c614786695f672b18f818b4c9",
+        "elements": 2,
+        "attributes": 1,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic",
+        "type:boolean_true"
+      ]
+    },
+    {
+      "id": "emu-api37-system-watchlist_settings",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system/watchlist_settings.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system-watchlist_settings/watchlist_settings.xml",
+        "sha256": "52bb6c56af3f6191641fb3c9ad600d1e736621f0dba571a23aa2a317085e9a73",
+        "size": 157
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system/watchlist_settings.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "END_DOCUMENT": 1,
+          "END_TAG": 2,
+          "START_DOCUMENT": 1,
+          "START_TAG": 2,
+          "TEXT": 1
+        },
+        "attribute_types": {},
+        "text_types": {
+          "TEXT:STRING": 1
+        },
+        "interned_strings": 2
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system-watchlist_settings/watchlist_settings.xml.abx2xml.xml",
+        "xml_sha256": "a145b19177be5616bd5add8b46cc6022b9e0f66f176d091322be9a9fb20eab16",
+        "elements": 2,
+        "attributes": 0,
+        "text_nodes": 1,
+        "comments": 0,
+        "top_level_elements": 1,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "synthetic"
+      ]
+    },
+    {
+      "id": "emu-api37-system_de-0-apprestriction-settings",
+      "redistributable": true,
+      "artifact": "C:/Program Files/Git/data/system_de/0/apprestriction/settings.xml",
+      "android_version": "17 (API 37)",
+      "file": {
+        "path": "files/redist/emu-api37-system_de-0-apprestriction-settings/settings.xml",
+        "sha256": "9a46aa4f8289aaa4bbd174f61fad5e5d450239937b3be5d65480eedce4a28dd4",
+        "size": 24336
+      },
+      "source": {
+        "name": "synthetic (fresh throwaway Android emulator, no account, no user data)",
+        "licence": "CC0-1.0",
+        "image_name": "system-images;android-37.0;google_apis;x86_64 (CE2A.260420.051.A3)",
+        "path_in_image": "C:/Program Files/Git/data/system_de/0/apprestriction/settings.xml",
+        "retrieved": "2026-11-28"
+      },
+      "header": {
+        "magic_ok": true,
+        "protocol_version": 0
+      },
+      "scan": {
+        "magic_ok": true,
+        "tokens": {
+          "ATTRIBUTE": 1673,
+          "END_DOCUMENT": 1,
+          "END_TAG": 239,
+          "START_DOCUMENT": 1,
+          "START_TAG": 239
+        },
+        "attribute_types": {
+          "INT": 717,
+          "LONG": 717,
+          "STRING": 239
+        },
+        "interned_strings": 8
+      },
+      "reference": {
+        "tool": "abx2xml (Android 17 / API 37 google_apis emulator, build CE2A.260420.051.A3)",
+        "xml_path": "files/redist/emu-api37-system_de-0-apprestriction-settings/settings.xml.abx2xml.xml",
+        "xml_sha256": "8cfd63b0807eee6778ddb455b973e91e21da29265de1423c0b46d586bc590019",
+        "elements": 239,
+        "attributes": 1673,
+        "text_nodes": 0,
+        "comments": 0,
+        "top_level_elements": 239,
+        "scan_agrees": true
+      },
+      "tags": [
+        "emulator",
+        "multiple-top-level-elements",
+        "synthetic",
+        "type:int",
+        "type:long",
+        "type:string"
+      ]
+    }
+  ]
+}
