@@ -1,0 +1,12 @@
+# ABX corpus: same rules as ese/.
+#   files/redist/<id>/   committed  (synthetic or explicitly redistributable, small)
+#   files/local/<id>/    ignored    (unclear provenance / non-redistributable)
+#   images/              ignored    (raw downloads, device images)
+#   work/                ignored    (throwaway AVD, adb pulls, scratch)
+
+/files/local/
+/images/
+/work/
+
+__pycache__/
+*.pyc

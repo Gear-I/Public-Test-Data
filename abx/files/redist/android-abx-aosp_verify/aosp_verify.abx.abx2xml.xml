@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<root str="hello" bh="deadbeef" bb="AQID" i="-42" ih="-35014542" l="-123456789012" lh="-2152411035014542" f="3.5" d="2.71828" bt="true" bf="false">hello world<![CDATA[raw <not-a-tag>]]><!--a comment--><?pi target data?>&amp;<!DOCTYPEsome-decl>   <root /></root>

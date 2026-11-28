@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<settings version="236">
+  <setting id="21" name="lock_screen_show_notifications" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="43" name="aware_lock_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="30" name="unknown_sources_default_reversed" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="73" name="assist_structure_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="113" name="low_power_warning_acknowledged" value="1" package="com.android.systemui" defaultValue="1" defaultSysSet="true" />
+  <setting id="132" name="backup_manager_constants" value="key_value_backup_interval_milliseconds=43200000" package="com.google.android.gms" />
+  <setting id="18" name="immersive_mode_confirmations" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="85" name="accessibility_shortcut_target_service" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="144" name="autofill_user_data_max_category_count" value="20" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="83" name="stylus_handwriting_enabled" value="0" package="com.google.android.googlesdksetup" defaultValue="0" defaultSysSet="true" />
+  <setting id="46" name="accessibility_magnification_capability" value="3" package="android" defaultValue="3" defaultSysSet="true" />
+  <setting id="39" name="location_mode" value="3" package="android" defaultValue="3" defaultSysSet="true" />
+  <setting id="99" name="default_input_method" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="145" name="config_update_certificate" value="MIID4TCCAsmgAwIBAgIJAMsyDT+FwMuvMA0GCSqGSIb3DQEBBQUAMIGGMQswCQYDVQQGEwJVUzETMBEGA1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzETMBEGA1UECgwKR29vZ2xlIEluYzEQMA4GA1UECwwHQW5kcm9pZDEjMCEGCSqGSIb3DQEJARYUc2VjdXJpdHlAYW5kcm9pZC5jb20wHhcNMTIwOTEwMjA0NDQxWhcNMTIxMDEwMjA0NDQxWjCBhjELMAkGA1UEBhMCVVMxEzARBgNVBAgMCkNhbGlmb3JuaWExFjAUBgNVBAcMDU1vdW50YWluIFZpZXcxEzARBgNVBAoMCkdvb2dsZSBJbmMxEDAOBgNVBAsMB0FuZHJvaWQxIzAhBgkqhkiG9w0BCQEWFHNlY3VyaXR5QGFuZHJvaWQuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwuFNNPal1QpUSH8MU5T+BSSbCv/jTU8pbRKwYfq4ZmsjG1BxX8GJS/itdHr5IgG5YGSRpB9JkWJTAne54Qv2xX3ck8yMySjOKbsCuF3Qnrv1HiM1w0PmMvPC5GvDJz9alrrsq6uj40Hd5ina8pTKieYO1PNIf1MByBnrq/615cPOwb4UAYUwx4ChFG8aUNoChgYk0Ain7YoX4Pw7/tXIiVArsPWRbtzXVaMNWONRUM3SGVT5NO67LEEk0vIkDVjmGnJaDkkF+yqAr24ekl2qdMQb9cEnc1wNCMtVdyxUelZoVxFnot3m4ZhYIPzGI2E88TJ6c30Qs1ocHuPXW8KfGQIDAQABo1AwTjAdBgNVHQ4EFgQUXlT7Zj4V/hHVbyL54kmRYizK/powHwYDVR0jBBgwFoAUXlT7Zj4V/hHVbyL54kmRYizK/powDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOCAQEAE5D6pMFMJMwVTtrzZXExgn6r2q7LugmdIpaoFjiU/Iv/bk3VvhDU5jjE54G/fqi/g415yowkFQ02/ZkrTm/q3anvWsppN3NEns2YDi4moEhwLZcCVBzhjkppHGgkLHadzlJZdUFLnzZbDuiZrDNPEkjldVejF1qGt6LbW6d8xNmscerUdKJSUqryOi3U8SXjlTWu5d/hmajQLEe7VJ3y8q5rEsCfsb15EyYxNLfTZuf4PXVU/+kSciTyJxkPZAaz2J1zXQegzC+k3gzNnovlHYlDc5EaVnprsBgOCkaWQfjr6/5YyJysM96WMjndIjyFZSHnj9yF4j7JDwB9qEfxvA==" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="70" name="disable_adaptive_auth_limit_lock" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="57" name="lock_screen_show_only_unseen_notifications" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="23" name="sleep_timeout" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="124" name="is_wallet_service_available" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="176" name="barrel_forcibly_disabled" value="0" package="com.google.android.settings.intelligence" preserve_in_restore="true" />
+  <setting id="81" name="location_providers_allowed" value="gps" package="com.google.android.googlesdksetup" defaultValue="gps" defaultSysSet="true" />
+  <setting id="119" name="accessibility_hct_rect_prompt_status" value="2" package="com.android.settings" defaultValue="2" defaultSysSet="true" />
+  <setting id="22" name="lock_screen_allow_private_notifications" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="25" name="double_tap_to_wake" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="9" name="speak_password" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="20" name="wake_gesture_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="13" name="screensaver_activate_on_sleep" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="33" name="volume_hush_gesture" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="64" name="adaptive_sleep" package="android" preserve_in_restore="true" />
+  <setting id="1" name="backup_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="110" name="dark_theme_custom_end_time" value="21600000000" package="android" defaultValue="21600000000" defaultSysSet="true" />
+  <setting id="76" name="read_screen_context_request_denied_count" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="53" name="lockscreen_show_wallet" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="58" name="credential_service_primary" value="com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService" package="android" defaultValue="com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService" defaultSysSet="true" />
+  <setting id="171" name="com.google.android.gms.tapandpay.tokenization.CACHED_BACKUP_STATUS" value="1" package="com.google.android.gms" />
+  <setting id="69" name="known_trust_agents_initialized" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="84" name="user_setup_complete" value="1" package="com.google.android.googlesdksetup" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="59" name="double_tap_to_sleep" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="96" name="default_device_input_method" package="android" preserve_in_restore="true" />
+  <setting id="47" name="swipe_bottom_to_notification_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="130" name="ui_night_mode_custom_type" value="-1" package="android" defaultValue="-1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="151" name="facelock_liveliness_recognition_threshold" value="2.2" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="56" name="status_bar_show_vibrate_icon" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="35" name="manual_ringer_toggle_count" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="147" name="autofill_service_search_uri" value="https://play.google.com/store/apps/collection/promotion_30029f7_autofillservices_apps" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="40" name="aware_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="87" name="trust_agents_initialized" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="48" name="one_handed_mode_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="134" name="nearby_sharing_component" value="com.google.android.gms/com.google.android.gms.nearby.sharing.main.MainActivity" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="10" name="lockscreen.disabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="169" name="active_unlock_provider" package="com.google.android.gms" />
+  <setting id="38" name="charging_vibration_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="150" name="serial_blacklist" value="" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="101" name="selected_spell_checker_subtype" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="7" name="long_press_timeout" value="400" package="android" defaultValue="400" defaultSysSet="true" />
+  <setting id="77" name="sysui_tuner_version" value="4" package="com.android.systemui" defaultValue="4" defaultSysSet="true" />
+  <setting id="109" name="dark_theme_custom_start_time" value="79200000000" package="android" defaultValue="79200000000" defaultSysSet="true" />
+  <setting id="163" name="send_action_app_error" value="1" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="170" name="active_unlock_target" package="com.google.android.gms" />
+  <setting id="63" name="zen_duration" package="android" />
+  <setting id="72" name="voice_recognition_service" value="com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService" package="android" defaultValue="com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService" defaultSysSet="true" />
+  <setting id="45" name="power_menu_locked_show_content" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="74" name="assist_screenshot_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="32" name="notification_badging" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="71" name="voice_interaction_service" value="com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService" package="android" defaultValue="com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService" defaultSysSet="true" />
+  <setting id="16" name="accessibility_display_magnification_scale" value="2.0" package="android" defaultValue="2.0" defaultSysSet="true" />
+  <setting id="37" name="charging_sounds_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="127" name="qs_auto_tiles" value="cell,custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService),wallet,cast" package="com.android.systemui" defaultValue="cell,custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService),wallet,cast" defaultSysSet="true" />
+  <setting id="34" name="hush_gesture_used" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="12" name="screensaver_activate_on_dock" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="2" name="backup_transport" value="com.google.android.gms/.backup.BackupTransportService" package="android" defaultValue="com.google.android.gms/.backup.BackupTransportService" defaultSysSet="true" />
+  <setting id="125" name="flashlight_available" value="1" package="com.android.systemui" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="152" name="autofill_field_classification" value="1" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="157" name="lockscreen.options" value="enable_facelock" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="122" name="input_methods_subtype_history" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1891618174" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1891618174" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="0" name="mock_location" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="114" name="systemui.google.opa_enabled" value="1" package="com.android.systemui" defaultValue="1" defaultSysSet="true" />
+  <setting id="31" name="autofill_service" value="com.google.android.gms/.autofill.service.AutofillService" package="android" defaultValue="com.google.android.gms/.autofill.service.AutofillService" defaultSysSet="true" />
+  <setting id="28" name="sync_parent_sounds" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="111" name="wind_down_first_time_setup" value="1" package="com.google.android.apps.wellbeing" />
+  <setting id="11" name="screensaver_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="80" name="snoozed_schedule_condition_provider" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="3" name="mount_play_not_snd" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="65" name="notification_bubbles" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="6" name="mount_ums_notify_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="42" name="silence_gesture" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="51" name="one_handed_mode_activated" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="146" name="print_service_search_uri" value="https://play.google.com/store/apps/collection/promotion_3000abc_print_services" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="105" name="lock_screen_show_qr_code_scanner" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="95" name="default_voice_input_method" value="com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService" package="android" defaultValue="com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService" defaultSysSet="true" />
+  <setting id="24" name="android_id" value="58f15623dab4d37d" package="android" defaultValue="58f15623dab4d37d" defaultSysSet="true" />
+  <setting id="8" name="touch_exploration_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="177" name="charge_optimization_mode" value="0" package="com.google.android.settings.intelligence" preserve_in_restore="true" />
+  <setting id="166" name="facelock_max_center_movement" value="10.0" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="128" name="sysui_qs_tiles" value="wifi,bt,cell,custom(com.google.android.gms/.nearby.sharing.SharingTileService),dnd,wallet,airplane,rotation,flashlight,battery,alarm,controls,cast,screenrecord,custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService)" package="com.android.systemui" defaultValue="wifi,bt,cell,custom(com.google.android.gms/.nearby.sharing.SharingTileService),dnd,wallet,airplane,rotation,flashlight,battery,alarm,controls,cast,screenrecord,custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService)" defaultSysSet="true" />
+  <setting id="126" name="flashlight_enabled" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="67" name="enabled_notification_listeners" value="com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener" package="android" defaultValue="com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener" defaultSysSet="true" />
+  <setting id="148" name="facelock_detection_threshold" value="0.0" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="178" name="incompatible_charger_warning_disabled" value="0" package="com.google.android.settings.intelligence" preserve_in_restore="true" />
+  <setting id="115" name="navigation_mode" value="2" package="com.android.systemui" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="167" name="odi_captions_volume_ui_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="49" name="accessibility_button_mode" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="129" name="ui_night_mode" value="1" package="android" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="123" name="selected_input_method_subtype" value="1594443099" package="android" defaultValue="1594443099" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="168" name="now_playing_enabled" value="0" package="com.google.android.as" />
+  <setting id="41" name="skip_gesture" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="149" name="pubkey_blacklist" value="410f36363258f30b347d12ce4863e433437806a8,c4f9663716cd5e71d6950b5f33ce041c95b435d1,e23b8d105f87710a68d9248050ebefc627be4ca6,7b2e16bc39bcd72b456e9f055d1de615b74945db,e8f91200c65cee16e039b9f883841661635f81c5,0129bcd5b448ae8d2496d1c3e19723919088e152,d33c5b41e45cc4b3be9ad6952c4ecc2528032981,e12d89f56d2276f830e6ceafa66c725c0b41a932,d9f5c6ce57ffaa39cc7ed172bd53e0d307834bd1,3ecf4bbbe46096d514bb539bb913d77aa4ef31bf,685eec0a39f668ae8fd8964f987476b4504fd2be,0e502d4dd1e160368a31f06a810431ba6f72c041,93d1532229cc2abd21dff597ee320fe4246f3d0c,f57179faea10c5438cb0c6e1cc277b6e0db2ff54,077ac7de8da558643a06c5369e554faeb3dfa166,e58e315baaeeaac6e72ec9573670ca2f254ec347,384d0c1dc477a7b3f86786d018519f589f1e9e25,c1f9f2894f2e8521507c089f362d5cd9feff7e21,11f75f354126c2c849f53f29cf929604233cf869,e0e90e95afab970b897bfb503f72cb4c06cfb4f3,7923d58d0fe03ce6abadae271a6d94f414d1a873,63eeebbaed8e3592d2c87d40eb320edf75ea6494,c680d2f20aa19fc39379296fa5010dc39f8d0709,b1a1d1dd01491b94c2a71e60033f6d5fe9d72fdf,3145de03c55164ac86342b924f45862b5f645969,ea337b1e0176d3e21e1296fb988239371312536b,61d55d09fba074c672c09461b89dddd079ee4abf,385698c49f182af28d29231fabb11f76bf32675c,21ba2f50e6811f19f00918e31e449c50683bee2e,0f73b7ce46fb89054b0297759597581fbb2259f5,bab743e0edc71e728a31adda657bb94cca63ee07,c32ee6fd16603bf5d05ffb851d4146ce16319d6e,676ec45fe449598db81963111663397d2998192d,92e9fd6928134602da4f90cca96b2a6c9d706726,bd0f5ffb8a8cebe29a69c5b579e77d3d59d1398a,eda0b6125a18bd6f7ebde156f4d1f0a1d957c432,f401d17d21b4de0cf02964c29e7fb1916519d63f,f2a6f1b7ca790cde80d32c4490ddf1942be8a26e,8db3ebad16a8fae93e5ee85a6d5a5da318b7ccb6,50fd8502313e1abf1721ff32d3197a19a16d37d6" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="5" name="mount_ums_prompt" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="55" name="credential_service" value="com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService" package="android" defaultValue="com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService" defaultSysSet="true" />
+  <setting id="100" name="selected_spell_checker" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.spellcheck.AndroidSpellCheckerService" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.spellcheck.AndroidSpellCheckerService" defaultSysSet="true" />
+  <setting id="79" name="assistant" value="com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService" package="android" defaultValue="com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService" defaultSysSet="true" />
+  <setting id="159" name="ssl_session_cache" value="file" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="14" name="screensaver_default_component" value="com.google.android.deskclock/com.android.deskclock.Screensaver" package="android" defaultValue="com.google.android.deskclock/com.android.deskclock.Screensaver" defaultSysSet="true" />
+  <setting id="4" name="mount_ums_autostart" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="68" name="xdev-ai-agent-missing-session" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="82" name="install_non_market_apps" value="1" package="com.google.android.googlesdksetup" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="112" name="suppress_auto_battery_saver_suggestion" value="1" package="com.android.systemui" defaultValue="1" defaultSysSet="true" />
+  <setting id="88" name="bluetooth_address" value="01:00:00:BB:BB:BB" package="android" defaultValue="01:00:00:BB:BB:BB" defaultSysSet="true" />
+  <setting id="26" name="show_ime_with_hard_keyboard" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="78" name="accessibility_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="102" name="face_unlock_re_enroll" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" />
+  <setting id="52" name="lockscreen_show_controls" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="75" name="nas_settings_updated" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="27" name="multi_press_timeout" value="300" package="android" defaultValue="300" defaultSysSet="true" />
+  <setting id="15" name="accessibility_display_magnification_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="66" name="dnd_settings_migrated" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="174" name="adaptive_charging_visible" value="1" package="com.google.android.settings.intelligence" preserve_in_restore="true" />
+  <setting id="165" name="dropbox:data_app_anr" value="disabled" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="161" name="dropbox:data_app_wtf" value="disabled" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="155" name="dropbox:data_app_crash" value="disabled" package="com.google.android.gms" preserve_in_restore="true" />
+  <setting id="121" name="enabled_input_methods" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1594443099:com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1594443099:com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService" defaultSysSet="true" preserve_in_restore="true" />
+</settings>
+<namespaceHashes />

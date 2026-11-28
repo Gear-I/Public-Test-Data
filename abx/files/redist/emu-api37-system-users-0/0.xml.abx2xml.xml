@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<user id="0" serialNumber="0" flags="19475" type="android.os.usertype.full.SYSTEM" created="0" lastLoggedIn="1795902344910" lastLoggedInFingerprint="54024a46c4e88e86af50836b9e36b44f9ce9811b" lastEnteredForeground="1795902041038" profileBadge="0">
+  <restrictions />
+  <device_policy_global_restrictions />
+  <guestRestrictions>
+    <restrictions no_sms="true" no_config_wifi_shared="true" no_install_unknown_sources="true" no_config_credentials="true" no_outgoing_calls="true" />
+  </guestRestrictions>
+  <device_policy_local_restrictions />
+  <userProperties />
+  <ignorePrepareStorageErrors>false</ignorePrepareStorageErrors>
+</user>

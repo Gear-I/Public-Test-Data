@@ -1,0 +1,3 @@
+# Corpus files are hashed in manifest.json: keep their bytes exactly as they are.
+files/** -text -diff
+*.sh text eol=lf

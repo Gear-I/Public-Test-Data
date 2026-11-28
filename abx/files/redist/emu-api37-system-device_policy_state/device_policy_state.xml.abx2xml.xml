@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<local-policy-entry user-id="0">
+  <policy-key-entry policy-identifier="userRestriction_no_factory_reset" />
+  <policy-state-entry />
+</local-policy-entry>
+<global-policy-entry>
+  <policy-key-entry policy-identifier="userRestriction_no_factory_reset" />
+  <policy-state-entry />
+</global-policy-entry>
+<max-policy-size-limit size="-1" />
