@@ -113,7 +113,7 @@ def find_sidecars(db: Path) -> list[Path]:
 # --------------------------------------------------------------------- manifest
 def load_manifest(path: Path) -> dict[str, Any]:
     if not path.exists():
-        return {"$schema": "./manifest.schema.json", "manifest_version": 1, "databases": []}
+        return {"$schema": "./manifest.schema.json", "manifest_version": 1, "files": []}
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     if data.get("manifest_version") != 1:
@@ -122,7 +122,7 @@ def load_manifest(path: Path) -> dict[str, Any]:
 
 
 def save_manifest(path: Path, data: dict[str, Any]) -> None:
-    data["databases"].sort(key=lambda e: e["id"])
+    data["files"].sort(key=lambda e: e["id"])
     fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=".manifest.", suffix=".tmp")
     with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
@@ -148,7 +148,7 @@ def cmd_add(args: argparse.Namespace) -> int:
 
     manifest_path = Path(args.manifest)
     data = load_manifest(manifest_path)
-    existing = next((e for e in data["databases"] if e["id"] == args.id), None)
+    existing = next((e for e in data["files"] if e["id"] == args.id), None)
     if existing is None and (args.artifact_type is None or args.source_name is None
                              or args.licence is None or args.redistributable is None):
         raise SystemExit("error: a new entry needs --artifact-type, --source-name, --licence "
@@ -243,9 +243,9 @@ def cmd_add(args: argparse.Namespace) -> int:
         entry["notes"] = args.notes
 
     if existing:
-        data["databases"][data["databases"].index(existing)] = entry
+        data["files"][data["files"].index(existing)] = entry
     else:
-        data["databases"].append(entry)
+        data["files"].append(entry)
     save_manifest(manifest_path, data)
     print(f"{'updated' if existing else 'added'} {args.id}: {db_rel} sha256={sha} "
           f"page={header['page_size']} state={header['db_state_name']} "
@@ -267,7 +267,7 @@ def _hash_raw(path: Path) -> tuple[str, int]:
 def cmd_verify(args: argparse.Namespace) -> int:
     data = load_manifest(Path(args.manifest))
     bad = 0
-    for e in data["databases"]:
+    for e in data["files"]:
         files = [e["file"]] + e["file"].get("sidecars", [])
         for fe in files:
             p = CORPUS_ROOT / fe["path"]
@@ -327,7 +327,7 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_verify(args)
     if not args.file and args.id and not args.copy_to:
         # Metadata-only update of an existing entry: reuse its recorded file.
-        prev = next((e for e in load_manifest(Path(args.manifest))["databases"]
+        prev = next((e for e in load_manifest(Path(args.manifest))["files"]
                      if e["id"] == args.id), None)
         if prev:
             args.file = str(CORPUS_ROOT / prev["file"]["path"])
@@ -338,7 +338,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.id:
         raise SystemExit("error: --id is required")
     if args.retrieved is None and not any(
-            e["id"] == args.id for e in load_manifest(Path(args.manifest))["databases"]):
+            e["id"] == args.id for e in load_manifest(Path(args.manifest))["files"]):
         args.retrieved = _dt.date.today().isoformat()
     return cmd_add(args)
 

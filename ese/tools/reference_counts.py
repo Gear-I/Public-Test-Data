@@ -76,7 +76,7 @@ def main(argv: list[str] | None = None) -> int:
     manifest_path = Path(args.manifest)
     data = load_manifest(manifest_path)
     failed = 0
-    for entry in data["databases"]:
+    for entry in data["files"]:
         if args.id and entry["id"] not in args.id:
             continue
         path = CORPUS_ROOT / entry["file"]["path"]

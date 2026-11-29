@@ -2,14 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Gear-I/Public-Test-Data/ese/manifest.schema.json",
   "title": "ESE test corpus manifest",
-  "description": "One entry per ESE database in the corpus. Paths are relative to the folder that holds manifest.json (the corpus root, e.g. the value of CRUSH_ESE_CORPUS).",
+  "description": "One entry per ESE database in the corpus. Paths are relative to the folder that holds manifest.json (this ese/ folder: CRUSH_TEST_CORPUS at the repository root, or CRUSH_ESE_CORPUS here).",
   "type": "object",
-  "required": ["manifest_version", "databases"],
+  "required": ["manifest_version", "files"],
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
     "manifest_version": { "const": 1 },
-    "databases": {
+    "files": {
       "type": "array",
       "items": { "$ref": "#/$defs/database" }
     }

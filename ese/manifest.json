@@ -1,7 +1,7 @@
 {
   "$schema": "./manifest.schema.json",
   "manifest_version": 1,
-  "databases": [
+  "files": [
     {
       "id": "dissect-basic",
       "artifact_type": "other",
