@@ -42,8 +42,8 @@ check it against the recorded SHA-256 (`python tools/add_to_manifest.py --verify
 
 ## Using the corpus from a test
 
-A consumer (e.g. an opt-in Crush test) points an environment variable such as
-`CRUSH_ESE_CORPUS` at this `ese/` folder and then:
+A consumer (e.g. Crush's opt-in corpus tests, with `CRUSH_TEST_CORPUS` at the
+repository root or `CRUSH_ESE_CORPUS` at this `ese/` folder) then:
 
 1. reads `manifest.json`;
 2. for each entry, resolves `file.path` relative to the folder (gunzip when

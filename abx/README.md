@@ -85,8 +85,8 @@ elements, attributes, non-blank text nodes, comments, top-level elements;
 `scan_agrees`), `tags` (`type:<attribute type>`, `multiple-top-level-elements`,
 `has-comments`, `synthetic`, `emulator`).
 
-A test (for example in Crush, with an environment variable such as
-`CRUSH_ABX_CORPUS` pointing here) can read `manifest.json`, skip missing
+A test (for example Crush's opt-in corpus tests, with `CRUSH_TEST_CORPUS` at
+the repository root or `CRUSH_ABX_CORPUS` at this `abx/` folder) can read `manifest.json`, skip missing
 local-only files, check the SHA-256, and compare its decode with the
 reference XML, or at least with its element and attribute counts.
 
