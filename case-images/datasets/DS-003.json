@@ -1,0 +1,5095 @@
+{
+  "key_format": 1,
+  "id": "DS-003",
+  "title": "NIST CFReDS Data Leakage Case",
+  "status": "candidate",
+  "class": "public-image",
+  "description": "Invented company case. Virtual PC with a USB stick and a CD, made by NIST with a scripted list of actions.",
+  "source": {
+    "publisher": "NIST CFReDS",
+    "page": "https://cfreds-archive.nist.gov/data_leakage_case/data-leakage-case.html"
+  },
+  "terms": {
+    "summary": "No terms found on the case page. Link to it, do not copy.",
+    "checked_on": "2026-12-27",
+    "may_redistribute": null
+  },
+  "system": {
+    "os": "Windows 7 Ultimate SP1",
+    "build": "7601",
+    "architecture": "x64",
+    "time_zone": "Eastern Time (US & Canada)"
+  },
+  "images": [
+    {
+      "id": "pc",
+      "description": "Hard disk of the PC, 20 GB",
+      "published_content_hashes": {
+        "md5": "a49d1254c873808c58e6f1bcd60b5bde",
+        "sha1": "afe5c9ab487bd47a8a9856b1371c2384d44fd785"
+      },
+      "files": [
+        {
+          "name": "cfreds_2015_data_leakage_pc.E01",
+          "url": "https://cfreds-archive.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E01",
+          "size_bytes": 2147463521,
+          "published_hashes": {
+            "sha1": "72432916933f5a309a8c456b40c9601d1f8d2a4f"
+          },
+          "sha256": null,
+          "received_on": null
+        },
+        {
+          "name": "cfreds_2015_data_leakage_pc.E02",
+          "url": "https://cfreds-archive.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E02",
+          "size_bytes": 2147452984,
+          "published_hashes": {
+            "sha1": "0caf4261ed8432a8b3baa019b1b28fdf96f79130"
+          },
+          "sha256": null,
+          "received_on": null
+        },
+        {
+          "name": "cfreds_2015_data_leakage_pc.E03",
+          "url": "https://cfreds-archive.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E03",
+          "size_bytes": 2147469124,
+          "published_hashes": {
+            "sha1": "be836c891736c4c0c2253c6803399bf0f2a599ba"
+          },
+          "sha256": null,
+          "received_on": null
+        },
+        {
+          "name": "cfreds_2015_data_leakage_pc.E04",
+          "url": "https://cfreds-archive.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E04",
+          "size_bytes": 1382823825,
+          "published_hashes": {
+            "sha1": "9159bffd56097495f73fbbf967b75eb288b1e3de"
+          },
+          "sha256": null,
+          "received_on": null
+        }
+      ]
+    },
+    {
+      "id": "rm2",
+      "description": "USB stick RM#2, FAT32, quick formatted",
+      "published_content_hashes": {
+        "md5": "b4644902acab4583a1d0f9f1a08faa77",
+        "sha1": "048961a85ca3eced8cc73f1517442d31d4dca0a3"
+      },
+      "files": [
+        {
+          "name": "cfreds_2015_data_leakage_rm#2.E01",
+          "url": "https://cfreds-archive.nist.gov/data_leakage_case/images/rm%232/cfreds_2015_data_leakage_rm%232.E01",
+          "size_bytes": 255051328,
+          "published_hashes": {
+            "sha1": "2228554cd6fdd3c85bb80e0a0cd7f21a2364dc99"
+          },
+          "sha256": null,
+          "received_on": null
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "answers",
+      "name": "leakage-answers.pdf",
+      "url": "https://cfreds-archive.nist.gov/data_leakage_case/leakage-answers.pdf",
+      "sha256": "218165427fcb2f490b44eccf7fbc9bf3700b938ea976004051a067e79e0da62b",
+      "note": "Dated 2018-07-23. No published hash found, so this is the hash of the copy read on 2026-12-27."
+    }
+  ],
+  "expected_from": {
+    "document": "answers",
+    "basis": "publisher-answer",
+    "recorded_on": "2026-12-27"
+  },
+  "time_notes": [
+    "The answer sheet uses two offsets without saying so. The UTC times here are worked out from the sheet, not read from the evidence. Confirm them before relying on a difference of exactly one hour.",
+    "UTC-4 (summer time) for every question except 3, 6, 10 and the modified times in 49. Question 8 says 'Eastern Time + DST', and the Google Drive log lines quoted for questions 30, 31 and 52 carry -0400.",
+    "UTC-5 for questions 6 and 10. The last logon in question 6 is 09:45:59, and question 12 has an event at 10:45:59. Chrome is installed at 10:11:51 in question 10, but its installer is downloaded at 11:11:06 in question 15."
+  ],
+  "expected": [
+    {
+      "id": "DS-003-E001",
+      "question": 2,
+      "image": "pc",
+      "artifact": "Partition table",
+      "statement": "Partition 1 is NTFS, starts at sector 2048 and has 204800 sectors.",
+      "values": {
+        "number": 1,
+        "file_system": "NTFS",
+        "bootable": false,
+        "start_sector": 2048,
+        "sectors": 204800
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E002",
+      "question": 2,
+      "image": "pc",
+      "artifact": "Partition table",
+      "statement": "Partition 2 is NTFS, starts at sector 206848 and has 41734144 sectors.",
+      "values": {
+        "number": 2,
+        "file_system": "NTFS",
+        "bootable": true,
+        "start_sector": 206848,
+        "sectors": 41734144
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E003",
+      "question": 3,
+      "image": "pc",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The operating system is Windows 7 Ultimate, version 6.1, build 7601, registered to informant.",
+      "values": {
+        "product": "Windows 7 Ultimate",
+        "version": "6.1",
+        "build": "7601",
+        "registered_owner": "informant"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E004",
+      "question": 3,
+      "image": "pc",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "Windows was installed at this time.",
+      "time": {
+        "published": "2015-03-22 14:34:26",
+        "offset": "+00:00",
+        "utc": "2015-03-22T14:34:26Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E005",
+      "question": 4,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The time zone is Eastern Time (US & Canada), UTC-05:00, with a daylight bias of one hour.",
+      "values": {
+        "time_zone": "Eastern Time (US & Canada)",
+        "standard_offset": "-05:00",
+        "daylight_bias_hours": 1
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E006",
+      "question": 5,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The computer name is INFORMANT-PC.",
+      "values": {
+        "computer_name": "INFORMANT-PC"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E007",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account informant has RID 1000, is enabled and has a login count of 10.",
+      "values": {
+        "account": "informant",
+        "rid": 1000,
+        "enabled": true,
+        "login_count": 10
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E008",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account informant was created at this time.",
+      "values": {
+        "account": "informant",
+        "event": "was created"
+      },
+      "time": {
+        "published": "2015-03-22 09:33:54",
+        "offset": "-05:00",
+        "utc": "2015-03-22T14:33:54Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E009",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account informant last logged on at this time.",
+      "values": {
+        "account": "informant",
+        "event": "last logged on"
+      },
+      "time": {
+        "published": "2015-03-25 09:45:59",
+        "offset": "-05:00",
+        "utc": "2015-03-25T14:45:59Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E010",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account informant last failed to log on at this time.",
+      "values": {
+        "account": "informant",
+        "event": "last failed to log on"
+      },
+      "time": {
+        "published": "2015-03-25 09:45:43",
+        "offset": "-05:00",
+        "utc": "2015-03-25T14:45:43Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E011",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account admin11 has RID 1001, is enabled and has a login count of 2.",
+      "values": {
+        "account": "admin11",
+        "rid": 1001,
+        "enabled": true,
+        "login_count": 2
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E012",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account admin11 was created at this time.",
+      "values": {
+        "account": "admin11",
+        "event": "was created"
+      },
+      "time": {
+        "published": "2015-03-22 10:51:54",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:51:54Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E013",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account admin11 last logged on at this time.",
+      "values": {
+        "account": "admin11",
+        "event": "last logged on"
+      },
+      "time": {
+        "published": "2015-03-22 10:57:02",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:57:02Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E014",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account admin11 last failed to log on at this time.",
+      "values": {
+        "account": "admin11",
+        "event": "last failed to log on"
+      },
+      "time": {
+        "published": "2015-03-22 10:53:02",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:53:02Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E015",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account ITechTeam has RID 1002, is enabled and has a login count of 0.",
+      "values": {
+        "account": "ITechTeam",
+        "rid": 1002,
+        "enabled": true,
+        "login_count": 0
+      },
+      "status": "established",
+      "note": "No last login or failed login is given for this account."
+    },
+    {
+      "id": "DS-003-E016",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account ITechTeam was created at this time.",
+      "values": {
+        "account": "ITechTeam",
+        "event": "was created"
+      },
+      "time": {
+        "published": "2015-03-22 10:52:30",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:52:30Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E017",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account Temporary has RID 1003, is enabled and has a login count of 1.",
+      "values": {
+        "account": "Temporary",
+        "rid": 1003,
+        "enabled": true,
+        "login_count": 1
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E018",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account Temporary was created at this time.",
+      "values": {
+        "account": "Temporary",
+        "event": "was created"
+      },
+      "time": {
+        "published": "2015-03-22 10:53:01",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:53:01Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E019",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account Temporary last logged on at this time.",
+      "values": {
+        "account": "Temporary",
+        "event": "last logged on"
+      },
+      "time": {
+        "published": "2015-03-22 10:55:57",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:55:57Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E020",
+      "question": 6,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "Account Temporary last failed to log on at this time.",
+      "values": {
+        "account": "Temporary",
+        "event": "last failed to log on"
+      },
+      "time": {
+        "published": "2015-03-22 10:56:37",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:56:37Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the times in questions 8 and 12, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E021",
+      "question": 7,
+      "image": "pc",
+      "artifact": "Registry (SAM)",
+      "statement": "The last user to log on was informant.",
+      "values": {
+        "account": "informant"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E022",
+      "question": 8,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The last recorded shutdown was at this time.",
+      "time": {
+        "published": "2015-03-25 11:31:05",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:31:05Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E023",
+      "question": 9,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The network adapter got its address by DHCP.",
+      "values": {
+        "adapter": "Intel(R) PRO/1000 MT Network Connection",
+        "ip": "10.11.11.129",
+        "mask": "255.255.255.0",
+        "dns": "10.11.11.2",
+        "domain": "localdomain",
+        "gateway": "10.11.11.2",
+        "dhcp_server": "10.11.11.254"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E024",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Microsoft Office Professional Plus 2013 15.0.4420.1017 was installed at this time.",
+      "values": {
+        "name": "Microsoft Office Professional Plus 2013",
+        "version": "15.0.4420.1017"
+      },
+      "time": {
+        "published": "2015-03-22 10:04:14",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:04:14Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E025",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Google Chrome 41.0.2272.101 was installed at this time.",
+      "values": {
+        "name": "Google Chrome",
+        "version": "41.0.2272.101"
+      },
+      "time": {
+        "published": "2015-03-22 10:11:51",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:11:51Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E026",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Google Update Helper 1.3.26.9 was installed at this time.",
+      "values": {
+        "name": "Google Update Helper",
+        "version": "1.3.26.9"
+      },
+      "time": {
+        "published": "2015-03-22 10:16:03",
+        "offset": "-05:00",
+        "utc": "2015-03-22T15:16:03Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E027",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Apple Application Support 3.0.6 was installed at this time.",
+      "values": {
+        "name": "Apple Application Support",
+        "version": "3.0.6"
+      },
+      "time": {
+        "published": "2015-03-23 15:00:45",
+        "offset": "-05:00",
+        "utc": "2015-03-23T20:00:45Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E028",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Bonjour 3.0.0.10 was installed at this time.",
+      "values": {
+        "name": "Bonjour",
+        "version": "3.0.0.10"
+      },
+      "time": {
+        "published": "2015-03-23 15:00:58",
+        "offset": "-05:00",
+        "utc": "2015-03-23T20:00:58Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E029",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Apple Software Update 2.1.3.127 was installed at this time.",
+      "values": {
+        "name": "Apple Software Update",
+        "version": "2.1.3.127"
+      },
+      "time": {
+        "published": "2015-03-23 15:01:01",
+        "offset": "-05:00",
+        "utc": "2015-03-23T20:01:01Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E030",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Google Drive 1.20.8672.3137 was installed at this time.",
+      "values": {
+        "name": "Google Drive",
+        "version": "1.20.8672.3137"
+      },
+      "time": {
+        "published": "2015-03-23 15:02:46",
+        "offset": "-05:00",
+        "utc": "2015-03-23T20:02:46Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E031",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Microsoft .NET Framework 4 4.0.30319 was installed at this time.",
+      "values": {
+        "name": "Microsoft .NET Framework 4",
+        "version": "4.0.30319"
+      },
+      "time": {
+        "published": "2015-03-25 09:51:39",
+        "offset": "-05:00",
+        "utc": "2015-03-25T14:51:39Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E032",
+      "question": 10,
+      "image": "pc",
+      "artifact": "Registry (Uninstall)",
+      "statement": "Eraser 6.2.2962 was installed at this time.",
+      "values": {
+        "name": "Eraser",
+        "version": "6.2.2962"
+      },
+      "time": {
+        "published": "2015-03-25 09:57:31",
+        "offset": "-05:00",
+        "utc": "2015-03-25T14:57:31Z"
+      },
+      "status": "established",
+      "note": "Printed one hour earlier than the matching times in questions 11 and 15, so read as UTC-5. See time_notes."
+    },
+    {
+      "id": "DS-003-E033",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Desktop\\temp\\IE11-Windows6.1-x64-en-us.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\temp\\IE11-Windows6.1-x64-en-us.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-22 11:11:04",
+        "offset": "-04:00",
+        "utc": "2015-03-22T15:11:04Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E034",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-22 11:11:04",
+        "offset": "-04:00",
+        "utc": "2015-03-22T15:11:04Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E035",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-22 11:12:32",
+        "offset": "-04:00",
+        "utc": "2015-03-22T15:12:32Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E036",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Downloads\\googledrivesync.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Downloads\\googledrivesync.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 15:56:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:56:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E037",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\GoogleUpdateSetup.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\GoogleUpdateSetup.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 15:56:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:56:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E038",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Downloads\\icloudsetup.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Downloads\\icloudsetup.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 15:56:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:56:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E039",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Windows\\Installer\\{789A5B64-9DD9-4BA5-915A-F0FC0A1B7BFE}\\AppleSoftwareUpdateIco.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Windows\\Installer\\{789A5B64-9DD9-4BA5-915A-F0FC0A1B7BFE}\\AppleSoftwareUpdateIco.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 16:00:59",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:00:59Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E040",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\GoogleUpdate.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\GoogleUpdate.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 16:02:07",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:02:07Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E041",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Program Files (x86)\\GUMA94B.tmp\\GoogleUpdate.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Program Files (x86)\\GUMA94B.tmp\\GoogleUpdate.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-23 16:02:09",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:02:09Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E042",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\Microsoft Office\\Office15\\EXCEL.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\Microsoft Office\\Office15\\EXCEL.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:50",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E043",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\Microsoft Office\\Office15\\POWERPNT.EXE was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\Microsoft Office\\Office15\\POWERPNT.EXE",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E044",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\MICROSOFT GAMES\\SOLITAIRE\\SOLITAIRE.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\MICROSOFT GAMES\\SOLITAIRE\\SOLITAIRE.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-24 14:29:07",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:29:07Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E045",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\Windows\\System32\\StikyNot.exe was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\Windows\\System32\\StikyNot.exe",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-24 14:31:55",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:31:55Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E046",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "Microsoft.Windows.StickyNotes was last run at this time, with a run count of 13.",
+      "values": {
+        "path": "Microsoft.Windows.StickyNotes",
+        "run_count": 13,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-24 14:31:55",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:31:55Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E047",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES (X86)\\GOOGLE\\CHROME\\APPLICATION\\CHROME.EXE was last run at this time, with a run count of 71.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\GOOGLE\\CHROME\\APPLICATION\\CHROME.EXE",
+        "run_count": 71,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-24 17:05:38",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:05:38Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E048",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\OUTLOOK.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\OUTLOOK.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:41:03",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:41:03Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E049",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\OUTLOOK.EXE was last run at this time, with a run count of 5.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\OUTLOOK.EXE",
+        "run_count": 5,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:41:03",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:41:03Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E050",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES (X86)\\WINDOWS MEDIA PLAYER\\wmplayer.exe was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\WINDOWS MEDIA PLAYER\\wmplayer.exe",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:42:47",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:42:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E051",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "Microsoft.Windows.MediaPlayer32 was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "Microsoft.Windows.MediaPlayer32",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:42:47",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:42:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E052",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Desktop\\Download\\Eraser 6.2.0.2962.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\Download\\Eraser 6.2.0.2962.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-25 10:47:40",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:47:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E053",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\informant\\Desktop\\Download\\ccsetup504.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\Download\\ccsetup504.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-25 10:48:28",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:48:28Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E054",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASER 6.2.0.2962.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASER 6.2.0.2962.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:14",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E055",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASER 6.2.0.2962.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASER 6.2.0.2962.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:14",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E056",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Shimcache",
+      "statement": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\eraserInstallBootstrapper\\dotNetFx40_Full_setup.exe is listed, with this last modified time.",
+      "values": {
+        "path": "C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\eraserInstallBootstrapper\\dotNetFx40_Full_setup.exe",
+        "time_meaning": "file last modified, not run"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:15",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:15Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E057",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\USERS\\INFORMANT\\APPDATA\\LOCAL\\TEMP\\ERASERINSTALLBOOTSTRAPPER\\DOTNETFX40_FULL_SETUP.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\USERS\\INFORMANT\\APPDATA\\LOCAL\\TEMP\\ERASERINSTALLBOOTSTRAPPER\\DOTNETFX40_FULL_SETUP.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:15",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:15Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E058",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSETUP504.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSETUP504.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:57:56",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:57:56Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E059",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSETUP504.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSETUP504.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 10:57:56",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:57:56Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E060",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\Eraser\\Eraser.exe was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\Eraser\\Eraser.exe",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:12:28",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:12:28Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E061",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\Eraser\\Eraser.exe was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\Eraser\\Eraser.exe",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:13:30",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:13:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E062",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:15:50",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:15:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E063",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:15:50",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:15:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E064",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES (X86)\\GOOGLE\\UPDATE\\GOOGLEUPDATE.EXE was last run at this time, with a run count of 38.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\GOOGLE\\UPDATE\\GOOGLEUPDATE.EXE",
+        "run_count": 38,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:16:00",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:16:00Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E065",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\CCLEANER\\UNINST.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\CCLEANER\\UNINST.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:18:29",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:18:29Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E066",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:21:30",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:21:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E067",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:21:31",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:21:31Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E068",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\INTERNET EXPLORER\\iexplore.exe was last run at this time, with a run count of 2.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\INTERNET EXPLORER\\iexplore.exe",
+        "run_count": 2,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:22:06",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:22:06Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E069",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES (X86)\\INTERNET EXPLORER\\iexplore.exe was last run at this time, with a run count of 14.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\INTERNET EXPLORER\\iexplore.exe",
+        "run_count": 14,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:22:07",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:22:07Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E070",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\WINWORD.EXE was last run at this time, with a run count of 3.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\WINWORD.EXE",
+        "run_count": 3,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:24:48",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:24:48Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E071",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\WINWORD.EXE was last run at this time, with a run count of 4.",
+      "values": {
+        "path": "C:\\PROGRAM FILES\\MICROSOFT OFFICE\\OFFICE15\\WINWORD.EXE",
+        "run_count": 4,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:24:48",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:24:48Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E072",
+      "question": 11,
+      "image": "pc",
+      "artifact": "Prefetch",
+      "statement": "C:\\Windows\\System32\\xpsrchvw.exe was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\Windows\\System32\\xpsrchvw.exe",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:28:47",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:28:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E073",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\Windows\\System32\\xpsrchvw.exe was last run at this time, with a run count of 1.",
+      "values": {
+        "path": "C:\\Windows\\System32\\xpsrchvw.exe",
+        "run_count": 1,
+        "time_meaning": "last run"
+      },
+      "time": {
+        "published": "2015-03-25 11:28:47",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:28:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E074",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\Users\\informant\\Downloads\\icloudsetup.exe is listed without a time or run count.",
+      "values": {
+        "path": "C:\\Users\\informant\\Downloads\\icloudsetup.exe"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E075",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\PROGRAM FILES (X86)\\Common Files\\Apple\\Internet Services\\iCloud.exe is listed without a time or run count.",
+      "values": {
+        "path": "C:\\PROGRAM FILES (X86)\\Common Files\\Apple\\Internet Services\\iCloud.exe"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E076",
+      "question": 11,
+      "image": "pc",
+      "artifact": "UserAssist",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Temp\\eraserInstallBootstrapper\\dotNetFx40_Full_setup.exe is listed without a time or run count.",
+      "values": {
+        "path": "C:\\Users\\informant\\AppData\\Local\\Temp\\eraserInstallBootstrapper\\dotNetFx40_Full_setup.exe"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E077",
+      "question": 11,
+      "image": "pc",
+      "artifact": "MuiCache",
+      "statement": "C:\\Program Files\\Internet Explorer\\iexplorer.exe is listed.",
+      "values": {
+        "path": "C:\\Program Files\\Internet Explorer\\iexplorer.exe"
+      },
+      "status": "disputed",
+      "note": "Probably a typing mistake for iexplore.exe, the name used in the Prefetch rows. Check in the registry."
+    },
+    {
+      "id": "DS-003-E078",
+      "question": 11,
+      "image": "pc",
+      "artifact": "MuiCache",
+      "statement": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe is listed.",
+      "values": {
+        "path": "C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E079",
+      "question": 11,
+      "image": "pc",
+      "artifact": "MuiCache",
+      "statement": "C:\\Windows\\System32\\xpsrchvw.exe is listed.",
+      "values": {
+        "path": "C:\\Windows\\System32\\xpsrchvw.exe"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E080",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4608 (Starting up) was logged at this time.",
+      "values": {
+        "event_id": 4608,
+        "description": "Starting up"
+      },
+      "time": {
+        "published": "2015-03-22 10:51:14",
+        "offset": "-04:00",
+        "utc": "2015-03-22T14:51:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E081",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-22 11:00:08",
+        "offset": "-04:00",
+        "utc": "2015-03-22T15:00:08Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E082",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-22 11:22:54",
+        "offset": "-04:00",
+        "utc": "2015-03-22T15:22:54Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E083",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4647 (Logoff) was logged at this time.",
+      "values": {
+        "event_id": 4647,
+        "description": "Logoff"
+      },
+      "time": {
+        "published": "2015-03-22 12:00:08",
+        "offset": "-04:00",
+        "utc": "2015-03-22T16:00:08Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E084",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 1100 (Shutdown) was logged at this time.",
+      "values": {
+        "event_id": 1100,
+        "description": "Shutdown"
+      },
+      "time": {
+        "published": "2015-03-22 12:00:09",
+        "offset": "-04:00",
+        "utc": "2015-03-22T16:00:09Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E085",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-23 13:24:23",
+        "offset": "-04:00",
+        "utc": "2015-03-23T17:24:23Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E086",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4608 (Starting up) was logged at this time.",
+      "values": {
+        "event_id": 4608,
+        "description": "Starting up"
+      },
+      "time": {
+        "published": "2015-03-23 13:24:23",
+        "offset": "-04:00",
+        "utc": "2015-03-23T17:24:23Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E087",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-23 14:36:07",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:36:07Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E088",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-23 16:00:22",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:00:22Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E089",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-23 16:01:02",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:01:02Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E090",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4647 (Logoff) was logged at this time.",
+      "values": {
+        "event_id": 4647,
+        "description": "Logoff"
+      },
+      "time": {
+        "published": "2015-03-23 17:02:53",
+        "offset": "-04:00",
+        "utc": "2015-03-23T21:02:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E091",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 1100 (Shutdown) was logged at this time.",
+      "values": {
+        "event_id": 1100,
+        "description": "Shutdown"
+      },
+      "time": {
+        "published": "2015-03-23 17:02:59",
+        "offset": "-04:00",
+        "utc": "2015-03-23T21:02:59Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E092",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 09:21:29",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:21:29Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E093",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4608 (Starting up) was logged at this time.",
+      "values": {
+        "event_id": 4608,
+        "description": "Starting up"
+      },
+      "time": {
+        "published": "2015-03-24 09:21:29",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:21:29Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E094",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 09:23:40",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:23:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E095",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 11:14:30",
+        "offset": "-04:00",
+        "utc": "2015-03-24T15:14:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E096",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 11:22:39",
+        "offset": "-04:00",
+        "utc": "2015-03-24T15:22:39Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E097",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 11:46:14",
+        "offset": "-04:00",
+        "utc": "2015-03-24T15:46:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E098",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 14:28:38",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:28:38Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E099",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-24 16:58:52",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:58:52Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E100",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4647 (Logoff) was logged at this time.",
+      "values": {
+        "event_id": 4647,
+        "description": "Logoff"
+      },
+      "time": {
+        "published": "2015-03-24 17:07:25",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:07:25Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E101",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 1100 (Shutdown) was logged at this time.",
+      "values": {
+        "event_id": 1100,
+        "description": "Shutdown"
+      },
+      "time": {
+        "published": "2015-03-24 17:07:26",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:07:26Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E102",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 09:05:41",
+        "offset": "-04:00",
+        "utc": "2015-03-25T13:05:41Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E103",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4608 (Starting up) was logged at this time.",
+      "values": {
+        "event_id": 4608,
+        "description": "Starting up"
+      },
+      "time": {
+        "published": "2015-03-25 09:05:41",
+        "offset": "-04:00",
+        "utc": "2015-03-25T13:05:41Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E104",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 09:07:49",
+        "offset": "-04:00",
+        "utc": "2015-03-25T13:07:49Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E105",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 09:23:59",
+        "offset": "-04:00",
+        "utc": "2015-03-25T13:23:59Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E106",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:31:53",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:31:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E107",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4637 (Logoff) was logged at this time.",
+      "values": {
+        "event_id": 4637,
+        "description": "Logoff"
+      },
+      "time": {
+        "published": "2015-03-25 10:45:59",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:45:59Z"
+      },
+      "status": "disputed",
+      "note": "The sheet does not explain event 4637, and question 6 gives this same moment as the last logon. Check in the log."
+    },
+    {
+      "id": "DS-003-E108",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:28",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:28Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E109",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:30",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E110",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:50:50",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:50:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E111",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:56:55",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:56:55Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E112",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 10:57:18",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:57:18Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E113",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4624 (Logon) was logged at this time.",
+      "values": {
+        "event_id": 4624,
+        "description": "Logon"
+      },
+      "time": {
+        "published": "2015-03-25 11:18:54",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:18:54Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E114",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 4647 (Logoff) was logged at this time.",
+      "values": {
+        "event_id": 4647,
+        "description": "Logoff"
+      },
+      "time": {
+        "published": "2015-03-25 11:30:57",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:30:57Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E115",
+      "question": 12,
+      "image": "pc",
+      "artifact": "Security event log",
+      "statement": "Event 1100 (Shutdown) was logged at this time.",
+      "values": {
+        "event_id": 1100,
+        "description": "Shutdown"
+      },
+      "time": {
+        "published": "2015-03-25 11:31:00",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:31:00Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E116",
+      "question": 13,
+      "image": "pc",
+      "artifact": "Registry",
+      "statement": "Internet Explorer 11.0.9600.17691 was used.",
+      "values": {
+        "browser": "Internet Explorer",
+        "version": "11.0.9600.17691"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E117",
+      "question": 13,
+      "image": "pc",
+      "artifact": "Registry",
+      "statement": "Google Chrome 41.0.2272.101 was used.",
+      "values": {
+        "browser": "Google Chrome",
+        "version": "41.0.2272.101"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E118",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'data leakage methods' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "data leakage methods",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:02:09",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:02:09Z"
+      },
+      "status": "established",
+      "note": "Printed as 'data leakage method', but the address next to it has 'methods'."
+    },
+    {
+      "id": "DS-003-E119",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'leaking confidential information' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "leaking confidential information",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:02:44",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:02:44Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E120",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'information leakage cases' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "information leakage cases",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:03:40",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:03:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E121",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'intellectual property theft' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "intellectual property theft",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:05:48",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:05:48Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E122",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'how to leak a secret' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "how to leak a secret",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:06:27",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:06:27Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E123",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'file sharing and tethering' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "file sharing and tethering",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:07:58",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:07:58Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E124",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'DLP DRM' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "DLP DRM",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:08:31",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:08:31Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E125",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'e-mail investigation' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "e-mail investigation",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:08:54",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:08:54Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E126",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'Forensic Email Investigation' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "Forensic Email Investigation",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:10:03",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:10:03Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E127",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'what is windows system artifacts' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "what is windows system artifacts",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:10:27",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:10:27Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E128",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'investigation on windows machine' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "investigation on windows machine",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:11:50",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:11:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E129",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'windows event logs' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "windows event logs",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:12:35",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:12:35Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E130",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'cd burning method' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "cd burning method",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:13:20",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:13:20Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E131",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'cd burning method in windows' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "cd burning method in windows",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:13:37",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:13:37Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E132",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'external device and forensics' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "external device and forensics",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-23 14:14:11",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:14:11Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E133",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'cloud storage' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "cloud storage",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:14:50",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:14:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E134",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'digital forensics' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "digital forensics",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:15:44",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:15:44Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E135",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'how to delete data' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "how to delete data",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:16:55",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:16:55Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E136",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'anti-forensics' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "anti-forensics",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:17:14",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:17:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E137",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'system cleaner' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "system cleaner",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:18:10",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:18:10Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E138",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'how to recover data' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "how to recover data",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:18:30",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:18:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E139",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'data recovery tools' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "data recovery tools",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 14:19:03",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:19:03Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E140",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'apple icloud' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "apple icloud",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 15:55:09",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:55:09Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E141",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'google drive' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "google drive",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-23 15:56:04",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:56:04Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E142",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'security checkpoint cd-r' was searched for in Chrome at this time.",
+      "values": {
+        "keyword": "security checkpoint cd-r",
+        "browser": "Chrome"
+      },
+      "time": {
+        "published": "2015-03-24 17:06:50",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:06:50Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E143",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'anti-forensic tools' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "anti-forensic tools",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-25 10:46:44",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:46:44Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E144",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'eraser' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "eraser",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-25 10:46:54",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:46:54Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E145",
+      "question": 16,
+      "image": "pc",
+      "artifact": "Browser history",
+      "statement": "'ccleaner' was searched for in IE 11 at this time.",
+      "values": {
+        "keyword": "ccleaner",
+        "browser": "IE 11"
+      },
+      "time": {
+        "published": "2015-03-25 10:47:51",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:47:51Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E146",
+      "question": 17,
+      "image": "pc",
+      "artifact": "Registry (WordWheelQuery)",
+      "statement": "'secret' was searched for in Windows Explorer.",
+      "values": {
+        "keyword": "secret"
+      },
+      "time": {
+        "published": "2015-03-23 14:40:17",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:40:17Z"
+      },
+      "status": "established",
+      "note": "The time is that of the registry key, and the sheet says it may not be accurate."
+    },
+    {
+      "id": "DS-003-E147",
+      "question": 18,
+      "image": "pc",
+      "artifact": "Registry",
+      "statement": "The e-mail program was Microsoft Outlook 2013.",
+      "values": {
+        "program": "Microsoft Outlook 2013"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E148",
+      "question": 19,
+      "image": "pc",
+      "artifact": "File system",
+      "statement": "The mailbox file is iaman.informant@nist.gov.ost.",
+      "values": {
+        "file_name": "iaman.informant@nist.gov.ost"
+      },
+      "status": "disputed",
+      "note": "The answer puts it in AppData\\Local\\Microsoft\\Office, but the registry value quoted below it says AppData\\Local\\Microsoft\\Outlook. The file name is the same in both."
+    },
+    {
+      "id": "DS-003-E149",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'Hello, Iaman' is in the mailbox (Inbox).",
+      "values": {
+        "subject": "Hello, Iaman",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Inbox"
+      },
+      "time": {
+        "published": "2015-03-23 13:29:27",
+        "offset": "-04:00",
+        "utc": "2015-03-23T17:29:27Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E150",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: Hello, Iaman' is in the mailbox (Sent Items).",
+      "values": {
+        "subject": "RE: Hello, Iaman",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "Sent Items"
+      },
+      "time": {
+        "published": "2015-03-23 14:44:31",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:44:31Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E151",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'Good job, buddy.' is in the mailbox (Inbox).",
+      "values": {
+        "subject": "Good job, buddy.",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Inbox"
+      },
+      "time": {
+        "published": "2015-03-23 15:14:58",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:14:58Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E152",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: Good job, buddy.' is in the mailbox (Inbox).",
+      "values": {
+        "subject": "RE: Good job, buddy.",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Inbox"
+      },
+      "time": {
+        "published": "2015-03-23 15:20:41",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:20:41Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E153",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'Important request' is in the mailbox (Inbox).",
+      "values": {
+        "subject": "Important request",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Inbox"
+      },
+      "time": {
+        "published": "2015-03-23 15:26:22",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:26:22Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E154",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: Important request' is in the mailbox (Sent Items).",
+      "values": {
+        "subject": "RE: Important request",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "Sent Items"
+      },
+      "time": {
+        "published": "2015-03-23 15:27:05",
+        "offset": "-04:00",
+        "utc": "2015-03-23T19:27:05Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E155",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'It's me' is in the mailbox (recovered from unused space).",
+      "values": {
+        "subject": "It's me",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "recovered from unused space"
+      },
+      "time": {
+        "published": "2015-03-23 16:38:47",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:38:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E156",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: It's me' is in the mailbox (Deleted Items).",
+      "values": {
+        "subject": "RE: It's me",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Deleted Items"
+      },
+      "time": {
+        "published": "2015-03-23 16:41:19",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:41:19Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E157",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'Last request' is in the mailbox (Inbox).",
+      "values": {
+        "subject": "Last request",
+        "from": "spy.conspirator@nist.gov",
+        "to": "iaman.informant@nist.gov",
+        "folder": "Inbox"
+      },
+      "time": {
+        "published": "2015-03-24 09:25:57",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:25:57Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E158",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: Last request' is in the mailbox (Deleted Items).",
+      "values": {
+        "subject": "RE: Last request",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "Deleted Items"
+      },
+      "time": {
+        "published": "2015-03-24 09:35:10",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:35:10Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E159",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'RE: Watch out!' is in the mailbox (Deleted Items).",
+      "values": {
+        "subject": "RE: Watch out!",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "Deleted Items"
+      },
+      "time": {
+        "published": "2015-03-24 15:34:02",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:34:02Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E160",
+      "question": 21,
+      "image": "pc",
+      "artifact": "Outlook OST",
+      "statement": "An e-mail with the subject 'Done' is in the mailbox (Deleted Items).",
+      "values": {
+        "subject": "Done",
+        "from": "iaman.informant@nist.gov",
+        "to": "spy.conspirator@nist.gov",
+        "folder": "Deleted Items"
+      },
+      "time": {
+        "published": "2015-03-24 17:05:09",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:05:09Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E161",
+      "question": 22,
+      "image": "pc",
+      "artifact": "SetupAPI log",
+      "statement": "USB stick 4C530012450531101593 was first connected at this time.",
+      "values": {
+        "serial": "4C530012450531101593",
+        "device": "SanDisk Cruzer Fit"
+      },
+      "time": {
+        "published": "2015-03-23 14:31:10",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:31:10Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E162",
+      "question": 22,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "USB stick 4C530012450531101593 was connected after a restart at this time.",
+      "values": {
+        "serial": "4C530012450531101593",
+        "device": "SanDisk Cruzer Fit"
+      },
+      "time": {
+        "published": "2015-03-24 09:38:00",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:38:00Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E163",
+      "question": 22,
+      "image": "pc",
+      "artifact": "SetupAPI log",
+      "statement": "USB stick 4C530012550531106501 was first connected at this time.",
+      "values": {
+        "serial": "4C530012550531106501",
+        "device": "SanDisk Cruzer Fit",
+        "volume_name": "IAMAN $_@"
+      },
+      "time": {
+        "published": "2015-03-24 09:58:32",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:58:32Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E164",
+      "question": 22,
+      "image": "pc",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "USB stick 4C530012550531106501 was connected after a restart at this time.",
+      "values": {
+        "serial": "4C530012550531106501",
+        "device": "SanDisk Cruzer Fit",
+        "volume_name": "IAMAN $_@"
+      },
+      "time": {
+        "published": "2015-03-24 09:58:33",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:58:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E165",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_detailed_proposal.docx was renamed to landscape.png at this time.",
+      "values": {
+        "old_name": "[secret_project]_detailed_proposal.docx",
+        "new_name": "landscape.png",
+        "folder": "\\Users\\informant\\Desktop\\S data",
+        "usn_old": 56306184,
+        "usn_new": 56306328
+      },
+      "time": {
+        "published": "2015-03-23 14:41:40",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:41:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E166",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_design_concept.ppt was renamed to space_and_earth.mp4 at this time.",
+      "values": {
+        "old_name": "[secret_project]_design_concept.ppt",
+        "new_name": "space_and_earth.mp4",
+        "folder": "\\Users\\informant\\Desktop\\S data",
+        "usn_old": 56307712,
+        "usn_new": 56307848
+      },
+      "time": {
+        "published": "2015-03-23 14:41:55",
+        "offset": "-04:00",
+        "utc": "2015-03-23T18:41:55Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E167",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_pricing_decision.xlsx was renamed to happy_holiday.jpg at this time.",
+      "values": {
+        "old_name": "(secret_project)_pricing_decision.xlsx",
+        "new_name": "happy_holiday.jpg",
+        "folder": "\\Users\\informant\\Desktop\\S data",
+        "usn_old": 58506640,
+        "usn_new": 58506776
+      },
+      "time": {
+        "published": "2015-03-23 16:30:44",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:30:44Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E168",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_final_meeting.pptx was renamed to do_u_wanna_build_a_snow_man.mp3 at this time.",
+      "values": {
+        "old_name": "[secret_project]_final_meeting.pptx",
+        "new_name": "do_u_wanna_build_a_snow_man.mp3",
+        "folder": "\\Users\\informant\\Desktop\\S data",
+        "usn_old": 58510288,
+        "usn_new": 58510424
+      },
+      "time": {
+        "published": "2015-03-23 16:31:02",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:31:02Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E169",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_detailed_design.pptx was renamed to winter_whether_advisory.zip at this time.",
+      "values": {
+        "old_name": "[secret_project]_detailed_design.pptx",
+        "new_name": "winter_whether_advisory.zip",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\design",
+        "usn_old": 59801680,
+        "usn_new": 59801816
+      },
+      "time": {
+        "published": "2015-03-24 09:49:51",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:49:51Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E170",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_revised_points.ppt was renamed to winter_storm.amr at this time.",
+      "values": {
+        "old_name": "[secret_project]_revised_points.ppt",
+        "new_name": "winter_storm.amr",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\design",
+        "usn_old": 59802408,
+        "usn_new": 59802544
+      },
+      "time": {
+        "published": "2015-03-24 09:50:08",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:50:08Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E171",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_design_concept.ppt was renamed to space_and_earth.mp4 at this time.",
+      "values": {
+        "old_name": "[secret_project]_design_concept.ppt",
+        "new_name": "space_and_earth.mp4",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\design",
+        "usn_old": 59803456,
+        "usn_new": 59803592
+      },
+      "time": {
+        "published": "2015-03-24 09:50:49",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:50:49Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E172",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_final_meeting.pptx was renamed to do_u_wanna_build_a_snow_man.mp3 at this time.",
+      "values": {
+        "old_name": "[secret_project]_final_meeting.pptx",
+        "new_name": "do_u_wanna_build_a_snow_man.mp3",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\final",
+        "usn_old": 59814352,
+        "usn_new": 59814488
+      },
+      "time": {
+        "published": "2015-03-24 09:52:35",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:52:35Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E173",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_market_analysis.xlsx was renamed to new_years_day.jpg at this time.",
+      "values": {
+        "old_name": "(secret_project)_market_analysis.xlsx",
+        "new_name": "new_years_day.jpg",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision",
+        "usn_old": 59814904,
+        "usn_new": 59815040
+      },
+      "time": {
+        "published": "2015-03-24 09:52:56",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:52:56Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E174",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_market_shares.xls was renamed to super_bowl.avi at this time.",
+      "values": {
+        "old_name": "(secret_project)_market_shares.xls",
+        "new_name": "super_bowl.avi",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision",
+        "usn_old": 59815232,
+        "usn_new": 59815360
+      },
+      "time": {
+        "published": "2015-03-24 09:53:08",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:53:08Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E175",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_price_analysis_#1.xlsx was renamed to my_favorite_movies.7z at this time.",
+      "values": {
+        "old_name": "(secret_project)_price_analysis_#1.xlsx",
+        "new_name": "my_favorite_movies.7z",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision",
+        "usn_old": 59815536,
+        "usn_new": 59815680
+      },
+      "time": {
+        "published": "2015-03-24 09:53:38",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:53:38Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E176",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_price_analysis_#2.xls was renamed to my_favorite_cars.db at this time.",
+      "values": {
+        "old_name": "(secret_project)_price_analysis_#2.xls",
+        "new_name": "my_favorite_cars.db",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision",
+        "usn_old": 59815968,
+        "usn_new": 59816104
+      },
+      "time": {
+        "published": "2015-03-24 09:53:52",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:53:52Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E177",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "(secret_project)_pricing_decision.xlsx was renamed to happy_holiday.jpg at this time.",
+      "values": {
+        "old_name": "(secret_project)_pricing_decision.xlsx",
+        "new_name": "happy_holiday.jpg",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision",
+        "usn_old": 59816312,
+        "usn_new": 59816448
+      },
+      "time": {
+        "published": "2015-03-24 09:54:05",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:54:05Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E178",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_progress_#1.docx was renamed to my_smartphone.png at this time.",
+      "values": {
+        "old_name": "[secret_project]_progress_#1.docx",
+        "new_name": "my_smartphone.png",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress",
+        "usn_old": 59816880,
+        "usn_new": 59817008
+      },
+      "time": {
+        "published": "2015-03-24 09:54:23",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:54:23Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E179",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_progress_#2.docx was renamed to new_year_calendar.one at this time.",
+      "values": {
+        "old_name": "[secret_project]_progress_#2.docx",
+        "new_name": "new_year_calendar.one",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress",
+        "usn_old": 59817984,
+        "usn_new": 59818112
+      },
+      "time": {
+        "published": "2015-03-24 09:54:43",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:54:43Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E180",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_progress_#3.doc was renamed to my_friends.svg at this time.",
+      "values": {
+        "old_name": "[secret_project]_progress_#3.doc",
+        "new_name": "my_friends.svg",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress",
+        "usn_old": 59818320,
+        "usn_new": 59818448
+      },
+      "time": {
+        "published": "2015-03-24 09:54:52",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:54:52Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E181",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_detailed_proposal.docx was renamed to a_gift_from_you.gif at this time.",
+      "values": {
+        "old_name": "[secret_project]_detailed_proposal.docx",
+        "new_name": "a_gift_from_you.gif",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal",
+        "usn_old": 59818624,
+        "usn_new": 59818768
+      },
+      "time": {
+        "published": "2015-03-24 09:55:08",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:55:08Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E182",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_proposal.docx was renamed to landscape.png at this time.",
+      "values": {
+        "old_name": "[secret_project]_proposal.docx",
+        "new_name": "landscape.png",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal",
+        "usn_old": 59818976,
+        "usn_new": 59819096
+      },
+      "time": {
+        "published": "2015-03-24 09:55:17",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:55:17Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E183",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#1.docx was renamed to diary_#1d.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#1.docx",
+        "new_name": "diary_#1d.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59819272,
+        "usn_new": 59819416
+      },
+      "time": {
+        "published": "2015-03-24 09:55:32",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:55:32Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E184",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#1.pptx was renamed to diary_#1p.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#1.pptx",
+        "new_name": "diary_#1p.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59819592,
+        "usn_new": 59819736
+      },
+      "time": {
+        "published": "2015-03-24 09:55:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:55:42Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E185",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#2.docx was renamed to diary_#2d.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#2.docx",
+        "new_name": "diary_#2d.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59819912,
+        "usn_new": 59820056
+      },
+      "time": {
+        "published": "2015-03-24 09:55:53",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:55:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E186",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#2.ppt was renamed to diary_#2p.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#2.ppt",
+        "new_name": "diary_#2p.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59823280,
+        "usn_new": 59823424
+      },
+      "time": {
+        "published": "2015-03-24 09:56:09",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:56:09Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E187",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#3.doc was renamed to diary_#3d.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#3.doc",
+        "new_name": "diary_#3d.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59823600,
+        "usn_new": 59823744
+      },
+      "time": {
+        "published": "2015-03-24 09:56:14",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:56:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E188",
+      "question": 23,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "[secret_project]_technical_review_#3.ppt was renamed to diary_#3p.txt at this time.",
+      "values": {
+        "old_name": "[secret_project]_technical_review_#3.ppt",
+        "new_name": "diary_#3p.txt",
+        "folder": "\\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review",
+        "usn_old": 59823920,
+        "usn_new": 59824064
+      },
+      "time": {
+        "published": "2015-03-24 09:56:20",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:56:20Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E189",
+      "question": 24,
+      "image": "pc",
+      "artifact": "Registry (RunMRU)",
+      "statement": "The shared drive \\\\10.11.11.128\\secured_drive was opened from the Run box.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive"
+      },
+      "time": {
+        "published": "2015-03-23 16:23:28",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:23:28Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E190",
+      "question": 24,
+      "image": "pc",
+      "artifact": "Registry (Map Network Drive MRU)",
+      "statement": "The shared drive \\\\10.11.11.128\\secured_drive was mapped.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:04",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:04Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E191",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:00:19",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:00:19Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E192",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\technical review\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\technical review\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:11",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:11Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E193",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\proposal\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\proposal\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:14",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:14Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E194",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\progress\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\progress\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:15",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:15Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E195",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\pricing decision\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\pricing decision\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:17",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:17Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E196",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\design\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\design\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:29",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:29Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E197",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-24 16:54:07",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:54:07Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E198",
+      "question": 25,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\progress\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\progress\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-24 16:54:07",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:54:07Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E199",
+      "question": 26,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ is listed with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:23",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:23Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E200",
+      "question": 26,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ppt\\ is listed with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ppt\\"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:29",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:29Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E201",
+      "question": 26,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ is listed (created) with this time.",
+      "values": {
+        "path": "E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-24 10:01:29",
+        "offset": "-04:00",
+        "utc": "2015-03-24T14:01:29Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E202",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Common Data\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Common Data\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:01",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:01Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E203",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Past Projects\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Past Projects\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:08",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:08Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E204",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\design\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\design\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:12",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:12Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E205",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:15",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:15Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E206",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\final\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\final\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:16",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:16Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E207",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\technical review\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\technical review\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:18",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:18Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E208",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\proposal\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\proposal\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:20",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:20Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E209",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\progress\\ is listed (created) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\progress\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:24:27",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:24:27Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E210",
+      "question": 27,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ is listed with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:53",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:53Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E211",
+      "question": 27,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ is listed (Windows) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:54",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:54Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E212",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "V:\\Secret Project Data\\ is listed (created) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:24",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:24Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E213",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "V:\\Secret Project Data\\final\\ is listed (created) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\",
+        "kind": "created"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:29",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:29Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E214",
+      "question": 27,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "V:\\Secret Project Data\\final\\ is listed with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:33Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E215",
+      "question": 27,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "V:\\Secret Project Data\\final\\ is listed (Windows) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:33Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E216",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-23 16:28:17",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:28:17Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E217",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-23 16:28:17",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:28:17Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E218",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-24 09:47:54",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:47:54Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E219",
+      "question": 27,
+      "image": "pc",
+      "artifact": "ShellBags",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Past Projects\\ is listed (last accessed) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Past Projects\\",
+        "kind": "last accessed"
+      },
+      "time": {
+        "published": "2015-03-24 09:47:54",
+        "offset": "-04:00",
+        "utc": "2015-03-24T13:47:54Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E220",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx is listed with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:53",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E221",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx is listed (Windows) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:53",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E222",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx is listed (Office) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx",
+        "kind": "Office"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:53",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:53Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E223",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Registry (Office File MRU)",
+      "statement": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx is listed (Office) with this time.",
+      "values": {
+        "path": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx",
+        "kind": "Office"
+      },
+      "time": {
+        "published": "2015-03-23 16:26:56",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:26:56Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E224",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx is listed with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E225",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx is listed (Windows) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:33",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:33Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E226",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx is listed (Office) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx",
+        "kind": "Office"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:37",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:37Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E227",
+      "question": 28,
+      "image": "pc",
+      "artifact": "Registry (Office File MRU)",
+      "statement": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx is listed (Office) with this time.",
+      "values": {
+        "path": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx",
+        "kind": "Office"
+      },
+      "time": {
+        "published": "2015-03-23 16:27:37",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:27:37Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E228",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "D:\\de\\winter_whether_advisory.zip\\ is listed with this time.",
+      "values": {
+        "path": "D:\\de\\winter_whether_advisory.zip\\"
+      },
+      "time": {
+        "published": "2015-03-24 16:44:13",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:44:13Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E229",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "D:\\de\\winter_whether_advisory.zip\\ppt\\ is listed with this time.",
+      "values": {
+        "path": "D:\\de\\winter_whether_advisory.zip\\ppt\\"
+      },
+      "time": {
+        "published": "2015-03-24 16:44:14",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:44:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E230",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "D:\\de\\winter_whether_advisory.zip\\ppt\\slides\\ is listed with this time.",
+      "values": {
+        "path": "D:\\de\\winter_whether_advisory.zip\\ppt\\slides\\"
+      },
+      "time": {
+        "published": "2015-03-24 16:44:16",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:44:16Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E231",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Jump lists",
+      "statement": "D:\\de\\winter_whether_advisory.zip\\ppt\\slideMasters\\ is listed with this time.",
+      "values": {
+        "path": "D:\\de\\winter_whether_advisory.zip\\ppt\\slideMasters\\"
+      },
+      "time": {
+        "published": "2015-03-24 16:44:18",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:44:18Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E232",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "D:\\de\\winter_whether_advisory.zip is listed (Windows) with this time.",
+      "values": {
+        "path": "D:\\de\\winter_whether_advisory.zip",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-24 16:44:18",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:44:18Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E233",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "D:\\Penguins.jpg is listed (Windows) with this time.",
+      "values": {
+        "path": "D:\\Penguins.jpg",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-24 17:01:10",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:01:10Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E234",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "D:\\Koala.jpg is listed (Windows) with this time.",
+      "values": {
+        "path": "D:\\Koala.jpg",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-24 17:01:12",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:01:12Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E235",
+      "question": 35,
+      "image": "pc",
+      "artifact": "Shortcut files",
+      "statement": "D:\\Tulips.jpg is listed (Windows) with this time.",
+      "values": {
+        "path": "D:\\Tulips.jpg",
+        "kind": "Windows"
+      },
+      "time": {
+        "published": "2015-03-24 17:01:14",
+        "offset": "-04:00",
+        "utc": "2015-03-24T21:01:14Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E236",
+      "question": 30,
+      "image": "pc",
+      "artifact": "Google Drive sync_log.log",
+      "statement": "happy_holiday.jpg was deleted from the Google Drive folder at this time.",
+      "values": {
+        "file_name": "happy_holiday.jpg"
+      },
+      "time": {
+        "published": "2015-03-23 16:42:17",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:42:17Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E237",
+      "question": 49,
+      "image": "pc",
+      "artifact": "Google Drive snapshot.db, volume shadow copy, deleted record",
+      "statement": "happy_holiday.jpg is 440517 bytes and was last modified at this time.",
+      "values": {
+        "file_name": "happy_holiday.jpg",
+        "size_bytes": 440517,
+        "unix_time": 1422563714
+      },
+      "time": {
+        "published": "2015-01-29 15:35:14",
+        "offset": "-05:00",
+        "utc": "2015-01-29T20:35:14Z"
+      },
+      "status": "established",
+      "note": "Question 30 prints the two modified times the wrong way round. Its own log extract and question 49 agree with the value here."
+    },
+    {
+      "id": "DS-003-E238",
+      "question": 49,
+      "image": "pc",
+      "artifact": "Google Drive snapshot.db, volume shadow copy, deleted record",
+      "statement": "happy_holiday.jpg was created in Google Drive at this time.",
+      "values": {
+        "file_name": "happy_holiday.jpg",
+        "unix_time": 1427142762
+      },
+      "time": {
+        "published": "2015-03-23 16:32:42",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:32:42Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E239",
+      "question": 30,
+      "image": "pc",
+      "artifact": "Google Drive sync_log.log",
+      "statement": "do_u_wanna_build_a_snow_man.mp3 was deleted from the Google Drive folder at this time.",
+      "values": {
+        "file_name": "do_u_wanna_build_a_snow_man.mp3"
+      },
+      "time": {
+        "published": "2015-03-23 16:42:17",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:42:17Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E240",
+      "question": 49,
+      "image": "pc",
+      "artifact": "Google Drive snapshot.db, volume shadow copy, deleted record",
+      "statement": "do_u_wanna_build_a_snow_man.mp3 is 6844294 bytes and was last modified at this time.",
+      "values": {
+        "file_name": "do_u_wanna_build_a_snow_man.mp3",
+        "size_bytes": 6844294,
+        "unix_time": 1422636560
+      },
+      "time": {
+        "published": "2015-01-30 11:49:20",
+        "offset": "-05:00",
+        "utc": "2015-01-30T16:49:20Z"
+      },
+      "status": "established",
+      "note": "Question 30 prints the two modified times the wrong way round. Its own log extract and question 49 agree with the value here."
+    },
+    {
+      "id": "DS-003-E241",
+      "question": 49,
+      "image": "pc",
+      "artifact": "Google Drive snapshot.db, volume shadow copy, deleted record",
+      "statement": "do_u_wanna_build_a_snow_man.mp3 was created in Google Drive at this time.",
+      "values": {
+        "file_name": "do_u_wanna_build_a_snow_man.mp3",
+        "unix_time": 1427142765
+      },
+      "time": {
+        "published": "2015-03-23 16:32:45",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:32:45Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E242",
+      "question": 31,
+      "image": "pc",
+      "artifact": "Google Drive sync_log.log",
+      "statement": "Google Drive was signed in to at this time.",
+      "values": {
+        "account": "iaman.informant.personal@gmail.com"
+      },
+      "time": {
+        "published": "2015-03-23 16:05:32",
+        "offset": "-04:00",
+        "utc": "2015-03-23T20:05:32Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E243",
+      "question": 33,
+      "image": "pc",
+      "artifact": "System event log",
+      "statement": "A disc was burned in the mastered format at this time (event 113, cdrom).",
+      "values": {
+        "event_id": 113,
+        "source": "cdrom"
+      },
+      "time": {
+        "published": "2015-03-24 15:47:47",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:47:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E244",
+      "question": 33,
+      "image": "pc",
+      "artifact": "System event log",
+      "statement": "A disc was burned in the mastered format at this time (event 113, cdrom).",
+      "values": {
+        "event_id": 113,
+        "source": "cdrom"
+      },
+      "time": {
+        "published": "2015-03-24 15:56:11",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:56:11Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E245",
+      "question": 33,
+      "image": "pc",
+      "artifact": "System event log",
+      "statement": "A disc was burned in the mastered format at this time (event 113, cdrom).",
+      "values": {
+        "event_id": 113,
+        "source": "cdrom"
+      },
+      "time": {
+        "published": "2015-03-24 16:24:46",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:24:46Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E246",
+      "question": 33,
+      "image": "pc",
+      "artifact": "System event log",
+      "statement": "A disc was burned in the mastered format at this time (event 113, cdrom).",
+      "values": {
+        "event_id": 113,
+        "source": "cdrom"
+      },
+      "time": {
+        "published": "2015-03-24 16:41:21",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:41:21Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E247",
+      "question": 33,
+      "image": "pc",
+      "artifact": "Registry (CD Burning)",
+      "statement": "The disc format was changed to 'like a USB flash drive' at this time.",
+      "values": {
+        "DefaultToMastered": 0
+      },
+      "time": {
+        "published": "2015-03-24 16:53:16",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:53:16Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E248",
+      "question": 36,
+      "image": "pc",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the resignation letter was created at this time.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "created"
+      },
+      "time": {
+        "published": "2015-03-24 14:48:40",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:48:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E249",
+      "question": 36,
+      "image": "pc",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the resignation letter was modified, accessed and its record changed at this time.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "modified, accessed, record changed"
+      },
+      "time": {
+        "published": "2015-03-24 14:59:30",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:59:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E250",
+      "question": 36,
+      "image": "pc",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the resignation letter was created at this time.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "attribute": "$FILE_NAME",
+        "field": "created"
+      },
+      "time": {
+        "published": "2015-03-24 14:48:40",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:48:40Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E251",
+      "question": 36,
+      "image": "pc",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the resignation letter was modified, accessed and its record changed at this time.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "attribute": "$FILE_NAME",
+        "field": "modified, accessed, record changed"
+      },
+      "time": {
+        "published": "2015-03-24 14:59:30",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:59:30Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E252",
+      "question": 36,
+      "image": "pc",
+      "artifact": "DOCX core.xml",
+      "statement": "Inside the document, the created time is this.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "field": "created"
+      },
+      "time": {
+        "published": "2015-03-24 14:32:00",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:32:00Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E253",
+      "question": 36,
+      "image": "pc",
+      "artifact": "DOCX core.xml",
+      "statement": "Inside the document, the modified time is this.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx",
+        "field": "modified"
+      },
+      "time": {
+        "published": "2015-03-24 14:59:00",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:59:00Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E254",
+      "question": 37,
+      "image": "pc",
+      "artifact": "File system",
+      "statement": "The resignation letter was printed to an XPS file at this time.",
+      "values": {
+        "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).xps"
+      },
+      "time": {
+        "published": "2015-03-25 11:28:34",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:28:34Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E255",
+      "question": 41,
+      "image": "pc",
+      "artifact": "StickyNotes.snt",
+      "statement": "A sticky note was saved at this time.",
+      "values": {
+        "path": "\\Users\\informant\\AppData\\Roaming\\Microsoft\\Sticky Notes\\StickyNotes.snt"
+      },
+      "time": {
+        "published": "2015-03-24 14:31:59",
+        "offset": "-04:00",
+        "utc": "2015-03-24T18:31:59Z"
+      },
+      "status": "established",
+      "note": "The sheet says the time may not be accurate."
+    },
+    {
+      "id": "DS-003-E256",
+      "question": 42,
+      "image": "pc",
+      "artifact": "Registry (Windows Search)",
+      "statement": "Windows Search was on, and its database is Windows.edb.",
+      "values": {
+        "path": "C:\\ProgramData\\Microsoft\\Search\\Data\\Applications\\Windows\\Windows.edb"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E257",
+      "question": 47,
+      "image": "pc",
+      "artifact": "Volume shadow copy",
+      "statement": "There is one volume shadow copy, made at this time.",
+      "values": {
+        "shadow_copy_id": "{8f1a2a2d-ce6b-42a5-b92b-f13e65d9c2cb}",
+        "size_bytes": 335544320
+      },
+      "time": {
+        "published": "2015-03-25 10:57:27",
+        "offset": "-04:00",
+        "utc": "2015-03-25T14:57:27Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E258",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prop was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$I40295N",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prop"
+      },
+      "time": {
+        "published": "2015-03-24 15:51:47",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:51:47Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E259",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IXWGVWC",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog"
+      },
+      "time": {
+        "published": "2015-03-24 15:51:47",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:51:47Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E260",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$I55Z163",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd"
+      },
+      "time": {
+        "published": "2015-03-24 15:51:47",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:51:47Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E261",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$I9M7UMY",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr"
+      },
+      "time": {
+        "published": "2015-03-24 15:51:47",
+        "offset": "-04:00",
+        "utc": "2015-03-24T19:51:47Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E262",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Hydrangeas.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$I508CBB.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Hydrangeas.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E263",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Jellyfish.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$I8YP3XK.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Jellyfish.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E264",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Tulips.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IDOI3HE.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Tulips.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E265",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Penguins.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IFVCH5V.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Penguins.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E266",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Desert.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$II3FM2A.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Desert.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E267",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\desktop.ini was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IIQGWTT.ini",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\desktop.ini"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E268",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\IE11-Windows6.1-x64-en-us.exe was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IJEMT64.exe",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\IE11-Windows6.1-x64-en-us.exe"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E269",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Chrysanthemum.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IKXD1U3.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Chrysanthemum.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E270",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Koala.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IU3FKWI.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Koala.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E271",
+      "question": 51,
+      "image": "pc",
+      "artifact": "Recycle Bin",
+      "statement": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Lighthouse.jpg was deleted to the Recycle Bin at this time.",
+      "values": {
+        "index_file": "$IX538VH.jpg",
+        "path": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Lighthouse.jpg"
+      },
+      "time": {
+        "published": "2015-03-24 16:11:42",
+        "offset": "-04:00",
+        "utc": "2015-03-24T20:11:42Z"
+      },
+      "status": "established",
+      "note": "The bin was emptied, so this has to be recovered from the $MFT."
+    },
+    {
+      "id": "DS-003-E272",
+      "question": 52,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "Eraser started wiping files in \\Users\\Informant\\Desktop\\Temp at this time.",
+      "values": {
+        "files": [
+          "Chrysanthemum.jpg",
+          "Desert.jpg",
+          "Hydrangeas.jpg",
+          "IE11-Windows6.1-x64-en-us.exe",
+          "Jellyfish.jpg",
+          "Koala.jpg",
+          "Lighthouse.jpg",
+          "Penguins.jpg",
+          "Tulips.jpg"
+        ]
+      },
+      "time": {
+        "published": "2015-03-25 11:13:39",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:13:39Z"
+      },
+      "status": "established",
+      "note": "Ended at 11:14:44. Eraser renamed each file several times. The sheet lists Tulips.jpg twice; it is given once here."
+    },
+    {
+      "id": "DS-003-E273",
+      "question": 52,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "ccsetup504.exe was deleted from Desktop\\Download at this time.",
+      "values": {
+        "file_name": "ccsetup504.exe"
+      },
+      "time": {
+        "published": "2015-03-25 11:15:45",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:15:45Z"
+      },
+      "status": "established",
+      "note": "The sheet gives no source for this row; the change journal is assumed."
+    },
+    {
+      "id": "DS-003-E274",
+      "question": 52,
+      "image": "pc",
+      "artifact": "$UsnJrnl",
+      "statement": "Eraser 6.2.0.2962.exe was deleted from Desktop\\Download at this time.",
+      "values": {
+        "file_name": "Eraser 6.2.0.2962.exe"
+      },
+      "time": {
+        "published": "2015-03-25 11:15:45",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:15:45Z"
+      },
+      "status": "established",
+      "note": "The sheet gives no source for this row; the change journal is assumed."
+    },
+    {
+      "id": "DS-003-E275",
+      "question": 52,
+      "image": "pc",
+      "artifact": "Google Drive sync_log.log",
+      "statement": "Google Drive was signed out at this time.",
+      "time": {
+        "published": "2015-03-25 11:22:47",
+        "offset": "-04:00",
+        "utc": "2015-03-25T15:22:47Z"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E276",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\DESIGN\\winter_storm.amr can be recovered, and is really a PPT file.",
+      "values": {
+        "path": "\\DESIGN\\winter_storm.amr",
+        "real_format": "PPT"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E277",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\DESIGN\\winter_whether_advisory.zip can be recovered, and is really a PPTX file.",
+      "values": {
+        "path": "\\DESIGN\\winter_whether_advisory.zip",
+        "real_format": "PPTX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E278",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\pricing decision\\my_favorite_cars.db can be recovered, and is really an XLS file.",
+      "values": {
+        "path": "\\pricing decision\\my_favorite_cars.db",
+        "real_format": "XLS"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E279",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\pricing decision\\my_favorite_movies.7z can be recovered, and is really an XLSX file.",
+      "values": {
+        "path": "\\pricing decision\\my_favorite_movies.7z",
+        "real_format": "XLSX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E280",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\pricing decision\\new_years_day.jpg can be recovered, and is really an XLSX file.",
+      "values": {
+        "path": "\\pricing decision\\new_years_day.jpg",
+        "real_format": "XLSX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E281",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\pricing decision\\super_bowl.avi can be recovered, and is really an XLS file.",
+      "values": {
+        "path": "\\pricing decision\\super_bowl.avi",
+        "real_format": "XLS"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E282",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\PROGRESS\\my_friends.svg can be recovered, and is really a DOC file.",
+      "values": {
+        "path": "\\PROGRESS\\my_friends.svg",
+        "real_format": "DOC"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E283",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\PROGRESS\\my_smartphone.png can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\PROGRESS\\my_smartphone.png",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E284",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\PROGRESS\\new_year_calendar.one can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\PROGRESS\\new_year_calendar.one",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E285",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\PROPOSAL\\a_gift_from_you.gif can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\PROPOSAL\\a_gift_from_you.gif",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E286",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\PROPOSAL\\landscape.png can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\PROPOSAL\\landscape.png",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E287",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#1d.txt can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\technical review\\diary_#1d.txt",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E288",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#1p.txt can be recovered, and is really a PPTX file.",
+      "values": {
+        "path": "\\technical review\\diary_#1p.txt",
+        "real_format": "PPTX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E289",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#2d.txt can be recovered, and is really a DOCX file.",
+      "values": {
+        "path": "\\technical review\\diary_#2d.txt",
+        "real_format": "DOCX"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E290",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#2p.txt can be recovered, and is really a PPT file.",
+      "values": {
+        "path": "\\technical review\\diary_#2p.txt",
+        "real_format": "PPT"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E291",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#3d.txt can be recovered, and is really a DOC file.",
+      "values": {
+        "path": "\\technical review\\diary_#3d.txt",
+        "real_format": "DOC"
+      },
+      "status": "established"
+    },
+    {
+      "id": "DS-003-E292",
+      "question": 53,
+      "image": "rm2",
+      "artifact": "FAT directory entries, deleted",
+      "statement": "\\technical review\\diary_#3p.txt can be recovered, and is really a PPT file.",
+      "values": {
+        "path": "\\technical review\\diary_#3p.txt",
+        "real_format": "PPT"
+      },
+      "status": "established"
+    }
+  ],
+  "not_included": [
+    "Question 1: the image hashes are under images.",
+    "Question 6: password hashes and passwords.",
+    "Question 15: the visited web addresses, which are broken across lines in the sheet. Search terms are included from question 16.",
+    "Questions 14, 29, 32, 34, 38, 40, 43 to 46, 48, 50 and 54 to 60: places to look, explanations, or facts that repeat other answers.",
+    "Question 33: the change journal rows with their temporary file names, and events on the CD itself.",
+    "Question 39: pictures of thumbnails.",
+    "The text of the e-mails and of the sticky note."
+  ],
+  "limits": [
+    "NIST calls these possible answers, and says run counts and some events may not be accurate.",
+    "Some lists leave out Windows programs, repeated entries and items NIST found meaningless. An extra item in a tool's output is not an error.",
+    "Windows 7 only: says nothing about Windows 10 or 11."
+  ],
+  "private_data": "none known"
+}

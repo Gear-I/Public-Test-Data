@@ -1,0 +1,107 @@
+{
+  "key_format": 1,
+  "id": "DS-004",
+  "title": "DFIR Madness Case 001, The Stolen Szechuan Sauce",
+  "status": "candidate",
+  "class": "public-image",
+  "description": "Staged attack on a domain controller and a desktop. The attacker changed the times of one file.",
+  "source": {
+    "publisher": "DFIR Madness",
+    "page": "https://dfirmadness.com/the-stolen-szechuan-sauce/"
+  },
+  "terms": {
+    "summary": "Teachers, professors, mentors and students may use the materials with credit to the site and its authors. Other uses are not mentioned.",
+    "checked_on": "2026-12-27",
+    "may_redistribute": null
+  },
+  "system": {
+    "os": "Windows Server 2012 (domain controller); Windows 10 Enterprise Evaluation (desktop)",
+    "build": "19041 (desktop, per The Evidence Locker)",
+    "architecture": null,
+    "time_zone": "Disputed, see DS-004-E002"
+  },
+  "images": [
+    {
+      "id": "dc01",
+      "description": "Disk of the domain controller",
+      "files": [
+        {
+          "name": "DC01-E01.zip",
+          "url": "https://dfirmadness.com/case001/DC01-E01.zip",
+          "size_bytes": 4836649413,
+          "published_hashes": {
+            "md5": "e57fc636e833c5f1ab58dface873bbde"
+          },
+          "sha256": null,
+          "received_on": null
+        }
+      ]
+    },
+    {
+      "id": "desktop",
+      "description": "Disk of the desktop",
+      "files": [
+        {
+          "name": "DESKTOP-E01.zip",
+          "url": "https://dfirmadness.com/case001/DESKTOP-E01.zip",
+          "size_bytes": 6843484923,
+          "published_hashes": {
+            "md5": "71c5c3509331f472abcdf81eb6efff07"
+          },
+          "sha256": null,
+          "received_on": null
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "answers",
+      "name": "Answers page",
+      "url": "https://dfirmadness.com/answers-to-szechuan-case-001/",
+      "sha256": "c61005ad191cfc004ddba7bb14675b3bdf22d20ca0adab3b28d0dfb95c640ff6",
+      "note": "Web page that can change. Hash of the copy read on 2026-12-27."
+    }
+  ],
+  "expected_from": {
+    "document": "answers",
+    "basis": "publisher-answer",
+    "recorded_on": "2026-12-27"
+  },
+  "expected": [
+    {
+      "id": "DS-004-E001",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "The times of Beth_Secret.txt were changed to match PortalGunsPlans.txt.",
+      "values": {
+        "file_name": "Beth_Secret.txt",
+        "copied_from": "PortalGunsPlans.txt"
+      },
+      "time": {
+        "published": "02:38",
+        "offset": null,
+        "utc": null
+      },
+      "status": "established",
+      "note": "The page gives no date or time zone for the time. The file was changed, but a tool can only show that if the change left a sign it looks for."
+    },
+    {
+      "id": "DS-004-E002",
+      "image": "dc01",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The time zone of the domain controller.",
+      "status": "disputed",
+      "note": "The answer says Mountain Standard Time (UTC-6). A reader found Pacific Standard Time in the registry, and the author replied that the server was set up badly."
+    }
+  ],
+  "not_included": [
+    "All other answers on the page. Only these two have been written so far."
+  ],
+  "limits": [
+    "Only one file is known to have been timestomped. Other findings are unknown, not false.",
+    "The author says some mistakes in the data are intentional.",
+    "The published timeline is marked as unfinished."
+  ],
+  "private_data": "none known"
+}
