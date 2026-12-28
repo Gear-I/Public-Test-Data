@@ -359,7 +359,15 @@
                   "string",
                   "null"
                 ],
-                "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$"
+                "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d(:\\d\\d)?Z$"
+              },
+              "stored_utc": {
+                "description": "What is on the disk, when the computer's clock was wrong. Left out when it is the same as utc.",
+                "type": "string",
+                "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d(:\\d\\d)?Z$"
+              },
+              "approximate": {
+                "type": "boolean"
               }
             }
           },

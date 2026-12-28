@@ -8,7 +8,7 @@ GB means 1,000,000,000 bytes. Sizes marked ~ are converted from The Evidence Loc
 | ID | Image | System | Download | Known answers | Terms found |
 |---|---|---|---|---|---|
 | DS-003 | [NIST Data Leakage Case](https://cfreds-archive.nist.gov/data_leakage_case/data-leakage-case.html) | Windows 7 SP1 | 8.1 GB (PC and one USB stick) | **Good.** Official answer sheet and a dated list of what was done, with program runs from Prefetch and UserAssist | None on the case page |
-| DS-004 | [The Stolen Szechuan Sauce](https://dfirmadness.com/the-stolen-szechuan-sauce/) | Server 2012, Windows 10 | 11.7 GB (both disks) | **Good, with gaps.** Published answers. Names one timestomped file. Its time zone answer is disputed | Teachers, mentors and students, with credit |
+| DS-004 | [The Stolen Szechuan Sauce](https://dfirmadness.com/the-stolen-szechuan-sauce/) | Server 2012, Windows 10 | 11.7 GB (both disks) | **Good, with gaps.** Published answers and articles. Names one timestomped file. Stored times are one hour ahead of real UTC | Teachers, mentors and students, with credit |
 | next free | [Digital Forensics Cookbook, Windows](https://github.com/PacktPublishing/Digital-Forensics-Cookbook/blob/main/DATASETS.md) | Windows 10, build 19045 | 3.7 GB | Not checked. SHA-256 is published | Described as sanitized; licence of the data not checked |
 | DS-002 | [Hickman Android 14](https://digitalcorpora.org/corpora/cell-phones/) | Pixel 7a | 18.4 GB | **Partial.** Author's activity log | Free for training, education, testing or research |
 | next free | [Hickman iOS 17](https://thebinaryhick.blog/public_images/) | iPhone 11, iOS 17.3 | 22.1 GB | **Partial.** Author's image notes (PDF), not read yet | Not checked for this image |
