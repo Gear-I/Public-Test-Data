@@ -15,7 +15,7 @@ This adds to tests on synthetic data and does not replace them.
 |---|---|
 | `datasets/DS-003.json` | NIST Data Leakage Case: 292 answers, 3 of them disputed |
 | `datasets/DS-004.json` | The Stolen Szechuan Sauce: 49 answers, 2 disputed and 2 withdrawn |
-| `dataset.schema.json` | JSON Schema for these files |
+| `dataset.schema.json` | JSON Schema for these files. `key_format` 2 adds `stored_utc`, `approximate` and times without seconds |
 | `public-images.md` | Images looked at so far, and what answers exist |
 
 DS-001 and DS-002 are used in the Corrobora-Verify project, so the numbers here start at DS-003.
