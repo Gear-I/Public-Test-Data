@@ -1,10 +1,10 @@
 {
-  "key_format": 1,
+  "key_format": 2,
   "id": "DS-004",
   "title": "DFIR Madness Case 001, The Stolen Szechuan Sauce",
   "status": "candidate",
   "class": "public-image",
-  "description": "Staged attack on a domain controller and a desktop. The attacker changed the times of one file.",
+  "description": "Staged attack on a domain controller and a desktop. The attacker installed malware, copied files out and changed the times of one file.",
   "source": {
     "publisher": "DFIR Madness",
     "page": "https://dfirmadness.com/the-stolen-szechuan-sauce/"
@@ -18,7 +18,7 @@
     "os": "Windows Server 2012 (domain controller); Windows 10 Enterprise Evaluation (desktop)",
     "build": "19041 (desktop, per The Evidence Locker)",
     "architecture": null,
-    "time_zone": "Disputed, see DS-004-E002"
+    "time_zone": "Set to Pacific Standard Time (domain controller). Stored times are one hour ahead of real UTC, see time_notes"
   },
   "images": [
     {
@@ -61,6 +61,90 @@
       "url": "https://dfirmadness.com/answers-to-szechuan-case-001/",
       "sha256": "c61005ad191cfc004ddba7bb14675b3bdf22d20ca0adab3b28d0dfb95c640ff6",
       "note": "Web page that can change. Hash of the copy read on 2026-12-27."
+    },
+    {
+      "id": "timing",
+      "name": "Article on the wrong time zone",
+      "url": "https://dfirmadness.com/case-001-the-timing-of-it-all/",
+      "sha256": "720cbc1111bd876791863f900be19e9e08207ed0612e91e60c3563cce7054305",
+      "note": "Web page that can change. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "timeline",
+      "name": "Article on the timeline of the domain controller",
+      "url": "https://dfirmadness.com/case-001-super-timeline-analysis/",
+      "sha256": "6072f6ba6c77ea1d23b6480743335e6385afcdb1c2536393d4fbdb3d53b999e7",
+      "note": "Web page that can change. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "autoruns",
+      "name": "Article on programs that start by themselves",
+      "url": "https://dfirmadness.com/case-001-autoruns-analysis/",
+      "sha256": "130e4b5c05b9e33e5889b76db4aff874447fb6bed8a19283aa9b215385f569aa",
+      "note": "Web page that can change. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-timezone",
+      "name": "Time zone in the registry",
+      "url": "https://dfirmadness.com/wp-content/uploads/2021/01/TimeZone-Check.png",
+      "sha256": "330d1dddea2bd462ec84a88201c9daf47398166cb7cfc8430021038573e76959",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-logons",
+      "name": "Logons in the Security log next to the network capture",
+      "url": "https://dfirmadness.com/wp-content/uploads/2021/01/PCAP-vs-Host-Logs-Timing.png",
+      "sha256": "0ea5d947bf935dc355c001841b75ddd5076545683e9cd02edf527ff4edb47f3d",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-coreupdater",
+      "name": "Timeline search for coreupdat",
+      "url": "https://dfirmadness.com/wp-content/uploads/2021/04/search-coreupdat.png",
+      "sha256": "0d61c0790929d46137d1f05cda7c72bd628d64b516d0b27a88c0dc6be1fdd900",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-sauce",
+      "name": "Timeline search for Sauce.txt",
+      "url": "https://dfirmadness.com/wp-content/uploads/2021/04/MACB-Creation-2.png",
+      "sha256": "6bbbbdaffda584ace8fd9130a2db46b4f575271e72677afdc227bd95decf4c12",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-runkey",
+      "name": "Registry key with the hidden script",
+      "url": "https://dfirmadness.com/wp-content/uploads/2020/12/Interesting-RegKey.png",
+      "sha256": "e5d3aa07c0ce2934637d062e96787efea25341463544aeea5cc3505afccc0559",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-service",
+      "name": "Autoruns list with the coreupdater service",
+      "url": "https://dfirmadness.com/wp-content/uploads/2020/12/ASEPs-Enabled-and-Unsigned.png",
+      "sha256": "8123cc812f69b7275f42f9e1d82a005568e44eb8fbf7021db96fe7c45379243a",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-partitions",
+      "name": "Partition table",
+      "url": "https://dfirmadness.com/wp-content/uploads/2020/11/mmls-explained.png",
+      "sha256": "3fc7be0f9ba5757a0957f4d849486b40151caf3f8fc75d9925bed4a70c4549b9",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-hash-1",
+      "name": "Hash of coreupdater.exe, first screenshot",
+      "url": "https://dfirmadness.com/wp-content/uploads/2020/10/VT-Hash-Search.png",
+      "sha256": "ff4a95c1dbc2eca97aa7c092eedeb8a911fcac29e49408cb16d72cd133b3336d",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
+    },
+    {
+      "id": "shot-hash-2",
+      "name": "Hash of coreupdater.exe, second screenshot",
+      "url": "https://dfirmadness.com/wp-content/uploads/2020/10/VT-Hash-NoFindings.png",
+      "sha256": "f5e09947bf3ecc7cea1eac39d54792718cfbe76517d7968d87507fb64405ef03",
+      "note": "Screenshot by the author of the case. Hash of the copy read on 2026-12-28."
     }
   ],
   "expected_from": {
@@ -68,6 +152,12 @@
     "basis": "publisher-answer",
     "recorded_on": "2026-12-27"
   },
+  "time_notes": [
+    "The computers' clocks showed Colorado time (UTC-6), but the time zone was set to Pacific (UTC-7). Windows therefore stored every time one hour ahead of real UTC.",
+    "utc is when it really happened. stored_utc is what is on the disk, and what a correct tool shows. Compare a tool with stored_utc.",
+    "The author corrected the published timeline (shot-coreupdater, shot-sauce) by printing it one hour behind UTC, as the timeline article explains.",
+    "This was checked in the author's screenshots: the network capture has 02:21:46 where the Security log has 03:21:46, and the Run key is 02:30:01 in the corrected timeline while the script key next to it is 03:30:01 in the uncorrected registry view."
+  ],
   "expected": [
     {
       "id": "DS-004-E001",
@@ -83,25 +173,1047 @@
         "offset": null,
         "utc": null
       },
-      "status": "established",
-      "note": "The page gives no date or time zone for the time. The file was changed, but a tool can only show that if the change left a sign it looks for."
+      "status": "withdrawn",
+      "note": "The note on this answer was wrong: it said the page gives no date or time zone. The heading above the list says all times are UTC on 19 September 2020. Replaced by DS-004-E003."
     },
     {
       "id": "DS-004-E002",
       "image": "dc01",
       "artifact": "Registry (SYSTEM)",
       "statement": "The time zone of the domain controller.",
+      "status": "withdrawn",
+      "note": "It mixed two facts, what is stored in the registry and what the clock showed. Replaced by DS-004-E004 and DS-004-E005."
+    },
+    {
+      "id": "DS-004-E003",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "The times of Beth_Secret.txt were changed to match PortalGunsPlans.txt.",
+      "values": {
+        "file_name": "Beth_Secret.txt",
+        "copied_from": "PortalGunsPlans.txt"
+      },
+      "time": {
+        "published": "2020-09-19 02:38",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:38Z",
+        "stored_utc": "2020-09-19T03:38Z",
+        "approximate": true
+      },
+      "status": "established",
+      "note": "The time is when the change was made. Expect Beth_Secret.txt to show the times of the other file instead. A tool can only show the change if it left a sign the tool looks for.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E004",
+      "image": "dc01",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The time zone is set to Pacific Standard Time.",
+      "values": {
+        "path": "ControlSet001\\Control\\TimeZoneInformation",
+        "TimeZoneKeyName": "Pacific Standard Time",
+        "Bias": 480,
+        "ActiveTimeBias": 420
+      },
+      "status": "established",
+      "note": "The answers page says Mountain Standard Time. That is where the company was and what the clock showed, not what is stored.",
+      "from": {
+        "document": "shot-timezone",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E005",
+      "image": "dc01",
+      "artifact": "All stored times",
+      "statement": "The clock showed Colorado time (UTC-6) while the time zone was set to UTC-7, so stored times are one hour ahead of real UTC.",
+      "values": {
+        "stored_minus_real_hours": 1
+      },
+      "status": "established",
+      "from": {
+        "document": "timing",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E006",
+      "image": "dc01",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The operating system is Windows Server 2012.",
+      "values": {
+        "product": "Windows Server 2012"
+      },
+      "status": "established",
+      "note": "Named by the publisher without a build number or edition. Other articles by the same author use a memory profile for Windows Server 2012 R2, so check which one it is.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E007",
+      "image": "desktop",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The operating system is Windows 10.",
+      "values": {
+        "product": "Windows 10"
+      },
+      "status": "established",
+      "note": "Named by the publisher without a build number or edition.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E008",
+      "image": "dc01",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The computer name is CITADEL-DC01 and its address is 10.42.85.10.",
+      "values": {
+        "computer_name": "CITADEL-DC01",
+        "ip": "10.42.85.10"
+      },
+      "status": "established",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E009",
+      "image": "desktop",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The computer name is DESKTOP-SDN1RPT and its address is 10.42.85.115.",
+      "values": {
+        "computer_name": "DESKTOP-SDN1RPT",
+        "ip": "10.42.85.115"
+      },
+      "status": "established",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E010",
+      "image": "dc01",
+      "artifact": "Users folder",
+      "statement": "Only Administrator has logged on to the domain controller.",
+      "values": {
+        "accounts": [
+          "Administrator"
+        ]
+      },
+      "status": "established",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E011",
+      "image": "desktop",
+      "artifact": "Users folder",
+      "statement": "Administrator and Rick Sanchez have logged on to the desktop.",
+      "values": {
+        "accounts": [
+          "Administrator",
+          "Rick Sanchez"
+        ]
+      },
+      "status": "established",
+      "note": "Folder names are not given.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E012",
+      "image": "dc01",
+      "artifact": "Partition table",
+      "statement": "Partition 1 starts at sector 2048 and has 716800 sectors.",
+      "values": {
+        "number": 1,
+        "type": "0x07",
+        "start_sector": 2048,
+        "sectors": 716800
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-partitions",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E013",
+      "image": "dc01",
+      "artifact": "Partition table",
+      "statement": "Partition 2 starts at sector 718848 and has 22872064 sectors.",
+      "values": {
+        "number": 2,
+        "type": "0x07",
+        "start_sector": 718848,
+        "sectors": 22872064
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-partitions",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E014",
+      "image": "dc01",
+      "artifact": "Security event log",
+      "statement": "Failed logons (event 4625) came from 194.61.24.102, from an attack that tried many passwords.",
+      "values": {
+        "event_id": 4625,
+        "source_ip": "194.61.24.102"
+      },
+      "time": {
+        "published": "2020-09-19 02:21",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:21Z",
+        "stored_utc": "2020-09-19T03:21Z"
+      },
+      "status": "established",
+      "note": "The time is when the attack began.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E015",
+      "image": "dc01",
+      "artifact": "Security event log",
+      "statement": "Administrator logged on (event 4624) from a computer named kali.",
+      "values": {
+        "event_id": 4624,
+        "account": "Administrator",
+        "workstation": "kali"
+      },
+      "time": {
+        "published": "2020-09-19 03:22:07",
+        "offset": "+01:00",
+        "utc": "2020-09-19T02:22:07Z",
+        "stored_utc": "2020-09-19T03:22:07Z"
+      },
+      "status": "established",
+      "note": "Printed as stored, one hour ahead of real UTC.",
+      "from": {
+        "document": "shot-logons",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E016",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "The malware is C:\\Windows\\System32\\coreupdater.exe.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "mft_sequence": 2
+      },
+      "status": "established",
+      "note": "The answers page writes coreupdate.exe in two places. Every other article and screenshot says coreupdater.exe.",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E017",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the modified time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "modified"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:06",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:06Z",
+        "stored_utc": "2020-09-19T03:24:06Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E018",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the created time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "created"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E019",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the accessed time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "accessed"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E020",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, the record changed time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "record changed"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:50",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:50Z",
+        "stored_utc": "2020-09-19T03:24:50Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E021",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the modified time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$FILE_NAME",
+        "field": "modified"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:06",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:06Z",
+        "stored_utc": "2020-09-19T03:24:06Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E022",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the created time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$FILE_NAME",
+        "field": "created"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E023",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the accessed time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$FILE_NAME",
+        "field": "accessed"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E024",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, the record changed time of coreupdater.exe is this.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "mft_record": 87137,
+        "attribute": "$FILE_NAME",
+        "field": "record changed"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E025",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, all four times of the browser's temporary copy, coreupdater[1].exe, are this.",
+      "values": {
+        "file_name": "coreupdater[1].exe",
+        "mft_record": 76711,
+        "attribute": "$FILE_NAME"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:06",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:06Z",
+        "stored_utc": "2020-09-19T03:24:06Z"
+      },
+      "status": "established",
+      "note": "Read from the memory image. The name is cut off there and was matched by its record number. It may not be in the $MFT on the disk.",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E026",
+      "image": "dc01",
+      "artifact": "$UsnJrnl",
+      "statement": "coreupdater[1].exe is in the change journal.",
+      "values": {
+        "file_name": "coreupdater[1].exe",
+        "mft_record": 76711,
+        "mft_sequence": 12,
+        "parent_record": 87050
+      },
+      "time": {
+        "published": "2020-09-19 02:24:06",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:06Z",
+        "stored_utc": "2020-09-19T03:24:06Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E027",
+      "image": "dc01",
+      "artifact": "$UsnJrnl",
+      "statement": "coreupdater.exe.2424urv.partial is in the change journal.",
+      "values": {
+        "file_name": "coreupdater.exe.2424urv.partial",
+        "mft_record": 87137,
+        "mft_sequence": 2,
+        "parent_record": 84880
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E028",
+      "image": "dc01",
+      "artifact": "$UsnJrnl",
+      "statement": "coreupdater.exe was moved from the Downloads folder of Administrator to System32.",
+      "values": {
+        "file_name": "coreupdater.exe",
+        "mft_record": 87137,
+        "mft_sequence": 2,
+        "parent_record_before": 84880,
+        "parent_record_after": 2873
+      },
+      "time": {
+        "published": "2020-09-19 02:24:50",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:50Z",
+        "stored_utc": "2020-09-19T03:24:50Z"
+      },
+      "status": "established",
+      "note": "The answers page says it was moved. The time and records are from the timeline.",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E029",
+      "image": "dc01",
+      "artifact": "Registry (OpenSavePidlMRU)",
+      "statement": "The lists for all files and for exe files were changed when coreupdater.exe was saved.",
+      "values": {
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU"
+      },
+      "time": {
+        "published": "2020-09-19 02:24:12",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:24:12Z",
+        "stored_utc": "2020-09-19T03:24:12Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E030",
+      "image": "dc01",
+      "artifact": "System event log",
+      "statement": "A service was installed (event 7045) for coreupdater.",
+      "values": {
+        "event_id": 7045,
+        "service": "coreupdater"
+      },
+      "time": {
+        "published": "2020-09-19 02:27:49",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:27:49Z",
+        "stored_utc": "2020-09-19T03:27:49Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E031",
+      "image": "dc01",
+      "artifact": "Registry (SYSTEM)",
+      "statement": "The coreupdater service starts automatically and runs C:\\Windows\\System32\\coreupdater.exe. Its key was last written at this time.",
+      "values": {
+        "path": "ControlSet001\\Services\\coreupdater",
+        "image_path": "C:\\Windows\\System32\\coreupdater.exe",
+        "start": "automatic"
+      },
+      "time": {
+        "published": "2020-09-19 02:27:49",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:27:49Z",
+        "stored_utc": "2020-09-19T03:27:49Z"
+      },
+      "status": "established",
+      "note": "The program path is from shot-service.",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E032",
+      "image": "dc01",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The Run key was last written at this time.",
+      "values": {
+        "path": "Microsoft\\Windows\\CurrentVersion\\Run"
+      },
+      "time": {
+        "published": "2020-09-19 02:30:01",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:30:01Z",
+        "stored_utc": "2020-09-19T03:30:01Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E033",
+      "image": "dc01",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The Run key starts a hidden PowerShell command that reads its script from another key.",
+      "values": {
+        "path": "Microsoft\\Windows\\CurrentVersion\\Run",
+        "script_key": "9sEoCawv",
+        "script_value": "45SVAG2o"
+      },
+      "status": "established",
+      "from": {
+        "document": "autoruns",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E034",
+      "image": "dc01",
+      "artifact": "Registry (SOFTWARE)",
+      "statement": "The key 9sEoCawv, which holds the hidden script, was last written at this time.",
+      "values": {
+        "path": "9sEoCawv",
+        "value_name": "45SVAG2o"
+      },
+      "time": {
+        "published": "2020-09-19 03:30:01",
+        "offset": "+01:00",
+        "utc": "2020-09-19T02:30:01Z",
+        "stored_utc": "2020-09-19T03:30:01Z"
+      },
+      "status": "established",
+      "note": "Printed as stored, one hour ahead of real UTC.",
+      "from": {
+        "document": "shot-runkey",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E035",
+      "image": "dc01",
+      "artifact": "File content",
+      "statement": "coreupdater.exe was compiled at this time, according to its header.",
+      "values": {
+        "path": "\\Windows\\System32\\coreupdater.exe",
+        "import_hash": "b4c6fff030479aa3b12625be67bf4914"
+      },
+      "time": {
+        "published": "2010-04-14 21:06:53",
+        "offset": "-01:00",
+        "utc": "2010-04-14T22:06:53Z"
+      },
+      "status": "established",
+      "note": "The timeline was printed one hour behind UTC. This time was not written by the server's clock, so the one-hour error does not apply. It can be faked. shot-service shows 15:06 on a computer set to UTC-7, which agrees.",
+      "from": {
+        "document": "shot-coreupdater",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E036",
+      "image": "dc01",
+      "artifact": "File content",
+      "statement": "The SHA-256 of coreupdater.exe.",
+      "values": {
+        "sha256_first_screenshot": "10f3b92002bb98467334161cf85d0b1730851f9256f83c27db125e9a0c1cfda6",
+        "sha256_second_screenshot": "10f3b92002bb98467334161cf85d0b1730851f9256f83c27db125e9a0c1cfda5"
+      },
       "status": "disputed",
-      "note": "The answer says Mountain Standard Time (UTC-6). A reader found Pacific Standard Time in the registry, and the author replied that the server was set up badly."
+      "note": "The author's two screenshots, shot-hash-1 and shot-hash-2, differ in the last digit. The file was also taken from the network capture, not from this disk. Hash the file on the disk to settle it.",
+      "from": {
+        "document": "shot-hash-1",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E037",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $FILE_NAME, all four times of Szechuan Sauce.txt are this.",
+      "values": {
+        "path": "\\FileShare\\Secret\\Szechuan Sauce.txt",
+        "mft_record": 87059,
+        "mft_sequence": 1,
+        "attribute": "$FILE_NAME"
+      },
+      "time": {
+        "published": "2020-09-18 21:35:43",
+        "offset": "+00:00",
+        "utc": "2020-09-18T21:35:43Z",
+        "stored_utc": "2020-09-18T22:35:43Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-sauce",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E038",
+      "image": "dc01",
+      "artifact": "$MFT",
+      "statement": "In $STANDARD_INFORMATION, Szechuan Sauce.txt was created and accessed at this time.",
+      "values": {
+        "path": "\\FileShare\\Secret\\Szechuan Sauce.txt",
+        "mft_record": 87059,
+        "mft_sequence": 1,
+        "attribute": "$STANDARD_INFORMATION",
+        "field": "created, accessed"
+      },
+      "time": {
+        "published": "2020-09-18 21:35:43",
+        "offset": "+00:00",
+        "utc": "2020-09-18T21:35:43Z",
+        "stored_utc": "2020-09-18T22:35:43Z"
+      },
+      "status": "established",
+      "from": {
+        "document": "shot-sauce",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E039",
+      "image": "dc01",
+      "artifact": "Shortcut files",
+      "statement": "There are shortcut files to Szechuan Sauce.txt.",
+      "values": {
+        "target": "C:\\FileShare\\Secret\\Szechuan Sauce.txt",
+        "volume_serial": "e648fad0"
+      },
+      "time": {
+        "published": "2020-09-18 21:35:43",
+        "offset": "+00:00",
+        "utc": "2020-09-18T21:35:43Z",
+        "stored_utc": "2020-09-18T22:35:43Z"
+      },
+      "status": "established",
+      "note": "The time is the target's creation time, stored in the shortcuts.",
+      "from": {
+        "document": "shot-sauce",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E040",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "The attacker opened Szechuan Sauce.txt.",
+      "values": {
+        "file_name": "Szechuan Sauce.txt"
+      },
+      "time": {
+        "published": "2020-09-19 02:32:21",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:32:21Z",
+        "stored_utc": "2020-09-19T03:32:21Z"
+      },
+      "status": "established",
+      "note": "The page does not say which artifact shows this.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E041",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "Secret.zip was made in Windows Explorer from files on the file share.",
+      "values": {
+        "file_name": "Secret.zip"
+      },
+      "time": {
+        "published": "2020-09-19 02:30",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:30Z",
+        "stored_utc": "2020-09-19T03:30Z",
+        "approximate": true
+      },
+      "status": "established",
+      "note": "The page does not say which artifact shows this. It is also written secret.zip.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E042",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "Secret.zip was copied out and then deleted.",
+      "values": {
+        "file_name": "Secret.zip"
+      },
+      "time": {
+        "published": "2020-09-19 02:31",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:31Z",
+        "stored_utc": "2020-09-19T03:31Z",
+        "approximate": true
+      },
+      "status": "disputed",
+      "note": "A reader could not find evidence of this on the disk, and no answer was given.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E043",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "Secret_Beth.txt was deleted from the file share.",
+      "values": {
+        "file_name": "Secret_Beth.txt"
+      },
+      "time": {
+        "published": "2020-09-19 02:34",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:34Z",
+        "stored_utc": "2020-09-19T03:34Z"
+      },
+      "status": "established",
+      "note": "The page does not say which artifact shows this.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E044",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "Beth_Secret.txt was created on the file share.",
+      "values": {
+        "file_name": "Beth_Secret.txt"
+      },
+      "time": {
+        "published": "2020-09-19 02:34",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:34Z",
+        "stored_utc": "2020-09-19T03:34Z"
+      },
+      "status": "established",
+      "note": "The file's own creation time was changed afterwards, see DS-004-E003. The page does not say which artifact shows this.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E045",
+      "image": "dc01",
+      "artifact": "Not stated",
+      "statement": "The attacker connected from the domain controller to the desktop with Remote Desktop.",
+      "values": {
+        "from": "CITADEL-DC01",
+        "to": "DESKTOP-SDN1RPT",
+        "account": "Administrator"
+      },
+      "time": {
+        "published": "2020-09-19 02:35:54",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:35:54Z",
+        "stored_utc": "2020-09-19T03:35:54Z"
+      },
+      "status": "established",
+      "note": "The answers page itself gives 03:35:54 as the uncorrected time. The page does not say which artifact shows this.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E046",
+      "image": "desktop",
+      "artifact": "Not stated",
+      "statement": "coreupdater.exe was downloaded to the desktop with Internet Explorer.",
+      "values": {
+        "file_name": "coreupdater.exe",
+        "source_ip": "194.61.24.102"
+      },
+      "time": {
+        "published": "2020-09-19 02:40",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:40Z",
+        "stored_utc": "2020-09-19T03:40Z"
+      },
+      "status": "established",
+      "note": "The page does not say which artifact shows this. The one-hour error is stated for all the hosts, but no desktop time was shown, so check it first.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E047",
+      "image": "desktop",
+      "artifact": "Registry",
+      "statement": "The malware was set to start by itself, as a service and in the registry.",
+      "values": {
+        "service": "coreupdater"
+      },
+      "time": {
+        "published": "2020-09-19 02:41",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:41Z",
+        "stored_utc": "2020-09-19T03:41Z",
+        "approximate": true
+      },
+      "status": "established",
+      "note": "Described as the same as on the domain controller; the service name is taken from there. The one-hour error is stated for all the hosts, but no desktop time was shown, so check it first.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E048",
+      "image": "desktop",
+      "artifact": "Not stated",
+      "statement": "loot.zip was made with File Explorer.",
+      "values": {
+        "file_name": "loot.zip"
+      },
+      "time": {
+        "published": "2020-09-19 02:46",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:46Z",
+        "stored_utc": "2020-09-19T03:46Z",
+        "approximate": true
+      },
+      "status": "established",
+      "note": "The page does not say which artifact shows this. The one-hour error is stated for all the hosts, but no desktop time was shown, so check it first.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
+    },
+    {
+      "id": "DS-004-E049",
+      "image": "desktop",
+      "artifact": "Not stated",
+      "statement": "loot.zip was copied out and then deleted.",
+      "values": {
+        "file_name": "loot.zip"
+      },
+      "time": {
+        "published": "2020-09-19 02:48",
+        "offset": "+00:00",
+        "utc": "2020-09-19T02:48Z",
+        "stored_utc": "2020-09-19T03:48Z",
+        "approximate": true
+      },
+      "status": "established",
+      "note": "Only the deletion can be expected on the disk. A reader found it. The page does not say which artifact shows this. The one-hour error is stated for all the hosts, but no desktop time was shown, so check it first.",
+      "from": {
+        "document": "answers",
+        "basis": "publisher-answer",
+        "recorded_on": "2026-12-28"
+      }
     }
   ],
   "not_included": [
-    "All other answers on the page. Only these two have been written so far."
+    "Passwords, and the text of the secret files.",
+    "What was only seen in memory or in the network capture, such as process numbers and the address the malware connected to.",
+    "The first and last contact with the attacker, and the end of the Remote Desktop sessions. The page gives 08:50 and 08:52 inside a list that runs from 02:19 to 02:48, which looks like a typing mistake, and about 03:00 elsewhere.",
+    "The theft of a file with Morty's thoughts at about 02:34. The page does not name the file.",
+    "When the malware first appeared, which the author left open. See the download times instead.",
+    "Questions about security advice and about known attackers."
   ],
   "limits": [
     "Only one file is known to have been timestomped. Other findings are unknown, not false.",
     "The author says some mistakes in the data are intentional.",
-    "The published timeline is marked as unfinished."
+    "The published timeline is marked as unfinished, and some of its times are approximate.",
+    "Many exact times come from the author's own Plaso, Registry Explorer and Autoruns output. They are not independent answers for testing those three tools."
   ],
   "private_data": "none known"
 }
